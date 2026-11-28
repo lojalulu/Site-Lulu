@@ -1,18 +1,15 @@
 {
-  "loja": "kits",
-  "produto_id": "3769137",
-  "produto_nome": "Conjunto Bicolor Plus Size – Suplex (Pacote com 5 peças) REF 07",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1770213874_e222cfcb22eb6d60078e.webp",
+  "loja": "avulso",
+  "produto_id": "3338686",
+  "produto_nome": "SHORT DUPLO",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1756985914_7087ca8c5103a73f12b5.jpg.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "Mais fotos desse kit, pra você ver o caimento 👉\n\nConjunto Bicolor Plus Size – Suplex (Pacote com 5 peças)…\n\n5 Conjuntos por R$ 224,90. Cores variadas em cada kit.\n\nPedido mínimo de 4 kits.\n\nEnvia pra sua sócia de revenda ver também 💌\n\nMonte seu pedido em luluextra.com (link na bio) 🛍️\n\n#salvador",
-  "formato_feed": "carrossel_produto",
-  "carrossel": [
-    "instagram/_saida/carrossel_1.jpg",
-    "instagram/_saida/carrossel_2.jpg"
-  ],
-  "legenda_reserva": "🔥 Custo baixo por peça é o que faz a revenda valer a pena.\n\nSão 5 Conjuntos por R$ 224,90. Faz a conta de quanto sai cada peça.\n\nVendido em kit fechado, cores sortidas.\n\nDá uma espiada no link da bio 💗\n\n#modafitnesssalvador #salvador",
-  "pilar": "lucratividade",
+  "legenda_feed": "🏋️‍♀️ Peça que fica linda na foto — ajuda muito na hora de divulgar.\n\nÉ peça avulsa, na malha premium.\n\nLink na bio 🔗",
+  "formato_feed": null,
+  "carrossel": null,
+  "legenda_reserva": "🏋️‍♀️ Peça que fica linda na foto — ajuda muito na hora de divulgar.\n\nÉ peça avulsa, na malha premium.\n\nLink na bio 🔗",
+  "pilar": "estilo",
   "eh_lancamento": false,
-  "publicar_feed": true,
-  "rodada_do_dia": 2
+  "publicar_feed": false,
+  "rodada_do_dia": 3
 }
