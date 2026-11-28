@@ -1,13 +1,5 @@
 {
  "ids": [
-  "318144",
-  "402270",
-  "684178",
-  "2816717",
-  "477655",
-  "449556",
-  "2049286",
-  "2708869",
   "4485653",
   "3552957",
   "402269",
@@ -299,7 +291,15 @@
   "1139922",
   "2816699",
   "4430522",
-  "4485658"
+  "4485658",
+  "4613760",
+  "2049287",
+  "3709232",
+  "3221685",
+  "3703562",
+  "3249086",
+  "3950065",
+  "3950022"
  ],
  "ganchos": [
   "Montar *loja online* sem marca própria é perder tempo",
@@ -356,11 +356,11 @@
   "Temos fábrica própria em *Recife* desde 2013",
   "Sua cliente faz o teste do *agachamento*?",
   "Sua cliente tem dúvida de *tamanho*? Faça assim",
-  "Tem modelo novo no catálogo esta semana?"
+  "Tem modelo novo no catálogo esta semana?",
+  "Sua vitrine de roupa fitness está organizada assim?"
  ],
  "ultimo_post": "2026-11-27",
  "angulos": [
-  "frete",
   "dica_tecido",
   "novidade",
   "fq_loja",
@@ -389,10 +389,10 @@
   "bastidores",
   "tecido",
   "atendimento",
-  "novidade"
+  "novidade",
+  "dica_vitrine"
  ],
  "formatos": [
-  "pergunta",
   "vitrine",
   "rapido",
   "classico",
@@ -421,10 +421,10 @@
   "classico",
   "vitrine",
   "rapido",
-  "pergunta"
+  "pergunta",
+  "classico"
  ],
  "musicas": [
-  "phonk-instrumental.mp3",
   "upbeat-rock.mp3",
   "upbeat-corporate.mp3",
   "upbeat-alex.mp3",
@@ -453,8 +453,9 @@
   "phonk-subclair.mp3",
   "phonk-brasileiro.mp3",
   "phonk-instrumental.mp3",
-  "upbeat-corporate.mp3"
+  "upbeat-corporate.mp3",
+  "upbeat-rock.mp3"
  ],
- "ultimo_post_meio": "2026-11-27",
- "contagem_meio": 22
+ "ultimo_post_meio": "2026-11-28",
+ "contagem_meio": 23
 }
