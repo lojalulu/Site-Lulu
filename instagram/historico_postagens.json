@@ -28,7 +28,8 @@
       "4430502",
       "3703562",
       "318145",
-      "3555118"
+      "3555118",
+      "3769137"
     ],
     "avulso": [
       "3117836",
@@ -111,11 +112,11 @@
     ]
   },
   "ultimos_pilares": [
-    "conforto",
     "lucratividade",
     "cliente_ama",
     "estilo",
-    "qualidade"
+    "qualidade",
+    "lucratividade"
   ],
   "conhecidos": {
     "kits": [
@@ -419,17 +420,17 @@
       "E o frete? Sai grátis pra Salvador e o Brasil inteiro fechando 6 kits ou mais 🚛"
     ],
     "tag_kits": [
-      "Kit fechado, 5 peças, suplex vip.",
       "É kit fechado com 5 peças, em suplex vip.",
       "Vem em kit fechado de 5, tecido suplex vip.",
-      "Kit fechado — ótimo pra começar a revender."
+      "Kit fechado — ótimo pra começar a revender.",
+      "Vendido em kit fechado, cores sortidas."
     ],
     "cta_bio": [
-      "Link da bio te leva direto pro catálogo 📲",
       "Os outros modelos estão no link da bio 👆",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Pedido pelo site, link na bio 🛍️",
-      "Catálogo completo — link na bio ✨"
+      "Catálogo completo — link na bio ✨",
+      "Dá uma espiada no link da bio 💗"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -458,10 +459,10 @@
       "Tem opção de frete grátis (Vip), de 4 a 7 dias úteis 📦"
     ],
     "preco_kits": [
-      "{preco} no kit com {quantidade}.",
       "{quantidade}: {preco}.",
       "{quantidade} por {preco} — já pode revender no seu preço.",
-      "Hoje, {quantidade} saem por {preco}."
+      "Hoje, {quantidade} saem por {preco}.",
+      "São {quantidade} por {preco}. Faz a conta de quanto sai cada peça."
     ],
     "cta_alt": [
       "Chama no direct que a gente te ajuda 💬",
@@ -516,12 +517,12 @@
       "Poucas peças disponíveis por enquanto."
     ],
     "lucratividade": [
-      "Custo por peça de atacado, pra você montar sua margem.",
       "Comprando direto da fábrica, sem intermediário.",
       "Preço de fábrica pra você vender com uma margem boa de verdade.",
       "Compra no kit e o valor por peça fica mais em conta.",
       "Atacado com preço pensado pra quem revende.",
-      "Faz a conta: divide o valor do kit por 5 e veja quanto sai cada peça."
+      "Faz a conta: divide o valor do kit por 5 e veja quanto sai cada peça.",
+      "Custo baixo por peça é o que faz a revenda valer a pena."
     ],
     "cliente_ama": [
       "Cores variadas no kit: cada cliente acha a cor que gosta.",
@@ -532,7 +533,7 @@
   },
   "contagem_dia": {
     "data": "2026-11-28",
-    "n": 1
+    "n": 2
   },
   "novidades_feed": [
     "3378707",
@@ -558,7 +559,8 @@
     "produto",
     "vitrine",
     "carrossel_produto",
-    "vitrine"
+    "vitrine",
+    "carrossel_produto"
   ],
   "temas_info": [
     "lulu",

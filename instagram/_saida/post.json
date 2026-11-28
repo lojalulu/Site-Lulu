@@ -1,15 +1,18 @@
 {
   "loja": "kits",
-  "produto_id": "3555118",
-  "produto_nome": "Pacote com 5 Conjuntos de Calça Suplex Bicolor 05",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1762954381_8710d9cfd999abd59b26.webp",
+  "produto_id": "3769137",
+  "produto_nome": "Conjunto Bicolor Plus Size – Suplex (Pacote com 5 peças) REF 07",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1770213874_e222cfcb22eb6d60078e.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "🏋️‍♀️ Todas as peças do kit no mesmo padrão de qualidade.\n\nHoje, 5 Conjuntos saem por R$ 280,90.\n\nKit fechado — ótimo pra começar a revender.\n\nCatálogo completo — link na bio ✨\n\n#modafitnessevangelica #modafitnesssalvador #rendaextra",
-  "formato_feed": null,
-  "carrossel": null,
-  "legenda_reserva": "🏋️‍♀️ Todas as peças do kit no mesmo padrão de qualidade.\n\nHoje, 5 Conjuntos saem por R$ 280,90.\n\nKit fechado — ótimo pra começar a revender.\n\nCatálogo completo — link na bio ✨\n\n#modafitnessevangelica #modafitnesssalvador #rendaextra",
-  "pilar": "qualidade",
+  "legenda_feed": "Mais fotos desse kit, pra você ver o caimento 👉\n\nConjunto Bicolor Plus Size – Suplex (Pacote com 5 peças)…\n\n5 Conjuntos por R$ 224,90. Cores variadas em cada kit.\n\nPedido mínimo de 4 kits.\n\nEnvia pra sua sócia de revenda ver também 💌\n\nMonte seu pedido em luluextra.com (link na bio) 🛍️\n\n#salvador",
+  "formato_feed": "carrossel_produto",
+  "carrossel": [
+    "instagram/_saida/carrossel_1.jpg",
+    "instagram/_saida/carrossel_2.jpg"
+  ],
+  "legenda_reserva": "🔥 Custo baixo por peça é o que faz a revenda valer a pena.\n\nSão 5 Conjuntos por R$ 224,90. Faz a conta de quanto sai cada peça.\n\nVendido em kit fechado, cores sortidas.\n\nDá uma espiada no link da bio 💗\n\n#modafitnesssalvador #salvador",
+  "pilar": "lucratividade",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 1
+  "publicar_feed": true,
+  "rodada_do_dia": 2
 }
