@@ -1,13 +1,5 @@
 {
  "ids": [
-  "4485661",
-  "1026249",
-  "3405521",
-  "317277",
-  "3378707",
-  "3865600",
-  "3703564",
-  "4019589",
   "4613751",
   "3769158",
   "318146",
@@ -299,7 +291,15 @@
   "3347534",
   "3221639",
   "318145",
-  "684191"
+  "684191",
+  "3221653",
+  "2049293",
+  "318143",
+  "318126",
+  "3221669",
+  "3378707",
+  "384571",
+  "3311193"
  ],
  "ganchos": [
   "Montar *loja online* sem marca própria é perder tempo",
@@ -358,11 +358,11 @@
   "Sua cliente tem dúvida de *tamanho*? Faça assim",
   "Tem modelo novo no catálogo esta semana?",
   "Sua vitrine de roupa fitness está organizada assim?",
-  "Acha que pra começar a revender precisa comprar muitas peças?"
+  "Acha que pra começar a revender precisa comprar muitas peças?",
+  "Dá pra *começar pequena* na revenda?"
  ],
  "ultimo_post": "2026-11-28",
  "angulos": [
-  "novidade",
   "fq_loja",
   "cores",
   "dica_vitrine",
@@ -391,10 +391,10 @@
   "atendimento",
   "novidade",
   "dica_vitrine",
-  "comecar"
+  "comecar",
+  "mito"
  ],
  "formatos": [
-  "rapido",
   "classico",
   "pergunta",
   "rapido",
@@ -423,10 +423,10 @@
   "rapido",
   "pergunta",
   "classico",
-  "vitrine"
+  "vitrine",
+  "rapido"
  ],
  "musicas": [
-  "upbeat-corporate.mp3",
   "upbeat-alex.mp3",
   "phonk-mountain2.mp3",
   "upbeat-atlas.mp3",
@@ -455,8 +455,9 @@
   "phonk-instrumental.mp3",
   "upbeat-corporate.mp3",
   "upbeat-rock.mp3",
-  "phonk-mountain2.mp3"
+  "phonk-mountain2.mp3",
+  "phonk-solarflex.mp3"
  ],
- "ultimo_post_meio": "2026-11-28",
- "contagem_meio": 23
+ "ultimo_post_meio": "2026-11-29",
+ "contagem_meio": 24
 }
