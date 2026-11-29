@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "1366405",
@@ -33,92 +33,15 @@
       "2049287"
     ],
     "avulso": [
-      "3117836",
-      "4414230",
-      "326653",
-      "2673571",
-      "3184620",
-      "332873",
-      "3480266",
-      "331423",
-      "3480272",
-      "334031",
-      "334025",
-      "3667508",
-      "3145398",
-      "327396",
-      "3552730",
-      "3043182",
-      "331480",
-      "4573060",
-      "333275",
-      "875537",
-      "327294",
-      "334077",
-      "4588258",
-      "3133821",
-      "4513458",
-      "4376841",
-      "3552750",
-      "332840",
-      "4298763",
-      "875523",
-      "331487",
-      "3118770",
-      "4323904",
-      "3118780",
-      "328359",
-      "3480260",
-      "4477094",
-      "331455",
-      "365104",
-      "327770",
-      "327731",
-      "4324179",
-      "3118772",
-      "3146488",
-      "3336920",
-      "331414",
-      "331394",
-      "327794",
-      "3184622",
-      "332904",
-      "4615013",
-      "3340284",
-      "875534",
-      "333277",
-      "2488494",
-      "3592535",
-      "4059477",
-      "334036",
-      "4323187",
-      "327777",
-      "4555358",
-      "3118777",
-      "4477104",
-      "331422",
-      "4307641",
-      "875488",
-      "875515",
-      "3145402",
-      "4376846",
-      "4371813",
-      "3117884",
-      "2673557",
-      "331427",
-      "334028",
-      "333290",
-      "3553045",
-      "3133783",
-      "3338686"
+      "328359"
     ]
   },
   "ultimos_pilares": [
-    "estilo",
     "qualidade",
     "lucratividade",
     "estilo",
-    "cliente_ama"
+    "cliente_ama",
+    "lucratividade"
   ],
   "conhecidos": {
     "kits": [
@@ -428,11 +351,11 @@
       "Kit com cores variadas."
     ],
     "cta_bio": [
-      "Pedido pelo site, link na bio 🛍️",
       "Catálogo completo — link na bio ✨",
       "Dá uma espiada no link da bio 💗",
       "Link na bio 🔗",
-      "Catálogo inteiro tá no link da bio 👆"
+      "Catálogo inteiro tá no link da bio 👆",
+      "Link da bio te leva direto pro catálogo 📲"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -441,10 +364,10 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "Você escolhe peça por peça (mínimo de 10 no pedido).",
       "Atacado de peça avulsa, a partir de 10 peças.",
       "Peça avulsa premium — você monta o pedido do seu jeito.",
-      "É peça avulsa, na malha premium."
+      "É peça avulsa, na malha premium.",
+      "Vendida avulsa, sem precisar levar kit fechado."
     ],
     "qualidade_avulso": [
       "Malha premium, qualidade superior — você sente a diferença assim que veste.",
@@ -519,12 +442,12 @@
       "Poucas peças disponíveis por enquanto."
     ],
     "lucratividade": [
-      "Comprando direto da fábrica, sem intermediário.",
       "Preço de fábrica pra você vender com uma margem boa de verdade.",
       "Compra no kit e o valor por peça fica mais em conta.",
       "Atacado com preço pensado pra quem revende.",
       "Faz a conta: divide o valor do kit por 5 e veja quanto sai cada peça.",
-      "Custo baixo por peça é o que faz a revenda valer a pena."
+      "Custo baixo por peça é o que faz a revenda valer a pena.",
+      "Você define seu preço de venda — a margem fica com você."
     ],
     "cliente_ama": [
       "Peça que a cliente usa no treino e no dia a dia.",
@@ -534,8 +457,8 @@
     ]
   },
   "contagem_dia": {
-    "data": "2026-11-28",
-    "n": 4
+    "data": "2026-11-29",
+    "n": 1
   },
   "novidades_feed": [
     "3378707",
