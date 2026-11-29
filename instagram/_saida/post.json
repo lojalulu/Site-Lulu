@@ -1,15 +1,15 @@
 {
-  "loja": "avulso",
-  "produto_id": "328359",
-  "produto_nome": "TOP NADADOR POLIAMIDA REF 081",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1674823563_11551760b5ff021775e6.jpeg",
+  "loja": "kits",
+  "produto_id": "3781598",
+  "produto_nome": "Casaco Fitness com Zíper e Bolso – Pacote com 5 (Cores Sortidas) Tecido Poliamida",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1770555594_468d96c62d3166e29212.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "👗 Você define seu preço de venda — a margem fica com você.\n\nVendida avulsa, sem precisar levar kit fechado.\n\nLink da bio te leva direto pro catálogo 📲\n\n#rendaextra",
-  "formato_feed": null,
+  "legenda_feed": "✨ Tecido macio, que não pinica nem esquenta demais.\n\nFechando 6 kits, o frete sai grátis pra todo o Brasil 🚚\n\nKit fechado, 5 peças, suplex vip.\n\nPedido pelo site, link na bio 🛍️\n\n#modafitnessevangelica #modafitnesssalvador #modafitness",
+  "formato_feed": "produto",
   "carrossel": null,
-  "legenda_reserva": "👗 Você define seu preço de venda — a margem fica com você.\n\nVendida avulsa, sem precisar levar kit fechado.\n\nLink da bio te leva direto pro catálogo 📲\n\n#rendaextra",
-  "pilar": "lucratividade",
+  "legenda_reserva": "✨ Tecido macio, que não pinica nem esquenta demais.\n\nFechando 6 kits, o frete sai grátis pra todo o Brasil 🚚\n\nKit fechado, 5 peças, suplex vip.\n\nPedido pelo site, link na bio 🛍️\n\n#modafitnessevangelica #modafitnesssalvador #modafitness",
+  "pilar": "conforto",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 1
+  "publicar_feed": true,
+  "rodada_do_dia": 2
 }
