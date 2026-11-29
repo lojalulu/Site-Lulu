@@ -1,15 +1,15 @@
 {
-  "loja": "kits",
-  "produto_id": "3781598",
-  "produto_nome": "Casaco Fitness com Zíper e Bolso – Pacote com 5 (Cores Sortidas) Tecido Poliamida",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1770555594_468d96c62d3166e29212.webp",
+  "loja": "avulso",
+  "produto_id": "327396",
+  "produto_nome": "SHORT CICLISTA POLIAMIDA REF 335",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1674737291_ffba463a09bfcb811a54.jpeg",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "✨ Tecido macio, que não pinica nem esquenta demais.\n\nFechando 6 kits, o frete sai grátis pra todo o Brasil 🚚\n\nKit fechado, 5 peças, suplex vip.\n\nPedido pelo site, link na bio 🛍️\n\n#modafitnessevangelica #modafitnesssalvador #modafitness",
-  "formato_feed": "produto",
+  "legenda_feed": "💫 Acabamento caprichado, costura reforçada, peça que dura.\n\nVocê escolhe peça por peça (mínimo de 10 no pedido).\n\nVê as cores e monta seu pedido pelo link da bio 🔗\n\n#rendaextra",
+  "formato_feed": null,
   "carrossel": null,
-  "legenda_reserva": "✨ Tecido macio, que não pinica nem esquenta demais.\n\nFechando 6 kits, o frete sai grátis pra todo o Brasil 🚚\n\nKit fechado, 5 peças, suplex vip.\n\nPedido pelo site, link na bio 🛍️\n\n#modafitnessevangelica #modafitnesssalvador #modafitness",
-  "pilar": "conforto",
+  "legenda_reserva": "💫 Acabamento caprichado, costura reforçada, peça que dura.\n\nVocê escolhe peça por peça (mínimo de 10 no pedido).\n\nVê as cores e monta seu pedido pelo link da bio 🔗\n\n#rendaextra",
+  "pilar": "qualidade",
   "eh_lancamento": false,
-  "publicar_feed": true,
-  "rodada_do_dia": 2
+  "publicar_feed": false,
+  "rodada_do_dia": 3
 }

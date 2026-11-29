@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "1366405",
@@ -34,15 +34,16 @@
       "3781598"
     ],
     "avulso": [
-      "328359"
+      "328359",
+      "327396"
     ]
   },
   "ultimos_pilares": [
-    "lucratividade",
     "estilo",
     "cliente_ama",
     "lucratividade",
-    "conforto"
+    "conforto",
+    "qualidade"
   ],
   "conhecidos": {
     "kits": [
@@ -352,11 +353,11 @@
       "Kit fechado, 5 peças, suplex vip."
     ],
     "cta_bio": [
-      "Dá uma espiada no link da bio 💗",
       "Link na bio 🔗",
       "Catálogo inteiro tá no link da bio 👆",
       "Link da bio te leva direto pro catálogo 📲",
-      "Pedido pelo site, link na bio 🛍️"
+      "Pedido pelo site, link na bio 🛍️",
+      "Vê as cores e monta seu pedido pelo link da bio 🔗"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -365,19 +366,19 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "Atacado de peça avulsa, a partir de 10 peças.",
       "Peça avulsa premium — você monta o pedido do seu jeito.",
       "É peça avulsa, na malha premium.",
-      "Vendida avulsa, sem precisar levar kit fechado."
+      "Vendida avulsa, sem precisar levar kit fechado.",
+      "Você escolhe peça por peça (mínimo de 10 no pedido)."
     ],
     "qualidade_avulso": [
-      "Malha premium, qualidade superior — você sente a diferença assim que veste.",
       "Peça selecionada uma a uma, com padrão premium.",
       "Qualidade superior peça por peça, sem precisar levar kit fechado.",
       "Peça avulsa com malha premium: acabamento caprichado, preço de atacado.",
       "Toque macio, tecido encorpado, acabamento de loja boa.",
       "Malha premium com toque macio e caimento bonito.",
-      "Você escolhe a peça certa pra sua cliente — sem sortimento fechado."
+      "Você escolhe a peça certa pra sua cliente — sem sortimento fechado.",
+      "Acabamento caprichado, costura reforçada, peça que dura."
     ],
     "frete_avulso": [
       "Aproveite a opção de frete grátis (Vip) pra Salvador e o Brasil 🚚",
@@ -459,7 +460,7 @@
   },
   "contagem_dia": {
     "data": "2026-11-29",
-    "n": 2
+    "n": 3
   },
   "novidades_feed": [
     "3378707",
