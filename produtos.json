@@ -1,5 +1,18 @@
 [
   {
+    "id": "3745064",
+    "nome": "Pacote com 5 Conjuntos – Short Duplo em Suplex 05",
+    "preco_original": 150.0,
+    "preco_final": 240.9,
+    "imagens": [
+      "https://arquivos.facilzap.app.br/produtos/1769452941_ea4ff6e14df2dea6efe3.webp",
+      "https://arquivos.facilzap.app.br/produtos/1769452938_da8ac2d3a78dd4453c7c.webp",
+      "https://arquivos.facilzap.app.br/produtos/1769452861_d749549268838ecb52ff.webp"
+    ],
+    "cores_variadas": true,
+    "lancamento": false
+  },
+  {
     "id": "3347522",
     "nome": "Pacote com 5 Conjuntos de Short Suplex Bicolor 04",
     "preco_original": 145.0,
@@ -247,20 +260,6 @@
     "lancamento": false
   },
   {
-    "id": "4613751",
-    "nome": "Pacote com 5 Casacos Ref 02 Poliamida Uv",
-    "preco_original": 175.0,
-    "preco_final": 280.9,
-    "imagens": [
-      "https://arquivos.facilzap.app.br/produtos/1793827294_a5b64c1ba424c0f5c611.webp",
-      "https://arquivos.facilzap.app.br/produtos/1793827503_b9bea726b68bc9bdf414.webp",
-      "https://arquivos.facilzap.app.br/produtos/1793827303_5880fc793df08acf0ea4.webp",
-      "https://arquivos.facilzap.app.br/produtos/1793827513_62948796601dbdd84363.webp"
-    ],
-    "cores_variadas": true,
-    "lancamento": false
-  },
-  {
     "id": "3311193",
     "nome": "Pacote com 5 Casacos Corta Vento Em Tactel",
     "preco_original": 100.0,
@@ -403,8 +402,8 @@
   {
     "id": "3745068",
     "nome": "Pacote com 5 Conjuntos – Short Duplo em Suplex 04",
-    "preco_original": 130.0,
-    "preco_final": 208.9,
+    "preco_original": 150.0,
+    "preco_final": 240.9,
     "imagens": [
       "https://arquivos.facilzap.app.br/produtos/1769453023_21115af9d1fc2694276b.webp",
       "https://arquivos.facilzap.app.br/produtos/1769452946_a66117391a3f29e4dedc.webp",
@@ -436,20 +435,6 @@
       "https://arquivos.facilzap.app.br/produtos/1768184567_0909681e4c190dba1cf2.webp",
       "https://arquivos.facilzap.app.br/produtos/1768184563_136eda9683d19408034c.webp",
       "https://arquivos.facilzap.app.br/produtos/1768184560_9260edd009ee969769fd.webp"
-    ],
-    "cores_variadas": true,
-    "lancamento": false
-  },
-  {
-    "id": "4514241",
-    "nome": "Pacote com 5 Corta Vento Ref 04 Tactel",
-    "preco_original": 100.0,
-    "preco_final": 160.9,
-    "imagens": [
-      "https://arquivos.facilzap.app.br/produtos/1790785828_c2a7781c280dbee3a10b.webp",
-      "https://arquivos.facilzap.app.br/produtos/1790785838_35365cef573e2f5d5a89.webp",
-      "https://arquivos.facilzap.app.br/produtos/1790785844_734a97648b67c8d31c2a.webp",
-      "https://arquivos.facilzap.app.br/produtos/1790785848_9345346d99602107eaf3.webp"
     ],
     "cores_variadas": true,
     "lancamento": false
