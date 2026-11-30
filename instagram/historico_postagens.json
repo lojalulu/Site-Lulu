@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "1366405",
@@ -31,7 +31,8 @@
       "3555118",
       "3769137",
       "2049287",
-      "3781598"
+      "3781598",
+      "318117"
     ],
     "avulso": [
       "328359",
@@ -39,11 +40,11 @@
     ]
   },
   "ultimos_pilares": [
-    "estilo",
     "cliente_ama",
     "lucratividade",
     "conforto",
-    "qualidade"
+    "qualidade",
+    "estilo"
   ],
   "conhecidos": {
     "kits": [
@@ -347,17 +348,17 @@
       "Fechando 6 kits, o frete sai grátis pra todo o Brasil 🚚"
     ],
     "tag_kits": [
-      "Kit fechado — ótimo pra começar a revender.",
       "Vendido em kit fechado, cores sortidas.",
       "Kit com cores variadas.",
-      "Kit fechado, 5 peças, suplex vip."
+      "Kit fechado, 5 peças, suplex vip.",
+      "Vem em kit fechado de 5, tecido suplex vip."
     ],
     "cta_bio": [
-      "Link na bio 🔗",
       "Catálogo inteiro tá no link da bio 👆",
       "Link da bio te leva direto pro catálogo 📲",
       "Pedido pelo site, link na bio 🛍️",
-      "Vê as cores e monta seu pedido pelo link da bio 🔗"
+      "Vê as cores e monta seu pedido pelo link da bio 🔗",
+      "Dá uma espiada no link da bio 💗"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -416,14 +417,14 @@
       "Revender moda fitness é bom porque a cliente sempre volta pra comprar mais."
     ],
     "estilo": [
-      "Combina com tênis, sandália ou papete — serve pra tudo.",
       "Visual arrumado sem esforço nenhum.",
       "Cores que chamam atenção na vitrine e no seu status.",
       "Tem cara de peça cara, mas com preço de atacado.",
       "Moda fitness que dá pra usar no mercado, no passeio e na academia.",
       "Bonita no treino e bonita na rua também.",
       "Modelagem atual, cores que estão em alta — moda fitness que também é moda de rua.",
-      "Peça que fica linda na foto — ajuda muito na hora de divulgar."
+      "Peça que fica linda na foto — ajuda muito na hora de divulgar.",
+      "Aquele visual que a cliente vê no feed e já quer pro guarda-roupa."
     ],
     "qualidade_kits": [
       "Não desbota fácil e não faz bolinha — qualidade que dura.",
@@ -459,8 +460,8 @@
     ]
   },
   "contagem_dia": {
-    "data": "2026-11-29",
-    "n": 3
+    "data": "2026-11-30",
+    "n": 1
   },
   "novidades_feed": [
     "3378707",
