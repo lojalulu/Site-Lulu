@@ -1,19 +1,15 @@
 {
-  "loja": "kits",
-  "produto_id": "3555110",
-  "produto_nome": "Pacote com 5 Conjuntos de Short Suplex Bicolor 05 Plus Size",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1762954266_e1d8863a79d8776f6324.webp",
+  "loja": "avulso",
+  "produto_id": "3117884",
+  "produto_nome": "CONJUNTO DE SHORT DUPLO",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1750269801_5a440d8dc9bae7289a6d.jpeg.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "Mais fotos desse kit, pra você ver o caimento 👉\n\nConjuntos de Short Suplex Bicolor 05 Plus Size\n\n5 Conjuntos por R$ 200,90. Cores variadas em cada kit.\n\nA partir de 6 kits, o frete Vip é grátis.\n\nCatálogo completo no link da bio 🔗",
-  "formato_feed": "carrossel_produto",
-  "carrossel": [
-    "instagram/_saida/carrossel_1.jpg",
-    "instagram/_saida/carrossel_2.jpg",
-    "instagram/_saida/carrossel_3.jpg"
-  ],
-  "legenda_reserva": "🛍️ Zero transparência de verdade — o padrão do suplex vip da Lulu.\n\n5 Conjuntos - só R$ 200,90.\n\nÉ kit fechado com 5 peças, em suplex vip.\n\nCatálogo inteiro tá no link da bio 👆\n\n#modafitnessevangelica",
-  "pilar": "qualidade",
+  "legenda_feed": "✨ Caimento bonito na foto e no corpo — ajuda a vender.\n\nPeça avulsa, malha premium.\n\nLink da bio te leva direto pro catálogo 📲\n\n#modafitnesssalvador",
+  "formato_feed": null,
+  "carrossel": null,
+  "legenda_reserva": "✨ Caimento bonito na foto e no corpo — ajuda a vender.\n\nPeça avulsa, malha premium.\n\nLink da bio te leva direto pro catálogo 📲\n\n#modafitnesssalvador",
+  "pilar": "cliente_ama",
   "eh_lancamento": false,
-  "publicar_feed": true,
-  "rodada_do_dia": 2
+  "publicar_feed": false,
+  "rodada_do_dia": 3
 }

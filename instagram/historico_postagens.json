@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "1366405",
@@ -38,15 +38,16 @@
     "avulso": [
       "328359",
       "327396",
-      "327731"
+      "327731",
+      "3117884"
     ]
   },
   "ultimos_pilares": [
-    "conforto",
     "qualidade",
     "estilo",
     "conforto",
-    "qualidade"
+    "qualidade",
+    "cliente_ama"
   ],
   "conhecidos": {
     "kits": [
@@ -356,11 +357,11 @@
       "É kit fechado com 5 peças, em suplex vip."
     ],
     "cta_bio": [
-      "Pedido pelo site, link na bio 🛍️",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Dá uma espiada no link da bio 💗",
       "Catálogo completo — link na bio ✨",
-      "Catálogo inteiro tá no link da bio 👆"
+      "Catálogo inteiro tá no link da bio 👆",
+      "Link da bio te leva direto pro catálogo 📲"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -369,10 +370,10 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "É peça avulsa, na malha premium.",
       "Vendida avulsa, sem precisar levar kit fechado.",
       "Você escolhe peça por peça (mínimo de 10 no pedido).",
-      "Atacado de peça avulsa, a partir de 10 peças."
+      "Atacado de peça avulsa, a partir de 10 peças.",
+      "Peça avulsa, malha premium."
     ],
     "qualidade_avulso": [
       "Peça selecionada uma a uma, com padrão premium.",
@@ -455,15 +456,15 @@
       "Você define seu preço de venda — a margem fica com você."
     ],
     "cliente_ama": [
-      "Peça que a cliente usa no treino e no dia a dia.",
       "Cliente gosta de peça que dá pra usar muito — essa é assim.",
       "Modelagem pensada pra valorizar o corpo sem apertar.",
-      "Modelo versátil, que combina com vários estilos."
+      "Modelo versátil, que combina com vários estilos.",
+      "Caimento bonito na foto e no corpo — ajuda a vender."
     ]
   },
   "contagem_dia": {
     "data": "2026-12-01",
-    "n": 2,
+    "n": 3,
     "feed": 1
   },
   "novidades_feed": [
