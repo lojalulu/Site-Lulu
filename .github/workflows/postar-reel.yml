@@ -30,6 +30,9 @@ on:
       narrar:
         description: "Só pra teste: 1 = com narração, 0 = sem. Vazio = automático (~35% dos Reels)"
         default: ""
+      encadear:
+        description: "true = depois do Reel, dispara uma rodada de feed/story (cron-job.org). A reserva do post manda false"
+        default: "true"
 
 concurrency:
   group: postar-reel   # grupo próprio: uma rodada do post normal nunca cancela uma do Reel
@@ -38,6 +41,7 @@ concurrency:
 permissions:
   contents: write
   issues: write
+  actions: write   # 01/12: o Reel do cron-job.org também dispara uma rodada de feed/story
 
 jobs:
   janela:
@@ -106,6 +110,15 @@ jobs:
           git add -A instagram/
           git diff --cached --quiet || git commit -m "Atualizar histórico de Reels"
           for i in 1 2 3 4 5; do git pull --rebase origin main && git push && break; echo "push falhou, tentando de novo..."; sleep $((i*4)); done
+
+      - name: Disparar rodada de feed + story (relógio confiável)
+        # 01/12/2026 (auditoria): o GitHub atrasa o agendamento do feed/story 7–9 h.
+        # Os disparos do cron-job.org (auto=true, 12:30 e 19:30) puxam junto uma rodada
+        # de feed/story; a trava do postar-instagram.yml impede post duplicado.
+        if: always() && github.event.inputs.auto == 'true' && github.event.inputs.encadear != 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run postar-instagram.yml -f auto=true || echo "não consegui disparar o feed/story"
 
       - name: Avisar no GitHub se o Reel falhou
         if: failure()
