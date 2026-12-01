@@ -34,10 +34,10 @@ NOMES_ORIGEM = {
 
 
 # ---------------------------------------------------------------- utilidades
-def http_json(url, headers=None):
+def http_json(url, headers=None, timeout=40):
     req = urllib.request.Request(url, headers=headers or {})
     try:
-        with urllib.request.urlopen(req, timeout=40) as r:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
             return r.status, json.loads(r.read() or b"{}")
     except urllib.error.HTTPError as e:
         try:
@@ -152,7 +152,7 @@ def dados_site(ini, fim):
     if not tok:
         print("  [aviso] sem token OIDC — dados do site indisponíveis")
         return None
-    st, d = http_json(f"{SITE}/.netlify/functions/dados?de={ini}&ate={fim}", {"Authorization": f"Bearer {tok}"})
+    st, d = http_json(f"{SITE}/.netlify/functions/dados?de={ini}&ate={fim}", {"Authorization": f"Bearer {tok}"}, timeout=240)  # 01/12: a função pode passar de 40 s
     if st != 200:
         print(f"  [aviso] dados do site: HTTP {st}")
         return None
