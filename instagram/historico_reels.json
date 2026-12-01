@@ -1,13 +1,5 @@
 {
  "ids": [
-  "2049299",
-  "3950005",
-  "684180",
-  "3874845",
-  "2049282",
-  "477732",
-  "3703559",
-  "4598001",
   "3769137",
   "3724372",
   "906628",
@@ -299,10 +291,17 @@
   "4598001",
   "947432",
   "318144",
-  "402270"
+  "402270",
+  "2632822",
+  "3249092",
+  "3745064",
+  "684178",
+  "477655",
+  "2049286",
+  "4485653",
+  "3552957"
  ],
  "ganchos": [
-  "Quer *revender* moda fitness com sua loja online já pronta?",
   "Cansou de *atualizar* catálogo toda semana?",
   "Quer *revender* moda fitness e não sabe por onde começar?",
   "Quer *revender* moda fitness? Veja as condições do atacado",
@@ -361,11 +360,11 @@
   "Dá pra *começar pequena* na revenda?",
   "Tem kit plus size no catálogo, sim",
   "Na sua loja, quem *define o preço* é você",
-  "Chegaram modelos *novos* no catálogo"
+  "Chegaram modelos *novos* no catálogo",
+  "Sua legging fitness desbota rápido? Veja dois cuidados simples"
  ],
  "ultimo_post": "2026-11-30",
  "angulos": [
-  "frete",
   "dica_tecido",
   "novidade",
   "treino",
@@ -394,10 +393,10 @@
   "mito",
   "plus",
   "fq_margem",
-  "novidade"
+  "novidade",
+  "dica_tecido"
  ],
  "formatos": [
-  "classico",
   "vitrine",
   "pergunta",
   "rapido",
@@ -426,10 +425,10 @@
   "rapido",
   "classico",
   "vitrine",
-  "rapido"
+  "rapido",
+  "classico"
  ],
  "musicas": [
-  "phonk-subclair.mp3",
   "phonk-hard.mp3",
   "phonk-instrumental.mp3",
   "lofi-reel.mp3",
@@ -458,8 +457,9 @@
   "phonk-solarflex.mp3",
   "phonk-brasileiro.mp3",
   "phonk-mountain.mp3",
-  "phonk-hard.mp3"
+  "phonk-hard.mp3",
+  "upbeat-corporate.mp3"
  ],
- "ultimo_post_meio": "2026-11-30",
- "contagem_meio": 25
+ "ultimo_post_meio": "2026-12-01",
+ "contagem_meio": 26
 }
