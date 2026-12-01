@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "1366405",
@@ -36,15 +36,16 @@
     ],
     "avulso": [
       "328359",
-      "327396"
+      "327396",
+      "327731"
     ]
   },
   "ultimos_pilares": [
-    "cliente_ama",
     "lucratividade",
     "conforto",
     "qualidade",
-    "estilo"
+    "estilo",
+    "conforto"
   ],
   "conhecidos": {
     "kits": [
@@ -354,11 +355,11 @@
       "Vem em kit fechado de 5, tecido suplex vip."
     ],
     "cta_bio": [
-      "Catálogo inteiro tá no link da bio 👆",
       "Link da bio te leva direto pro catálogo 📲",
       "Pedido pelo site, link na bio 🛍️",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
-      "Dá uma espiada no link da bio 💗"
+      "Dá uma espiada no link da bio 💗",
+      "Catálogo completo — link na bio ✨"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -367,10 +368,10 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "Peça avulsa premium — você monta o pedido do seu jeito.",
       "É peça avulsa, na malha premium.",
       "Vendida avulsa, sem precisar levar kit fechado.",
-      "Você escolhe peça por peça (mínimo de 10 no pedido)."
+      "Você escolhe peça por peça (mínimo de 10 no pedido).",
+      "Atacado de peça avulsa, a partir de 10 peças."
     ],
     "qualidade_avulso": [
       "Peça selecionada uma a uma, com padrão premium.",
@@ -382,9 +383,9 @@
       "Acabamento caprichado, costura reforçada, peça que dura."
     ],
     "frete_avulso": [
-      "Aproveite a opção de frete grátis (Vip) pra Salvador e o Brasil 🚚",
       "Dá pra aproveitar o frete grátis (Vip) nesse pedido 🚛",
-      "Tem opção de frete grátis (Vip), de 4 a 7 dias úteis 📦"
+      "Tem opção de frete grátis (Vip), de 4 a 7 dias úteis 📦",
+      "Pedido de peça avulsa com frete grátis (Vip) 📦"
     ],
     "preco_kits": [
       "{quantidade}: {preco}.",
@@ -397,14 +398,14 @@
       "Me chama no direct que te passo os detalhes 💬"
     ],
     "conforto": [
-      "Elástico que não marca, tecido que respira. Conforto de verdade.",
       "Costura bem feita, que não incomoda na pele.",
       "Malha que acompanha o corpo sem apertar — conforto o dia inteiro.",
       "Firme sem ser apertada. É isso que a cliente procura.",
       "Feita pra treinar, trabalhar ou só ficar em casa — confortável do mesmo jeito.",
       "Conforto é o que faz a cliente usar toda semana — e indicar.",
       "Modelagem que dá liberdade pra se mexer.",
-      "Tecido macio, que não pinica nem esquenta demais."
+      "Tecido macio, que não pinica nem esquenta demais.",
+      "Veste bem do treino da manhã até o fim do dia."
     ],
     "renda_extra": [
       "Boa pra quem vende pra academia, vizinhança ou grupo de amigas.",
@@ -460,8 +461,9 @@
     ]
   },
   "contagem_dia": {
-    "data": "2026-11-30",
-    "n": 1
+    "data": "2026-12-01",
+    "n": 1,
+    "feed": 0
   },
   "novidades_feed": [
     "3378707",
