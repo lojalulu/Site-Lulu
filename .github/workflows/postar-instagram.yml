@@ -144,7 +144,7 @@ jobs:
           # O Reel principal vem do cron-job.org às 19:30. Aqui é só reserva:
           # a partir das 20h, se o Reel do dia não saiu, o post das 21h dispara.
           if [ "$H" -ge 20 ] && [ "$H" -le 22 ]; then
-            gh workflow run postar-reel.yml -f auto=true || echo "não consegui disparar o Reel"
+            gh workflow run postar-reel.yml -f auto=true -f encadear=false || echo "não consegui disparar o Reel"
           else
             echo "Reserva do Reel só a partir das 20h (Salvador ${H}h)."
           fi

@@ -279,6 +279,17 @@ def montar_feed(formato, produto, hist, produtos_kits, novidades_livres, lancs):
     return None
 
 
+# 01/12/2026 (auditoria): o GitHub atrasa as rodadas 7–9 h, então "rodada 2 e 6" virava
+# 1 feed/dia (~18h). Agora o feed é decidido pelo RELÓGIO: até 2 por dia, um a partir das
+# 10h e outro a partir das 18h (Salvador), contando quantos feeds já saíram hoje.
+HORARIOS_FEED = (10, 18)
+
+
+def deve_postar_feed(feeds_hoje, hora):
+    vencidos = sum(1 for h in HORARIOS_FEED if h <= hora)
+    return feeds_hoje < vencidos
+
+
 def main():
     os.makedirs(SAIDA_DIR, exist_ok=True)
     historico, precisa_migrar = carregar_historico()
@@ -286,7 +297,9 @@ def main():
     hoje = (datetime.now(timezone.utc) - timedelta(hours=3)).strftime("%Y-%m-%d")
     cont = historico.get("contagem_dia") or {}
     rodada = (cont.get("n", 0) if cont.get("data") == hoje else 0) + 1
-    publicar_feed = os.environ.get("FORCAR_FEED") == "1" or rodada in (2, 6)  # desde 04/11: 2 no feed/dia (≈10h e 21h)
+    feeds_hoje = cont.get("feed", 0) if cont.get("data") == hoje else 0
+    hora = (datetime.now(timezone.utc) - timedelta(hours=3)).hour
+    publicar_feed = os.environ.get("FORCAR_FEED") == "1" or deve_postar_feed(feeds_hoje, hora)  # 2 feeds/dia (≥10h e ≥18h)
 
     # a migração (se necessária) estabelece a base conhecida pras DUAS
     # lojas de uma vez, não só a que vai postar agora
@@ -330,7 +343,7 @@ def main():
     with open(SAIDA_FEED_IMG, "wb") as f:
         f.write(gerar_imagem_feed(produto["imagens"][0]))
 
-    # Story em TODAS as rodadas (6/dia); FEED só nas rodadas 2 e 6 (≈10h e 21h) — ver topo do main().
+    # Story em TODAS as rodadas; FEED até 2/dia pelo relógio (≥10h e ≥18h) — ver deve_postar_feed().
     formato_feed, carrossel_paths, legenda_feed = None, None, post["legenda_feed"]
     if publicar_feed:
         lancs = lancamentos_recentes()
@@ -379,7 +392,7 @@ def main():
     historico["postados"][loja].append(produto["id"])
     historico["ultimos_pilares"] = (historico["ultimos_pilares"] + [post["pilar"]])[-5:]
     historico["proxima_loja"] = "avulso" if loja == "kits" else "kits"
-    historico["contagem_dia"] = {"data": hoje, "n": rodada}
+    historico["contagem_dia"] = {"data": hoje, "n": rodada, "feed": feeds_hoje + (1 if publicar_feed else 0)}
     salvar_historico(historico)
 
     tag = " [LANÇAMENTO]" if eh_lancamento else ""

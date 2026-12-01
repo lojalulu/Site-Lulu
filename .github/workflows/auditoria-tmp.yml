@@ -4,13 +4,28 @@ on:
     branches: [auditoria-tmp-1201]
 permissions:
   contents: read
-  id-token: write
 jobs:
-  coleta:
+  teste-feed:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-      - env:
-          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
-        run: python3 relatorios/_coleta_tmp.py
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq faketime
+          pip install -q requests Pillow "opencv-python-headless<5"
+      - name: 3 rodadas simuladas (sem publicar)
+        run: |
+          python3 - <<'PY'
+          import json
+          h=json.load(open("instagram/historico_postagens.json"))
+          h["contagem_dia"]={"data":"2026-12-01","n":0}
+          json.dump(h,open("instagram/historico_postagens.json","w"),ensure_ascii=False)
+          PY
+          for T in "2026-12-01 11:40:00" "2026-12-01 15:40:00" "2026-12-01 22:40:00" "2026-12-01 22:55:00"; do
+            echo "=== UTC $T"
+            faketime "$T" python3 instagram/gerar_conteudo.py > out.txt 2>&1 || { tail -30 out.txt; exit 1; }
+            grep -E "FEED|Produto escolhido" out.txt || true
+            python3 -c "import json;p=json.load(open('instagram/_saida/post.json'));print('RESULTADO', p['rodada_do_dia'], p['publicar_feed'], p['formato_feed']);print('CONT', json.load(open('instagram/historico_postagens.json'))['contagem_dia'])"
+          done
