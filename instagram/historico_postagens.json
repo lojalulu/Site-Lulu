@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "1366405",
@@ -32,7 +32,8 @@
       "3769137",
       "2049287",
       "3781598",
-      "318117"
+      "318117",
+      "3555110"
     ],
     "avulso": [
       "328359",
@@ -41,11 +42,11 @@
     ]
   },
   "ultimos_pilares": [
-    "lucratividade",
     "conforto",
     "qualidade",
     "estilo",
-    "conforto"
+    "conforto",
+    "qualidade"
   ],
   "conhecidos": {
     "kits": [
@@ -349,17 +350,17 @@
       "Fechando 6 kits, o frete sai grátis pra todo o Brasil 🚚"
     ],
     "tag_kits": [
-      "Vendido em kit fechado, cores sortidas.",
       "Kit com cores variadas.",
       "Kit fechado, 5 peças, suplex vip.",
-      "Vem em kit fechado de 5, tecido suplex vip."
+      "Vem em kit fechado de 5, tecido suplex vip.",
+      "É kit fechado com 5 peças, em suplex vip."
     ],
     "cta_bio": [
-      "Link da bio te leva direto pro catálogo 📲",
       "Pedido pelo site, link na bio 🛍️",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Dá uma espiada no link da bio 💗",
-      "Catálogo completo — link na bio ✨"
+      "Catálogo completo — link na bio ✨",
+      "Catálogo inteiro tá no link da bio 👆"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -388,10 +389,10 @@
       "Pedido de peça avulsa com frete grátis (Vip) 📦"
     ],
     "preco_kits": [
-      "{quantidade}: {preco}.",
       "{quantidade} por {preco} — já pode revender no seu preço.",
       "Hoje, {quantidade} saem por {preco}.",
-      "São {quantidade} por {preco}. Faz a conta de quanto sai cada peça."
+      "São {quantidade} por {preco}. Faz a conta de quanto sai cada peça.",
+      "{quantidade} - só {preco}."
     ],
     "cta_alt": [
       "Chama no direct que a gente te ajuda 💬",
@@ -428,13 +429,13 @@
       "Aquele visual que a cliente vê no feed e já quer pro guarda-roupa."
     ],
     "qualidade_kits": [
-      "Não desbota fácil e não faz bolinha — qualidade que dura.",
       "Tecido suplex vip, grosso e sem transparência nem agachando.",
       "Suplex vip, zero transparência.",
       "Suplex encorpado, que não fica transparente no agachamento.",
       "Suplex vip que segura bem e não deixa marquinha.",
       "Pode fazer o teste do agachamento: zero transparência.",
-      "Todas as peças do kit no mesmo padrão de qualidade."
+      "Todas as peças do kit no mesmo padrão de qualidade.",
+      "Zero transparência de verdade — o padrão do suplex vip da Lulu."
     ],
     "disponibilidade": [
       "Esse aqui já está saindo bastante essa semana.",
@@ -462,8 +463,8 @@
   },
   "contagem_dia": {
     "data": "2026-12-01",
-    "n": 1,
-    "feed": 0
+    "n": 2,
+    "feed": 1
   },
   "novidades_feed": [
     "3378707",
@@ -491,7 +492,8 @@
     "carrossel_produto",
     "vitrine",
     "carrossel_produto",
-    "produto"
+    "produto",
+    "carrossel_produto"
   ],
   "temas_info": [
     "lulu",
