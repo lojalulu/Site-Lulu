@@ -1,15 +1,15 @@
 {
-  "loja": "avulso",
-  "produto_id": "3117884",
-  "produto_nome": "CONJUNTO DE SHORT DUPLO",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1750269801_5a440d8dc9bae7289a6d.jpeg.webp",
+  "loja": "kits",
+  "produto_id": "2049293",
+  "produto_nome": "Pacote com 5 Conjuntos Plus Estampado Short Bolso",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1721257733_ea8c9f76f9ef11ddb7bc.jpeg.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "✨ Caimento bonito na foto e no corpo — ajuda a vender.\n\nPeça avulsa, malha premium.\n\nLink da bio te leva direto pro catálogo 📲\n\n#modafitnesssalvador",
-  "formato_feed": null,
+  "legenda_feed": "👗 Comprando direto da fábrica, sem intermediário.\n\nKit fechado — ótimo pra começar a revender.\n\nFicou com dúvida? Chama no direct 💬\n\n#modafitnesssalvador #salvador",
+  "formato_feed": "produto",
   "carrossel": null,
-  "legenda_reserva": "✨ Caimento bonito na foto e no corpo — ajuda a vender.\n\nPeça avulsa, malha premium.\n\nLink da bio te leva direto pro catálogo 📲\n\n#modafitnesssalvador",
-  "pilar": "cliente_ama",
+  "legenda_reserva": "👗 Comprando direto da fábrica, sem intermediário.\n\nKit fechado — ótimo pra começar a revender.\n\nFicou com dúvida? Chama no direct 💬\n\n#modafitnesssalvador #salvador",
+  "pilar": "lucratividade",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 3
+  "publicar_feed": true,
+  "rodada_do_dia": 4
 }
