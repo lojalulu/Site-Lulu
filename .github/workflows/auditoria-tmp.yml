@@ -1,0 +1,16 @@
+name: Auditoria tmp (apagar)
+on:
+  push:
+    branches: [auditoria-tmp-1201]
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  coleta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+        run: python3 relatorios/_coleta_tmp.py
