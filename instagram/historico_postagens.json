@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "1366405",
@@ -40,15 +40,16 @@
       "328359",
       "327396",
       "327731",
-      "3117884"
+      "3117884",
+      "334025"
     ]
   },
   "ultimos_pilares": [
-    "estilo",
     "conforto",
     "qualidade",
     "cliente_ama",
-    "lucratividade"
+    "lucratividade",
+    "qualidade"
   ],
   "conhecidos": {
     "kits": [
@@ -358,11 +359,11 @@
       "Kit fechado — ótimo pra começar a revender."
     ],
     "cta_bio": [
-      "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Dá uma espiada no link da bio 💗",
       "Catálogo completo — link na bio ✨",
       "Catálogo inteiro tá no link da bio 👆",
-      "Link da bio te leva direto pro catálogo 📲"
+      "Link da bio te leva direto pro catálogo 📲",
+      "Os outros modelos estão no link da bio 👆"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -371,19 +372,19 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "Vendida avulsa, sem precisar levar kit fechado.",
       "Você escolhe peça por peça (mínimo de 10 no pedido).",
       "Atacado de peça avulsa, a partir de 10 peças.",
-      "Peça avulsa, malha premium."
+      "Peça avulsa, malha premium.",
+      "Peça avulsa premium — você monta o pedido do seu jeito."
     ],
     "qualidade_avulso": [
-      "Peça selecionada uma a uma, com padrão premium.",
       "Qualidade superior peça por peça, sem precisar levar kit fechado.",
       "Peça avulsa com malha premium: acabamento caprichado, preço de atacado.",
       "Toque macio, tecido encorpado, acabamento de loja boa.",
       "Malha premium com toque macio e caimento bonito.",
       "Você escolhe a peça certa pra sua cliente — sem sortimento fechado.",
-      "Acabamento caprichado, costura reforçada, peça que dura."
+      "Acabamento caprichado, costura reforçada, peça que dura.",
+      "Malha de qualidade superior, que não perde a forma."
     ],
     "frete_avulso": [
       "Dá pra aproveitar o frete grátis (Vip) nesse pedido 🚛",
@@ -464,9 +465,9 @@
     ]
   },
   "contagem_dia": {
-    "data": "2026-12-01",
-    "n": 4,
-    "feed": 2
+    "data": "2026-12-02",
+    "n": 1,
+    "feed": 0
   },
   "novidades_feed": [
     "3378707",
