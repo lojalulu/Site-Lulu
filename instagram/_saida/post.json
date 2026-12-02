@@ -1,15 +1,21 @@
 {
   "loja": "kits",
-  "produto_id": "3221639",
-  "produto_nome": "Pacote com 5 Conjuntos de Calça Ref 67 Suplex",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1753794431_d6bf27bf3afe301cb29c.jpeg.webp",
+  "produto_id": "4430512",
+  "produto_nome": "Pacote com 5 Conjuntos Ref 02 De Short Duplo+ Blusa Tactel Com Elastano",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1788226768_21ed027c60d58d28a930.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "💪 Se você revende moda fitness, vale ter esse modelo na vitrine.\n\nKit com 5 Conjuntos por R$ 200,90.\n\nFrete grátis pra Salvador e qualquer canto do Brasil, a partir de 6 kits no pedido 📦\n\nKit com cores variadas.\n\nLink na bio 🔗",
-  "formato_feed": null,
-  "carrossel": null,
-  "legenda_reserva": "💪 Se você revende moda fitness, vale ter esse modelo na vitrine.\n\nKit com 5 Conjuntos por R$ 200,90.\n\nFrete grátis pra Salvador e qualquer canto do Brasil, a partir de 6 kits no pedido 📦\n\nKit com cores variadas.\n\nLink na bio 🔗",
-  "pilar": "renda_extra",
+  "legenda_feed": "Comprar na Lulu é simples assim 👇\n\nEscolhe os kits no site, finaliza e confirma pelo WhatsApp.\n\nPedido mínimo: 4 kits. A partir de 6, o frete Vip é grátis.\n\nMarca aquela amiga que quer começar a revender 💌\n\nMonte seu pedido em luluextra.com (link na bio) 🛍️\n\n#modafitnesssalvador #modafitness",
+  "formato_feed": "info",
+  "carrossel": [
+    "instagram/_saida/carrossel_1.jpg",
+    "instagram/_saida/carrossel_2.jpg",
+    "instagram/_saida/carrossel_3.jpg",
+    "instagram/_saida/carrossel_4.jpg",
+    "instagram/_saida/carrossel_5.jpg"
+  ],
+  "legenda_reserva": "🔥 Sai da academia e já segue o dia sem trocar de roupa.\n\n5 Conjuntos por R$ 304,90 — já pode revender no seu preço.\n\nKit fechado, 5 peças, suplex vip.\n\nDá uma espiada no link da bio 💗\n\n#rendaextra #salvador #modafitnessevangelica",
+  "pilar": "estilo",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 2
+  "publicar_feed": true,
+  "rodada_do_dia": 3
 }
