@@ -1,21 +1,19 @@
 {
   "loja": "kits",
-  "produto_id": "4430512",
-  "produto_nome": "Pacote com 5 Conjuntos Ref 02 De Short Duplo+ Blusa Tactel Com Elastano",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1788226768_21ed027c60d58d28a930.webp",
+  "produto_id": "3950065",
+  "produto_nome": "Pacote com 5 Casacos Tactel Ref 03",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1775600663_ce5f004463fbf618c3f1.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "Comprar na Lulu é simples assim 👇\n\nEscolhe os kits no site, finaliza e confirma pelo WhatsApp.\n\nPedido mínimo: 4 kits. A partir de 6, o frete Vip é grátis.\n\nMarca aquela amiga que quer começar a revender 💌\n\nMonte seu pedido em luluextra.com (link na bio) 🛍️\n\n#modafitnesssalvador #modafitness",
-  "formato_feed": "info",
+  "legenda_feed": "Olha esse kit por todos os lados 👉\n\nCasacos Tactel Ref 03\n\n5 Casacos por R$ 160,90. Cores variadas em cada kit.\n\nPix com 10% de desconto nas peças.\n\nVê todos os modelos e cores no link da bio 👆\n\n#salvador",
+  "formato_feed": "carrossel_produto",
   "carrossel": [
     "instagram/_saida/carrossel_1.jpg",
     "instagram/_saida/carrossel_2.jpg",
-    "instagram/_saida/carrossel_3.jpg",
-    "instagram/_saida/carrossel_4.jpg",
-    "instagram/_saida/carrossel_5.jpg"
+    "instagram/_saida/carrossel_3.jpg"
   ],
-  "legenda_reserva": "🔥 Sai da academia e já segue o dia sem trocar de roupa.\n\n5 Conjuntos por R$ 304,90 — já pode revender no seu preço.\n\nKit fechado, 5 peças, suplex vip.\n\nDá uma espiada no link da bio 💗\n\n#rendaextra #salvador #modafitnessevangelica",
-  "pilar": "estilo",
+  "legenda_reserva": "💪 Cós que não enrola e não aperta a barriga.\n\nVendido em kit fechado, cores sortidas.\n\nVê as cores e monta seu pedido pelo link da bio 🔗",
+  "pilar": "conforto",
   "eh_lancamento": false,
   "publicar_feed": true,
-  "rodada_do_dia": 3
+  "rodada_do_dia": 4
 }
