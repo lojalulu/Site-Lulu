@@ -1,19 +1,15 @@
 {
   "loja": "kits",
-  "produto_id": "3950065",
-  "produto_nome": "Pacote com 5 Casacos Tactel Ref 03",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1775600663_ce5f004463fbf618c3f1.webp",
+  "produto_id": "3311193",
+  "produto_nome": "Pacote com 5 Casacos Corta Vento Em Tactel",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1775601640_a05498ebbe8f75fdb54f.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "Olha esse kit por todos os lados 👉\n\nCasacos Tactel Ref 03\n\n5 Casacos por R$ 160,90. Cores variadas em cada kit.\n\nPix com 10% de desconto nas peças.\n\nVê todos os modelos e cores no link da bio 👆\n\n#salvador",
-  "formato_feed": "carrossel_produto",
-  "carrossel": [
-    "instagram/_saida/carrossel_1.jpg",
-    "instagram/_saida/carrossel_2.jpg",
-    "instagram/_saida/carrossel_3.jpg"
-  ],
-  "legenda_reserva": "💪 Cós que não enrola e não aperta a barriga.\n\nVendido em kit fechado, cores sortidas.\n\nVê as cores e monta seu pedido pelo link da bio 🔗",
-  "pilar": "conforto",
+  "legenda_feed": "✨ Qualidade de confecção própria, em kit fechado.\n\nVem em kit fechado de 5, tecido suplex vip.\n\nCatálogo completo — link na bio ✨\n\n#modafitness #rendaextra #salvador",
+  "formato_feed": "produto",
+  "carrossel": null,
+  "legenda_reserva": "✨ Qualidade de confecção própria, em kit fechado.\n\nVem em kit fechado de 5, tecido suplex vip.\n\nCatálogo completo — link na bio ✨\n\n#modafitness #rendaextra #salvador",
+  "pilar": "qualidade",
   "eh_lancamento": false,
   "publicar_feed": true,
-  "rodada_do_dia": 4
+  "rodada_do_dia": 1
 }
