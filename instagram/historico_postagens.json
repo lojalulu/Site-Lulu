@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "1366405",
@@ -52,15 +52,16 @@
       "327396",
       "327731",
       "3117884",
-      "334025"
+      "334025",
+      "326653"
     ]
   },
   "ultimos_pilares": [
-    "qualidade",
     "renda_extra",
     "estilo",
     "conforto",
-    "qualidade"
+    "qualidade",
+    "lucratividade"
   ],
   "conhecidos": {
     "kits": [
@@ -370,11 +371,11 @@
       "Vem em kit fechado de 5, tecido suplex vip."
     ],
     "cta_bio": [
-      "Os outros modelos estão no link da bio 👆",
       "Link na bio 🔗",
       "Dá uma espiada no link da bio 💗",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
-      "Catálogo completo — link na bio ✨"
+      "Catálogo completo — link na bio ✨",
+      "Pedido pelo site, link na bio 🛍️"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -383,10 +384,10 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "Você escolhe peça por peça (mínimo de 10 no pedido).",
       "Atacado de peça avulsa, a partir de 10 peças.",
       "Peça avulsa, malha premium.",
-      "Peça avulsa premium — você monta o pedido do seu jeito."
+      "Peça avulsa premium — você monta o pedido do seu jeito.",
+      "Vendida avulsa, sem precisar levar kit fechado."
     ],
     "qualidade_avulso": [
       "Qualidade superior peça por peça, sem precisar levar kit fechado.",
@@ -398,9 +399,9 @@
       "Malha de qualidade superior, que não perde a forma."
     ],
     "frete_avulso": [
-      "Dá pra aproveitar o frete grátis (Vip) nesse pedido 🚛",
       "Tem opção de frete grátis (Vip), de 4 a 7 dias úteis 📦",
-      "Pedido de peça avulsa com frete grátis (Vip) 📦"
+      "Pedido de peça avulsa com frete grátis (Vip) 📦",
+      "Aproveite a opção de frete grátis (Vip) pra Salvador e o Brasil 🚚"
     ],
     "preco_kits": [
       "São {quantidade} por {preco}. Faz a conta de quanto sai cada peça.",
@@ -461,12 +462,12 @@
       "Poucas peças disponíveis por enquanto."
     ],
     "lucratividade": [
-      "Compra no kit e o valor por peça fica mais em conta.",
       "Atacado com preço pensado pra quem revende.",
       "Faz a conta: divide o valor do kit por 5 e veja quanto sai cada peça.",
       "Custo baixo por peça é o que faz a revenda valer a pena.",
       "Você define seu preço de venda — a margem fica com você.",
-      "Comprando direto da fábrica, sem intermediário."
+      "Comprando direto da fábrica, sem intermediário.",
+      "Custo por peça de atacado, pra você montar sua margem."
     ],
     "cliente_ama": [
       "Cliente gosta de peça que dá pra usar muito — essa é assim.",
@@ -477,7 +478,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-03",
-    "n": 1,
+    "n": 2,
     "feed": 1
   },
   "novidades_feed": [
