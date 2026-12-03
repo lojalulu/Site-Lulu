@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "1366405",
@@ -54,15 +54,16 @@
       "327731",
       "3117884",
       "334025",
-      "326653"
+      "326653",
+      "331455"
     ]
   },
   "ultimos_pilares": [
-    "estilo",
     "conforto",
     "qualidade",
     "lucratividade",
-    "estilo"
+    "estilo",
+    "conforto"
   ],
   "conhecidos": {
     "kits": [
@@ -372,11 +373,11 @@
       "Kit fechado — ótimo pra começar a revender."
     ],
     "cta_bio": [
-      "Link na bio 🔗",
       "Dá uma espiada no link da bio 💗",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Catálogo completo — link na bio ✨",
-      "Pedido pelo site, link na bio 🛍️"
+      "Pedido pelo site, link na bio 🛍️",
+      "Catálogo inteiro tá no link da bio 👆"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -385,10 +386,10 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "Atacado de peça avulsa, a partir de 10 peças.",
       "Peça avulsa, malha premium.",
       "Peça avulsa premium — você monta o pedido do seu jeito.",
-      "Vendida avulsa, sem precisar levar kit fechado."
+      "Vendida avulsa, sem precisar levar kit fechado.",
+      "É peça avulsa, na malha premium."
     ],
     "qualidade_avulso": [
       "Qualidade superior peça por peça, sem precisar levar kit fechado.",
@@ -415,14 +416,14 @@
       "Manda mensagem que a gente te ajuda a montar o pedido 💬"
     ],
     "conforto": [
-      "Malha que acompanha o corpo sem apertar — conforto o dia inteiro.",
       "Firme sem ser apertada. É isso que a cliente procura.",
       "Feita pra treinar, trabalhar ou só ficar em casa — confortável do mesmo jeito.",
       "Conforto é o que faz a cliente usar toda semana — e indicar.",
       "Modelagem que dá liberdade pra se mexer.",
       "Tecido macio, que não pinica nem esquenta demais.",
       "Veste bem do treino da manhã até o fim do dia.",
-      "Cós que não enrola e não aperta a barriga."
+      "Cós que não enrola e não aperta a barriga.",
+      "Dá pra agachar, correr e alongar sem ficar ajeitando a roupa."
     ],
     "renda_extra": [
       "Quem revende sabe: peça boa e com preço de atacado faz diferença no fim do mês.",
@@ -479,7 +480,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-03",
-    "n": 3,
+    "n": 4,
     "feed": 1
   },
   "novidades_feed": [
