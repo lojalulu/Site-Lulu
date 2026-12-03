@@ -1,13 +1,5 @@
 {
  "ids": [
-  "317954",
-  "2049287",
-  "3709232",
-  "3221685",
-  "3703562",
-  "449556",
-  "4019589",
-  "3249086",
   "3347550",
   "3950065",
   "3950022",
@@ -299,10 +291,17 @@
   "318146",
   "4116139",
   "4430502",
-  "4364027"
+  "4364027",
+  "3405523",
+  "570213",
+  "853848",
+  "317284",
+  "3555118",
+  "2773815",
+  "3950068",
+  "3361887"
  ],
  "ganchos": [
-  "Quer *revender* moda fitness? Veja as condições do atacado",
   "Quer *revender* moda fitness que suas clientes procuram?",
   "Revender fitness e *bater cabeça* com fornecedor?",
   "Com *6 kits*, o frete Vip fica grátis",
@@ -361,11 +360,11 @@
   "Chegaram modelos *novos* no catálogo",
   "Sua legging fitness desbota rápido? Veja dois cuidados simples",
   "Sua foto de *conjunto fitness* pode vender mais",
-  "Quanto custa 1 kit com 5 peças?"
+  "Quanto custa 1 kit com 5 peças?",
+  "Sua cliente treina melhor quando a roupa fitness veste bem?"
  ],
  "ultimo_post": "2026-12-02",
  "angulos": [
-  "treino",
   "plus",
   "tendencia",
   "novidade",
@@ -394,10 +393,10 @@
   "novidade",
   "dica_tecido",
   "dica_vitrine",
-  "preco"
+  "preco",
+  "treino"
  ],
  "formatos": [
-  "rapido",
   "vitrine",
   "classico",
   "rapido",
@@ -426,10 +425,10 @@
   "rapido",
   "classico",
   "vitrine",
-  "rapido"
+  "rapido",
+  "classico"
  ],
  "musicas": [
-  "lofi-reel.mp3",
   "upbeat-alex.mp3",
   "phonk-mountain2.mp3",
   "phonk-hard.mp3",
@@ -458,8 +457,9 @@
   "phonk-hard.mp3",
   "upbeat-corporate.mp3",
   "lofi-reel.mp3",
-  "phonk-mountain2.mp3"
+  "phonk-mountain2.mp3",
+  "upbeat-rock.mp3"
  ],
- "ultimo_post_meio": "2026-12-02",
- "contagem_meio": 27
+ "ultimo_post_meio": "2026-12-03",
+ "contagem_meio": 28
 }
