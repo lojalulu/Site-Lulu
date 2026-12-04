@@ -1,13 +1,5 @@
 {
  "ids": [
-  "2049293",
-  "318143",
-  "2049296",
-  "318126",
-  "3221669",
-  "384571",
-  "3501601",
-  "3311193",
   "3781598",
   "449557",
   "4431155",
@@ -299,10 +291,17 @@
   "3874845",
   "2049282",
   "477732",
-  "3703559"
+  "3703559",
+  "3769137",
+  "906628",
+  "2049307",
+  "3555110",
+  "2107380",
+  "1139922",
+  "2816699",
+  "4430522"
  ],
  "ganchos": [
-  "Com *6 kits*, o frete Vip fica grátis",
   "Suplex que *não fica transparente*",
   "Antes a vitrine dela ficava sem graça",
   "Comece a revender com *4 kits*",
@@ -361,11 +360,11 @@
   "Quanto custa 1 kit com 5 peças?",
   "Sua cliente treina melhor quando a roupa fitness veste bem?",
   "O tecido do kit fitness segura mesmo no agachamento?",
-  "Você sabia que a Lulu tem fábrica própria no Nordeste?"
+  "Você sabia que a Lulu tem fábrica própria no Nordeste?",
+  "Quanto custa um *kit* de moda fitness da Lulu?"
  ],
- "ultimo_post": "2026-12-03",
+ "ultimo_post": "2026-12-04",
  "angulos": [
-  "novidade",
   "fq_loja",
   "tecido",
   "dica_tecido",
@@ -394,10 +393,10 @@
   "preco",
   "treino",
   "tecido",
-  "bastidores"
+  "bastidores",
+  "preco"
  ],
  "formatos": [
-  "rapido",
   "pergunta",
   "classico",
   "rapido",
@@ -426,10 +425,10 @@
   "rapido",
   "classico",
   "pergunta",
-  "rapido"
+  "rapido",
+  "vitrine"
  ],
  "musicas": [
-  "phonk-hard.mp3",
   "phonk-instrumental.mp3",
   "upbeat-alex.mp3",
   "phonk-mountain2.mp3",
@@ -458,7 +457,8 @@
   "phonk-mountain2.mp3",
   "upbeat-rock.mp3",
   "upbeat-atlas.mp3",
-  "phonk-instrumental.mp3"
+  "phonk-instrumental.mp3",
+  "phonk-mountain2.mp3"
  ],
  "ultimo_post_meio": "2026-12-04",
  "contagem_meio": 29
