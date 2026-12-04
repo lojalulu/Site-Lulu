@@ -1,15 +1,15 @@
 {
   "loja": "kits",
-  "produto_id": "477632",
-  "produto_nome": "Pacote com 5 Conjuntos de Short Vies 04 Plus Size",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1687126476_b1176c84ec6a944bb3bc.jpeg",
+  "produto_id": "4019589",
+  "produto_nome": "Pacote com 5 Conjuntos Ref 150 Em Suplex",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1777481809_58171181d599ea48535d.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "🔥 Boa pra quem vende pra academia, vizinhança ou grupo de amigas.\n\nKit fechado, 5 peças, suplex vip.\n\nVê as cores e monta seu pedido pelo link da bio 🔗",
-  "formato_feed": null,
+  "legenda_feed": "👗 Não desbota fácil e não faz bolinha — qualidade que dura.\n\nKit com cores variadas.\n\nLink na bio 🔗\n\n#modafitness",
+  "formato_feed": "produto",
   "carrossel": null,
-  "legenda_reserva": "🔥 Boa pra quem vende pra academia, vizinhança ou grupo de amigas.\n\nKit fechado, 5 peças, suplex vip.\n\nVê as cores e monta seu pedido pelo link da bio 🔗",
-  "pilar": "renda_extra",
+  "legenda_reserva": "👗 Não desbota fácil e não faz bolinha — qualidade que dura.\n\nKit com cores variadas.\n\nLink na bio 🔗\n\n#modafitness",
+  "pilar": "qualidade",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 1
+  "publicar_feed": true,
+  "rodada_do_dia": 2
 }
