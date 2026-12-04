@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "1366405",
@@ -47,7 +47,8 @@
       "3950065",
       "3311193",
       "3874845",
-      "2049299"
+      "2049299",
+      "477632"
     ],
     "avulso": [
       "328359",
@@ -61,11 +62,11 @@
     ]
   },
   "ultimos_pilares": [
-    "lucratividade",
     "estilo",
     "conforto",
     "qualidade",
-    "cliente_ama"
+    "cliente_ama",
+    "renda_extra"
   ],
   "conhecidos": {
     "kits": [
@@ -369,17 +370,17 @@
       "E tem mais: frete grátis pra Salvador e o Brasil inteiro em pedidos a partir de 6 kits 🚚"
     ],
     "tag_kits": [
-      "Vendido em kit fechado, cores sortidas.",
       "Vem em kit fechado de 5, tecido suplex vip.",
       "Kit fechado — ótimo pra começar a revender.",
-      "É kit fechado com 5 peças, em suplex vip."
+      "É kit fechado com 5 peças, em suplex vip.",
+      "Kit fechado, 5 peças, suplex vip."
     ],
     "cta_bio": [
-      "Catálogo completo — link na bio ✨",
       "Pedido pelo site, link na bio 🛍️",
       "Catálogo inteiro tá no link da bio 👆",
       "Link da bio te leva direto pro catálogo 📲",
-      "Dá uma espiada no link da bio 💗"
+      "Dá uma espiada no link da bio 💗",
+      "Vê as cores e monta seu pedido pelo link da bio 🔗"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -428,14 +429,14 @@
       "Dá pra agachar, correr e alongar sem ficar ajeitando a roupa."
     ],
     "renda_extra": [
-      "Quem revende sabe: peça boa e com preço de atacado faz diferença no fim do mês.",
       "Dá pra começar com o pedido mínimo de 4 kits e ir crescendo.",
       "Modelo fácil de mostrar no status e no Instagram.",
       "Peça que você posta no status e já aparece gente perguntando o preço.",
       "Pra quem vende no WhatsApp ou no Instagram, essa peça ajuda a fechar pedido.",
       "Dá pra começar pequeno e ir crescendo — peça que gira bem ajuda muito.",
       "Revender moda fitness é bom porque a cliente sempre volta pra comprar mais.",
-      "Se você revende moda fitness, vale ter esse modelo na vitrine."
+      "Se você revende moda fitness, vale ter esse modelo na vitrine.",
+      "Boa pra quem vende pra academia, vizinhança ou grupo de amigas."
     ],
     "estilo": [
       "Tem cara de peça cara, mas com preço de atacado.",
@@ -481,9 +482,9 @@
     ]
   },
   "contagem_dia": {
-    "data": "2026-12-03",
-    "n": 6,
-    "feed": 2
+    "data": "2026-12-04",
+    "n": 1,
+    "feed": 0
   },
   "novidades_feed": [
     "3378707",
