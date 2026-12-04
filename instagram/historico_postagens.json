@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "1366405",
@@ -49,7 +49,14 @@
       "3874845",
       "2049299",
       "477632",
-      "4019589"
+      "4019589",
+      "318144",
+      "477732",
+      "3950068",
+      "2049282",
+      "477655",
+      "1139922",
+      "3221653"
     ],
     "avulso": [
       "328359",
@@ -64,11 +71,11 @@
     ]
   },
   "ultimos_pilares": [
-    "qualidade",
     "cliente_ama",
     "renda_extra",
     "qualidade",
-    "conforto"
+    "conforto",
+    "renda_extra"
   ],
   "conhecidos": {
     "kits": [
@@ -372,17 +379,17 @@
       "E tem mais: frete grátis pra Salvador e o Brasil inteiro em pedidos a partir de 6 kits 🚚"
     ],
     "tag_kits": [
-      "Kit fechado — ótimo pra começar a revender.",
       "É kit fechado com 5 peças, em suplex vip.",
       "Kit fechado, 5 peças, suplex vip.",
-      "Kit com cores variadas."
+      "Kit com cores variadas.",
+      "Vem em kit fechado de 5, tecido suplex vip."
     ],
     "cta_bio": [
-      "Link da bio te leva direto pro catálogo 📲",
       "Dá uma espiada no link da bio 💗",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Link na bio 🔗",
-      "Catálogo completo — link na bio ✨"
+      "Catálogo completo — link na bio ✨",
+      "Pedido pelo site, link na bio 🛍️"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -411,10 +418,10 @@
       "Frete grátis (Vip) pra Salvador e todo o Brasil 🚚"
     ],
     "preco_kits": [
-      "{quantidade} - só {preco}.",
       "Kit com {quantidade} por {preco}.",
       "{quantidade} por {preco} — já pode revender no seu preço.",
-      "Hoje, {quantidade} saem por {preco}."
+      "Hoje, {quantidade} saem por {preco}.",
+      "{quantidade}: {preco}."
     ],
     "cta_alt": [
       "Ficou com dúvida? Chama no direct 💬",
@@ -431,14 +438,14 @@
       "Costura bem feita, que não incomoda na pele."
     ],
     "renda_extra": [
-      "Dá pra começar com o pedido mínimo de 4 kits e ir crescendo.",
       "Modelo fácil de mostrar no status e no Instagram.",
       "Peça que você posta no status e já aparece gente perguntando o preço.",
       "Pra quem vende no WhatsApp ou no Instagram, essa peça ajuda a fechar pedido.",
       "Dá pra começar pequeno e ir crescendo — peça que gira bem ajuda muito.",
       "Revender moda fitness é bom porque a cliente sempre volta pra comprar mais.",
       "Se você revende moda fitness, vale ter esse modelo na vitrine.",
-      "Boa pra quem vende pra academia, vizinhança ou grupo de amigas."
+      "Boa pra quem vende pra academia, vizinhança ou grupo de amigas.",
+      "Quem revende sabe: peça boa e com preço de atacado faz diferença no fim do mês."
     ],
     "estilo": [
       "Tem cara de peça cara, mas com preço de atacado.",
@@ -485,8 +492,8 @@
   },
   "contagem_dia": {
     "data": "2026-12-04",
-    "n": 3,
-    "feed": 1
+    "n": 4,
+    "feed": 2
   },
   "novidades_feed": [
     "3378707",
@@ -498,7 +505,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "vitrine",
     "info",
     "carrossel_produto",
     "produto",
@@ -517,13 +523,15 @@
     "carrossel_produto",
     "produto",
     "carrossel_produto",
-    "produto"
+    "produto",
+    "info"
   ],
   "temas_info": [
     "lulu",
     "kit",
     "tecido",
     "frete",
-    "como_comprar"
+    "como_comprar",
+    "tamanhos"
   ]
 }

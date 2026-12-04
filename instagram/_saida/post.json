@@ -1,15 +1,21 @@
 {
-  "loja": "avulso",
-  "produto_id": "3340284",
-  "produto_nome": "LEGGING DE BOLSO CANELADA GG",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1777379964_91c83a01bf6d7b7f4641.webp",
+  "loja": "kits",
+  "produto_id": "3221653",
+  "produto_nome": "Pacote com 5 Conjuntos de Short Ref 63 Suplex",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1753794646_93c429a3862218c36705.jpeg.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "🌸 Costura bem feita, que não incomoda na pele.\n\nPeça avulsa, malha premium.\n\nCatálogo completo — link na bio ✨\n\n#modafitness #modafitnesssalvador",
-  "formato_feed": null,
-  "carrossel": null,
-  "legenda_reserva": "🌸 Costura bem feita, que não incomoda na pele.\n\nPeça avulsa, malha premium.\n\nCatálogo completo — link na bio ✨\n\n#modafitness #modafitnesssalvador",
-  "pilar": "conforto",
+  "legenda_feed": "Salva esse guia de tamanhos 📌\n\nSlim (ou sem tamanho no nome): 36 ao 42. Midi: 42/44. Plus/GG: 46 ao 50.\n\nNo site dá pra filtrar os modelos por tamanho.\n\nVê todos os modelos e cores no link da bio 👆",
+  "formato_feed": "info",
+  "carrossel": [
+    "instagram/_saida/carrossel_1.jpg",
+    "instagram/_saida/carrossel_2.jpg",
+    "instagram/_saida/carrossel_3.jpg",
+    "instagram/_saida/carrossel_4.jpg",
+    "instagram/_saida/carrossel_5.jpg"
+  ],
+  "legenda_reserva": "💫 Quem revende sabe: peça boa e com preço de atacado faz diferença no fim do mês.\n\n5 Conjuntos: R$ 200,90.\n\nVem em kit fechado de 5, tecido suplex vip.\n\nPedido pelo site, link na bio 🛍️",
+  "pilar": "renda_extra",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 3
+  "publicar_feed": true,
+  "rodada_do_dia": 4
 }
