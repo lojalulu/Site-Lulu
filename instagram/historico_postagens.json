@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "1366405",
@@ -56,15 +56,16 @@
       "3117884",
       "334025",
       "326653",
-      "331455"
+      "331455",
+      "4307641"
     ]
   },
   "ultimos_pilares": [
-    "qualidade",
     "lucratividade",
     "estilo",
     "conforto",
-    "qualidade"
+    "qualidade",
+    "cliente_ama"
   ],
   "conhecidos": {
     "kits": [
@@ -374,11 +375,11 @@
       "É kit fechado com 5 peças, em suplex vip."
     ],
     "cta_bio": [
-      "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Catálogo completo — link na bio ✨",
       "Pedido pelo site, link na bio 🛍️",
       "Catálogo inteiro tá no link da bio 👆",
-      "Link da bio te leva direto pro catálogo 📲"
+      "Link da bio te leva direto pro catálogo 📲",
+      "Dá uma espiada no link da bio 💗"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -387,10 +388,10 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "Peça avulsa, malha premium.",
       "Peça avulsa premium — você monta o pedido do seu jeito.",
       "Vendida avulsa, sem precisar levar kit fechado.",
-      "É peça avulsa, na malha premium."
+      "É peça avulsa, na malha premium.",
+      "Atacado de peça avulsa, a partir de 10 peças."
     ],
     "qualidade_avulso": [
       "Qualidade superior peça por peça, sem precisar levar kit fechado.",
@@ -402,9 +403,9 @@
       "Malha de qualidade superior, que não perde a forma."
     ],
     "frete_avulso": [
-      "Tem opção de frete grátis (Vip), de 4 a 7 dias úteis 📦",
       "Pedido de peça avulsa com frete grátis (Vip) 📦",
-      "Aproveite a opção de frete grátis (Vip) pra Salvador e o Brasil 🚚"
+      "Aproveite a opção de frete grátis (Vip) pra Salvador e o Brasil 🚚",
+      "Frete grátis (Vip) pra Salvador e todo o Brasil 🚚"
     ],
     "preco_kits": [
       "{quantidade} - só {preco}.",
@@ -473,15 +474,15 @@
       "Custo por peça de atacado, pra você montar sua margem."
     ],
     "cliente_ama": [
-      "Cliente gosta de peça que dá pra usar muito — essa é assim.",
       "Modelagem pensada pra valorizar o corpo sem apertar.",
       "Modelo versátil, que combina com vários estilos.",
-      "Caimento bonito na foto e no corpo — ajuda a vender."
+      "Caimento bonito na foto e no corpo — ajuda a vender.",
+      "Cores variadas no kit: cada cliente acha a cor que gosta."
     ]
   },
   "contagem_dia": {
     "data": "2026-12-03",
-    "n": 5,
+    "n": 6,
     "feed": 2
   },
   "novidades_feed": [
