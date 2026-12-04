@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "1366405",
@@ -59,15 +59,16 @@
       "334025",
       "326653",
       "331455",
-      "4307641"
+      "4307641",
+      "3340284"
     ]
   },
   "ultimos_pilares": [
-    "conforto",
     "qualidade",
     "cliente_ama",
     "renda_extra",
-    "qualidade"
+    "qualidade",
+    "conforto"
   ],
   "conhecidos": {
     "kits": [
@@ -377,11 +378,11 @@
       "Kit com cores variadas."
     ],
     "cta_bio": [
-      "Catálogo inteiro tá no link da bio 👆",
       "Link da bio te leva direto pro catálogo 📲",
       "Dá uma espiada no link da bio 💗",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
-      "Link na bio 🔗"
+      "Link na bio 🔗",
+      "Catálogo completo — link na bio ✨"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -390,10 +391,10 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "Peça avulsa premium — você monta o pedido do seu jeito.",
       "Vendida avulsa, sem precisar levar kit fechado.",
       "É peça avulsa, na malha premium.",
-      "Atacado de peça avulsa, a partir de 10 peças."
+      "Atacado de peça avulsa, a partir de 10 peças.",
+      "Peça avulsa, malha premium."
     ],
     "qualidade_avulso": [
       "Qualidade superior peça por peça, sem precisar levar kit fechado.",
@@ -420,14 +421,14 @@
       "Manda mensagem que a gente te ajuda a montar o pedido 💬"
     ],
     "conforto": [
-      "Firme sem ser apertada. É isso que a cliente procura.",
       "Feita pra treinar, trabalhar ou só ficar em casa — confortável do mesmo jeito.",
       "Conforto é o que faz a cliente usar toda semana — e indicar.",
       "Modelagem que dá liberdade pra se mexer.",
       "Tecido macio, que não pinica nem esquenta demais.",
       "Veste bem do treino da manhã até o fim do dia.",
       "Cós que não enrola e não aperta a barriga.",
-      "Dá pra agachar, correr e alongar sem ficar ajeitando a roupa."
+      "Dá pra agachar, correr e alongar sem ficar ajeitando a roupa.",
+      "Costura bem feita, que não incomoda na pele."
     ],
     "renda_extra": [
       "Dá pra começar com o pedido mínimo de 4 kits e ir crescendo.",
@@ -484,7 +485,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-04",
-    "n": 2,
+    "n": 3,
     "feed": 1
   },
   "novidades_feed": [
