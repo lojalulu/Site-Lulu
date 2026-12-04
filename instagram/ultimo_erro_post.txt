@@ -1,7 +1,0 @@
-2026-12-04 21:21:23 UTC
-Traceback (most recent call last):
-  File "/home/runner/work/Site-Lulu/Site-Lulu/instagram/publicar_instagram.py", line 170, in <module>
-    main()
-  File "/home/runner/work/Site-Lulu/Site-Lulu/instagram/publicar_instagram.py", line 163, in main
-    raise RuntimeError(" | ".join(falhas))
-RuntimeError: feed: Container 18650775892052071 não ficou pronto a tempo. | story: Container 18650775961052071 não ficou pronto a tempo.
