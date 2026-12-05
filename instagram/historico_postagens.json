@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "1366405",
@@ -63,7 +63,8 @@
       "3552957",
       "3361887",
       "3378713",
-      "947443"
+      "947443",
+      "318146"
     ],
     "avulso": [
       "328359",
@@ -81,11 +82,11 @@
     ]
   },
   "ultimos_pilares": [
-    "estilo",
     "lucratividade",
     "qualidade",
     "renda_extra",
-    "estilo"
+    "estilo",
+    "cliente_ama"
   ],
   "conhecidos": {
     "kits": [
@@ -384,22 +385,22 @@
       "Você está entre as primeiras a ver essa peça."
     ],
     "frete_kits": [
-      "Fechando 6 kits, o frete sai grátis pra todo o Brasil 🚚",
       "Frete grátis pra Salvador e qualquer canto do Brasil, a partir de 6 kits no pedido 📦",
-      "E tem mais: frete grátis pra Salvador e o Brasil inteiro em pedidos a partir de 6 kits 🚚"
+      "E tem mais: frete grátis pra Salvador e o Brasil inteiro em pedidos a partir de 6 kits 🚚",
+      "A partir de 6 kits você não paga frete, pra Salvador e pro Brasil todo 📦"
     ],
     "tag_kits": [
-      "Kit com cores variadas.",
       "Vem em kit fechado de 5, tecido suplex vip.",
       "Kit fechado — ótimo pra começar a revender.",
-      "É kit fechado com 5 peças, em suplex vip."
+      "É kit fechado com 5 peças, em suplex vip.",
+      "Vendido em kit fechado, cores sortidas."
     ],
     "cta_bio": [
-      "Os outros modelos estão no link da bio 👆",
       "Catálogo inteiro tá no link da bio 👆",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Link na bio 🔗",
-      "Catálogo completo — link na bio ✨"
+      "Catálogo completo — link na bio ✨",
+      "Link da bio te leva direto pro catálogo 📲"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -494,15 +495,15 @@
       "Preço de atacado de verdade, sem intermediário no meio."
     ],
     "cliente_ama": [
-      "Modelagem pensada pra valorizar o corpo sem apertar.",
       "Modelo versátil, que combina com vários estilos.",
       "Caimento bonito na foto e no corpo — ajuda a vender.",
-      "Cores variadas no kit: cada cliente acha a cor que gosta."
+      "Cores variadas no kit: cada cliente acha a cor que gosta.",
+      "Peça que a cliente usa no treino e no dia a dia."
     ]
   },
   "contagem_dia": {
     "data": "2026-12-05",
-    "n": 4,
+    "n": 5,
     "feed": 2
   },
   "novidades_feed": [
