@@ -1,15 +1,15 @@
 {
-  "loja": "avulso",
-  "produto_id": "3146488",
-  "produto_nome": "MACAQUITO CANELADO DE BOLSO",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1793819636_d1219c741016b60c4e39.webp",
+  "loja": "kits",
+  "produto_id": "947443",
+  "produto_nome": "Pacote com 5 Conjuntos De Short Saia 01",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1701111066_770f165638da099e332c.jpeg",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "💪 Qualidade que a cliente percebe logo no primeiro uso.\n\nVendida avulsa, sem precisar levar kit fechado.\n\nVê as cores e monta seu pedido pelo link da bio 🔗\n\n#modafitnesssalvador #modafitness",
-  "formato_feed": null,
+  "legenda_feed": "👗 Dá pra começar com o pedido mínimo de 4 kits e ir crescendo.\n\nÉ kit fechado com 5 peças, em suplex vip.\n\nLink na bio 🔗\n\n#salvador #modafitnessevangelica #modafitnesssalvador",
+  "formato_feed": "produto",
   "carrossel": null,
-  "legenda_reserva": "💪 Qualidade que a cliente percebe logo no primeiro uso.\n\nVendida avulsa, sem precisar levar kit fechado.\n\nVê as cores e monta seu pedido pelo link da bio 🔗\n\n#modafitnesssalvador #modafitness",
-  "pilar": "qualidade",
+  "legenda_reserva": "👗 Dá pra começar com o pedido mínimo de 4 kits e ir crescendo.\n\nÉ kit fechado com 5 peças, em suplex vip.\n\nLink na bio 🔗\n\n#salvador #modafitnessevangelica #modafitnesssalvador",
+  "pilar": "renda_extra",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 2
+  "publicar_feed": true,
+  "rodada_do_dia": 3
 }
