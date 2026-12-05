@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "1366405",
@@ -56,7 +56,13 @@
       "2049282",
       "477655",
       "1139922",
-      "3221653"
+      "3221653",
+      "2107380",
+      "449556",
+      "4485658",
+      "3552957",
+      "3361887",
+      "3378713"
     ],
     "avulso": [
       "328359",
@@ -72,11 +78,11 @@
     ]
   },
   "ultimos_pilares": [
-    "renda_extra",
     "qualidade",
     "conforto",
     "renda_extra",
-    "estilo"
+    "estilo",
+    "lucratividade"
   ],
   "conhecidos": {
     "kits": [
@@ -380,17 +386,17 @@
       "E tem mais: frete grátis pra Salvador e o Brasil inteiro em pedidos a partir de 6 kits 🚚"
     ],
     "tag_kits": [
-      "É kit fechado com 5 peças, em suplex vip.",
       "Kit fechado, 5 peças, suplex vip.",
       "Kit com cores variadas.",
-      "Vem em kit fechado de 5, tecido suplex vip."
+      "Vem em kit fechado de 5, tecido suplex vip.",
+      "Kit fechado — ótimo pra começar a revender."
     ],
     "cta_bio": [
-      "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Link na bio 🔗",
       "Catálogo completo — link na bio ✨",
       "Pedido pelo site, link na bio 🛍️",
-      "Os outros modelos estão no link da bio 👆"
+      "Os outros modelos estão no link da bio 👆",
+      "Catálogo inteiro tá no link da bio 👆"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -477,12 +483,12 @@
       "Poucas peças disponíveis por enquanto."
     ],
     "lucratividade": [
-      "Atacado com preço pensado pra quem revende.",
       "Faz a conta: divide o valor do kit por 5 e veja quanto sai cada peça.",
       "Custo baixo por peça é o que faz a revenda valer a pena.",
       "Você define seu preço de venda — a margem fica com você.",
       "Comprando direto da fábrica, sem intermediário.",
-      "Custo por peça de atacado, pra você montar sua margem."
+      "Custo por peça de atacado, pra você montar sua margem.",
+      "Preço de atacado de verdade, sem intermediário no meio."
     ],
     "cliente_ama": [
       "Modelagem pensada pra valorizar o corpo sem apertar.",
@@ -492,9 +498,9 @@
     ]
   },
   "contagem_dia": {
-    "data": "2026-12-04",
-    "n": 5,
-    "feed": 2
+    "data": "2026-12-05",
+    "n": 1,
+    "feed": 1
   },
   "novidades_feed": [
     "3378707",
@@ -506,7 +512,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "info",
     "carrossel_produto",
     "produto",
     "carrossel_produto",
@@ -525,7 +530,8 @@
     "produto",
     "carrossel_produto",
     "produto",
-    "info"
+    "info",
+    "vitrine"
   ],
   "temas_info": [
     "lulu",
