@@ -1,15 +1,21 @@
 {
-  "loja": "avulso",
-  "produto_id": "3118780",
-  "produto_nome": "SHORT CICLISTA GG",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1777382213_06d034a3758bf8b066a1.webp",
+  "loja": "kits",
+  "produto_id": "317284",
+  "produto_nome": "Pacote com 5 Conjuntos de Calça Ombro",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1677157136_14804e398d66a4b55a7e.jpeg",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "🛍️ Malha premium, qualidade superior — você sente a diferença assim que veste.\n\nÉ peça avulsa, na malha premium.\n\nDá uma espiada no link da bio 💗",
-  "formato_feed": null,
-  "carrossel": null,
-  "legenda_reserva": "🛍️ Malha premium, qualidade superior — você sente a diferença assim que veste.\n\nÉ peça avulsa, na malha premium.\n\nDá uma espiada no link da bio 💗",
-  "pilar": "qualidade",
+  "legenda_feed": "Você já conhece a história da Lulu? 💗\n\nNascemos em Salvador e temos fábrica própria em Recife desde 2013.\n\nHoje a vitrine é toda online: luluextra.com.\n\nEnvia pra sua sócia de revenda ver também 💌\n\nMonte seu pedido em luluextra.com (link na bio) 🛍️\n\n#modafitnesssalvador #salvador #modafitness",
+  "formato_feed": "info",
+  "carrossel": [
+    "instagram/_saida/carrossel_1.jpg",
+    "instagram/_saida/carrossel_2.jpg",
+    "instagram/_saida/carrossel_3.jpg",
+    "instagram/_saida/carrossel_4.jpg",
+    "instagram/_saida/carrossel_5.jpg"
+  ],
+  "legenda_reserva": "⭐ Cores que chamam atenção na vitrine e no seu status.\n\n5 Conjuntos - só R$ 200,90.\n\nFechando 6 kits, o frete sai grátis pra todo o Brasil 🚚\n\nKit fechado, 5 peças, suplex vip.\n\nCatálogo inteiro tá no link da bio 👆\n\n#salvador #rendaextra",
+  "pilar": "estilo",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 2
+  "publicar_feed": true,
+  "rodada_do_dia": 3
 }
