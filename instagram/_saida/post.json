@@ -1,20 +1,15 @@
 {
-  "loja": "kits",
-  "produto_id": "3221685",
-  "produto_nome": "Pacote com 5 Conjuntos de Calça Ref 68 Suplex",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1753795269_e4b3c9186dc8b5104c2e.jpeg.webp",
+  "loja": "avulso",
+  "produto_id": "3118780",
+  "produto_nome": "SHORT CICLISTA GG",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1777382213_06d034a3758bf8b066a1.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "Olha esse kit por todos os lados 👉\n\nConjuntos de Calça Ref 68 Suplex\n\n5 Conjuntos por R$ 248,90. Cores variadas em cada kit.\n\nA partir de 6 kits, o frete Vip é grátis.\n\nVê todos os modelos e cores no link da bio 👆\n\n#salvador #modafitnessevangelica",
-  "formato_feed": "carrossel_produto",
-  "carrossel": [
-    "instagram/_saida/carrossel_1.jpg",
-    "instagram/_saida/carrossel_2.jpg",
-    "instagram/_saida/carrossel_3.jpg",
-    "instagram/_saida/carrossel_4.jpg"
-  ],
-  "legenda_reserva": "🌸 Elástico que não marca, tecido que respira. Conforto de verdade.\n\nKit com cores variadas.\n\nOs outros modelos estão no link da bio 👆",
-  "pilar": "conforto",
+  "legenda_feed": "🛍️ Malha premium, qualidade superior — você sente a diferença assim que veste.\n\nÉ peça avulsa, na malha premium.\n\nDá uma espiada no link da bio 💗",
+  "formato_feed": null,
+  "carrossel": null,
+  "legenda_reserva": "🛍️ Malha premium, qualidade superior — você sente a diferença assim que veste.\n\nÉ peça avulsa, na malha premium.\n\nDá uma espiada no link da bio 💗",
+  "pilar": "qualidade",
   "eh_lancamento": false,
-  "publicar_feed": true,
-  "rodada_do_dia": 1
+  "publicar_feed": false,
+  "rodada_do_dia": 2
 }
