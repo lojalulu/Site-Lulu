@@ -1,21 +1,15 @@
 {
-  "loja": "kits",
-  "produto_id": "317284",
-  "produto_nome": "Pacote com 5 Conjuntos de Calça Ombro",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1677157136_14804e398d66a4b55a7e.jpeg",
+  "loja": "avulso",
+  "produto_id": "4588258",
+  "produto_nome": "CONJ DE SHORT CANELADO",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1793131989_326e1f4284c61353b0c0.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "Você já conhece a história da Lulu? 💗\n\nNascemos em Salvador e temos fábrica própria em Recife desde 2013.\n\nHoje a vitrine é toda online: luluextra.com.\n\nEnvia pra sua sócia de revenda ver também 💌\n\nMonte seu pedido em luluextra.com (link na bio) 🛍️\n\n#modafitnesssalvador #salvador #modafitness",
-  "formato_feed": "info",
-  "carrossel": [
-    "instagram/_saida/carrossel_1.jpg",
-    "instagram/_saida/carrossel_2.jpg",
-    "instagram/_saida/carrossel_3.jpg",
-    "instagram/_saida/carrossel_4.jpg",
-    "instagram/_saida/carrossel_5.jpg"
-  ],
-  "legenda_reserva": "⭐ Cores que chamam atenção na vitrine e no seu status.\n\n5 Conjuntos - só R$ 200,90.\n\nFechando 6 kits, o frete sai grátis pra todo o Brasil 🚚\n\nKit fechado, 5 peças, suplex vip.\n\nCatálogo inteiro tá no link da bio 👆\n\n#salvador #rendaextra",
-  "pilar": "estilo",
+  "legenda_feed": "💗 Compra no kit e o valor por peça fica mais em conta.\n\nTem opção de frete grátis (Vip), de 4 a 7 dias úteis 📦\n\nPeça avulsa, malha premium.\n\nLink na bio 🔗\n\n#rendaextra #salvador",
+  "formato_feed": null,
+  "carrossel": null,
+  "legenda_reserva": "💗 Compra no kit e o valor por peça fica mais em conta.\n\nTem opção de frete grátis (Vip), de 4 a 7 dias úteis 📦\n\nPeça avulsa, malha premium.\n\nLink na bio 🔗\n\n#rendaextra #salvador",
+  "pilar": "lucratividade",
   "eh_lancamento": false,
-  "publicar_feed": true,
-  "rodada_do_dia": 3
+  "publicar_feed": false,
+  "rodada_do_dia": 4
 }
