@@ -1,13 +1,5 @@
 {
  "ids": [
-  "4485653",
-  "3552957",
-  "402269",
-  "853903",
-  "3724372",
-  "3249117",
-  "477630",
-  "3703565",
   "1026249",
   "3405521",
   "317277",
@@ -299,10 +291,17 @@
   "318126",
   "3221669",
   "3378707",
-  "384571"
+  "384571",
+  "3311193",
+  "3781598",
+  "449557",
+  "4431155",
+  "2967282",
+  "384568",
+  "4210537",
+  "318110"
  ],
  "ganchos": [
-  "Sua legging dura mais com dois cuidados simples",
   "Sua cliente *plus size* também treina",
   "De onde vem a *Lulu*?",
   "Modelos *novos* toda semana",
@@ -361,11 +360,11 @@
   "Quanto custa um *kit* de moda fitness da Lulu?",
   "Dá pra montar uma loja online sem CNPJ?",
   "Chegaram modelos *novos* no catálogo",
-  "Roupa boa *muda o treino* da sua cliente"
+  "Roupa boa *muda o treino* da sua cliente",
+  "Cansada de pagar *frete caro* no atacado?"
  ],
- "ultimo_post": "2026-12-05",
+ "ultimo_post": "2026-12-06",
  "angulos": [
-  "novidade",
   "bastidores",
   "pix",
   "mito",
@@ -394,10 +393,10 @@
   "preco",
   "fq_comeco",
   "novidade",
-  "treino"
+  "treino",
+  "frete"
  ],
  "formatos": [
-  "pergunta",
   "vitrine",
   "rapido",
   "pergunta",
@@ -426,10 +425,10 @@
   "vitrine",
   "pergunta",
   "rapido",
-  "classico"
+  "classico",
+  "vitrine"
  ],
  "musicas": [
-  "phonk-brasileiro.mp3",
   "phonk-instrumental.mp3",
   "phonk-hard.mp3",
   "phonk-subclair.mp3",
@@ -458,7 +457,8 @@
   "phonk-mountain2.mp3",
   "phonk-solarflex.mp3",
   "phonk-brasileiro.mp3",
-  "upbeat-atlas.mp3"
+  "upbeat-atlas.mp3",
+  "phonk-mountain2.mp3"
  ],
  "ultimo_post_meio": "2026-12-06",
  "contagem_meio": 31
