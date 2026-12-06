@@ -64,7 +64,8 @@
       "3361887",
       "3378713",
       "947443",
-      "318146"
+      "318146",
+      "3221685"
     ],
     "avulso": [
       "328359",
@@ -82,11 +83,11 @@
     ]
   },
   "ultimos_pilares": [
-    "lucratividade",
     "qualidade",
     "renda_extra",
     "estilo",
-    "cliente_ama"
+    "cliente_ama",
+    "conforto"
   ],
   "conhecidos": {
     "kits": [
@@ -390,17 +391,17 @@
       "A partir de 6 kits você não paga frete, pra Salvador e pro Brasil todo 📦"
     ],
     "tag_kits": [
-      "Vem em kit fechado de 5, tecido suplex vip.",
       "Kit fechado — ótimo pra começar a revender.",
       "É kit fechado com 5 peças, em suplex vip.",
-      "Vendido em kit fechado, cores sortidas."
+      "Vendido em kit fechado, cores sortidas.",
+      "Kit com cores variadas."
     ],
     "cta_bio": [
-      "Catálogo inteiro tá no link da bio 👆",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Link na bio 🔗",
       "Catálogo completo — link na bio ✨",
-      "Link da bio te leva direto pro catálogo 📲"
+      "Link da bio te leva direto pro catálogo 📲",
+      "Os outros modelos estão no link da bio 👆"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -439,14 +440,14 @@
       "Manda mensagem que a gente te ajuda a montar o pedido 💬"
     ],
     "conforto": [
-      "Feita pra treinar, trabalhar ou só ficar em casa — confortável do mesmo jeito.",
       "Conforto é o que faz a cliente usar toda semana — e indicar.",
       "Modelagem que dá liberdade pra se mexer.",
       "Tecido macio, que não pinica nem esquenta demais.",
       "Veste bem do treino da manhã até o fim do dia.",
       "Cós que não enrola e não aperta a barriga.",
       "Dá pra agachar, correr e alongar sem ficar ajeitando a roupa.",
-      "Costura bem feita, que não incomoda na pele."
+      "Costura bem feita, que não incomoda na pele.",
+      "Elástico que não marca, tecido que respira. Conforto de verdade."
     ],
     "renda_extra": [
       "Peça que você posta no status e já aparece gente perguntando o preço.",
@@ -502,9 +503,9 @@
     ]
   },
   "contagem_dia": {
-    "data": "2026-12-05",
-    "n": 5,
-    "feed": 2
+    "data": "2026-12-06",
+    "n": 1,
+    "feed": 1
   },
   "novidades_feed": [
     "3378707",
@@ -516,7 +517,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "produto",
     "carrossel_produto",
     "vitrine",
     "info",
@@ -535,7 +535,8 @@
     "produto",
     "info",
     "vitrine",
-    "produto"
+    "produto",
+    "carrossel_produto"
   ],
   "temas_info": [
     "lulu",

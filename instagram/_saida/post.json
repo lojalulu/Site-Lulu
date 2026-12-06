@@ -1,15 +1,20 @@
 {
   "loja": "kits",
-  "produto_id": "318146",
-  "produto_nome": "Pacote Com 5 Conjuntos Calça Midi Viés 02",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1674044486_4a172bf795e449b57a1e.png",
+  "produto_id": "3221685",
+  "produto_nome": "Pacote com 5 Conjuntos de Calça Ref 68 Suplex",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1753795269_e4b3c9186dc8b5104c2e.jpeg.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "💫 Peça que a cliente usa no treino e no dia a dia.\n\nA partir de 6 kits você não paga frete, pra Salvador e pro Brasil todo 📦\n\nVendido em kit fechado, cores sortidas.\n\nLink da bio te leva direto pro catálogo 📲\n\n#modafitnesssalvador",
-  "formato_feed": null,
-  "carrossel": null,
-  "legenda_reserva": "💫 Peça que a cliente usa no treino e no dia a dia.\n\nA partir de 6 kits você não paga frete, pra Salvador e pro Brasil todo 📦\n\nVendido em kit fechado, cores sortidas.\n\nLink da bio te leva direto pro catálogo 📲\n\n#modafitnesssalvador",
-  "pilar": "cliente_ama",
+  "legenda_feed": "Olha esse kit por todos os lados 👉\n\nConjuntos de Calça Ref 68 Suplex\n\n5 Conjuntos por R$ 248,90. Cores variadas em cada kit.\n\nA partir de 6 kits, o frete Vip é grátis.\n\nVê todos os modelos e cores no link da bio 👆\n\n#salvador #modafitnessevangelica",
+  "formato_feed": "carrossel_produto",
+  "carrossel": [
+    "instagram/_saida/carrossel_1.jpg",
+    "instagram/_saida/carrossel_2.jpg",
+    "instagram/_saida/carrossel_3.jpg",
+    "instagram/_saida/carrossel_4.jpg"
+  ],
+  "legenda_reserva": "🌸 Elástico que não marca, tecido que respira. Conforto de verdade.\n\nKit com cores variadas.\n\nOs outros modelos estão no link da bio 👆",
+  "pilar": "conforto",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 5
+  "publicar_feed": true,
+  "rodada_do_dia": 1
 }
