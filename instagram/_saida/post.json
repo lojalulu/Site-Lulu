@@ -1,15 +1,23 @@
 {
   "loja": "kits",
-  "produto_id": "4613760",
-  "produto_nome": "Pacote com 5 Conjunto Uv Ref 12 Poliamida",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1793827404_53a599aabdc23d24112f.webp",
+  "produto_id": "402269",
+  "produto_nome": "PACOTE COM 5 CONJUNTOS DE CALÇA MIDI SIZE DE VIES",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1681733286_bd040482acd76c7fe05e.jpeg",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "🌸 Suplex vip, zero transparência.\n\nVem em kit fechado de 5, tecido suplex vip.\n\nCatálogo completo — link na bio ✨\n\n#rendaextra",
-  "formato_feed": null,
-  "carrossel": null,
-  "legenda_reserva": "🌸 Suplex vip, zero transparência.\n\nVem em kit fechado de 5, tecido suplex vip.\n\nCatálogo completo — link na bio ✨\n\n#rendaextra",
-  "pilar": "qualidade",
+  "legenda_feed": "Qual desses entra no seu pedido? 👇\n\n• 5 Unidades por R$ 320,90 — Corta vento transversal pacote 5 unidades\n• 5 Conjuntos por R$ 160,90 — Conjuntos De Short Saia 02\n• 10 Blusa por R$ 248,90 — Blusa Uv Unisexx\n• 5 Conjuntos por R$ 160,90 — Conjuntos Short Viés 04\n• 5 Conjuntos por R$ 200,90 — Conjuntos Short Plus Size Faixa Cós\n\nPedido mínimo de 4 kits • frete Vip grátis a partir de 6 • Pix com 10% de desconto nas peças.\n\nManda esse post pra quem vai revender com você 💌\n\nMonte seu pedido em luluextra.com (link na bio) 🛍️",
+  "formato_feed": "vitrine",
+  "carrossel": [
+    "instagram/_saida/carrossel_1.jpg",
+    "instagram/_saida/carrossel_2.jpg",
+    "instagram/_saida/carrossel_3.jpg",
+    "instagram/_saida/carrossel_4.jpg",
+    "instagram/_saida/carrossel_5.jpg",
+    "instagram/_saida/carrossel_6.jpg",
+    "instagram/_saida/carrossel_7.jpg"
+  ],
+  "legenda_reserva": "🛍️ Feita pra treinar, trabalhar ou só ficar em casa — confortável do mesmo jeito.\n\nÉ kit fechado com 5 peças, em suplex vip.\n\nVê as cores e monta seu pedido pelo link da bio 🔗\n\n#salvador #modafitnessevangelica #modafitness",
+  "pilar": "conforto",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 5
+  "publicar_feed": true,
+  "rodada_do_dia": 1
 }
