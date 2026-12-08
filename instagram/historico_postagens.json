@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "1366405",
@@ -106,15 +106,16 @@
       "4513458",
       "3118780",
       "4588258",
-      "331427"
+      "331427",
+      "331423"
     ]
   },
   "ultimos_pilares": [
-    "conforto",
     "lucratividade",
     "estilo",
     "qualidade",
-    "lucratividade"
+    "lucratividade",
+    "cliente_ama"
   ],
   "conhecidos": {
     "kits": [
@@ -437,10 +438,10 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "Peça avulsa premium — você monta o pedido do seu jeito.",
       "É peça avulsa, na malha premium.",
       "Peça avulsa, malha premium.",
-      "Você escolhe peça por peça (mínimo de 10 no pedido)."
+      "Você escolhe peça por peça (mínimo de 10 no pedido).",
+      "Atacado de peça avulsa, a partir de 10 peças."
     ],
     "qualidade_avulso": [
       "Toque macio, tecido encorpado, acabamento de loja boa.",
@@ -452,9 +453,9 @@
       "Malha premium, qualidade superior — você sente a diferença assim que veste."
     ],
     "frete_avulso": [
-      "Aproveite a opção de frete grátis (Vip) pra Salvador e o Brasil 🚚",
       "Frete grátis (Vip) pra Salvador e todo o Brasil 🚚",
-      "Tem opção de frete grátis (Vip), de 4 a 7 dias úteis 📦"
+      "Tem opção de frete grátis (Vip), de 4 a 7 dias úteis 📦",
+      "Pedido de peça avulsa com frete grátis (Vip) 📦"
     ],
     "preco_kits": [
       "{quantidade} por {preco} — já pode revender no seu preço.",
@@ -463,8 +464,8 @@
       "{quantidade} - só {preco}."
     ],
     "cta_alt": [
-      "Ficou com dúvida? Chama no direct 💬",
-      "Manda mensagem que a gente te ajuda a montar o pedido 💬"
+      "Manda mensagem que a gente te ajuda a montar o pedido 💬",
+      "Me chama no direct que te passo os detalhes 💬"
     ],
     "conforto": [
       "Modelagem que dá liberdade pra se mexer.",
@@ -523,15 +524,15 @@
       "Atacado com preço pensado pra quem revende."
     ],
     "cliente_ama": [
-      "Modelo versátil, que combina com vários estilos.",
       "Caimento bonito na foto e no corpo — ajuda a vender.",
       "Cores variadas no kit: cada cliente acha a cor que gosta.",
-      "Peça que a cliente usa no treino e no dia a dia."
+      "Peça que a cliente usa no treino e no dia a dia.",
+      "Modelagem pensada pra valorizar o corpo sem apertar."
     ]
   },
   "contagem_dia": {
     "data": "2026-12-08",
-    "n": 2,
+    "n": 3,
     "feed": 2
   },
   "novidades_feed": [
