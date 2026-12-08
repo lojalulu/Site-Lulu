@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "1366405",
@@ -103,15 +103,16 @@
       "3146488",
       "4513458",
       "3118780",
-      "4588258"
+      "4588258",
+      "331427"
     ]
   },
   "ultimos_pilares": [
-    "estilo",
     "lucratividade",
     "qualidade",
     "conforto",
-    "lucratividade"
+    "lucratividade",
+    "estilo"
   ],
   "conhecidos": {
     "kits": [
@@ -421,11 +422,11 @@
       "Vendido em kit fechado, cores sortidas."
     ],
     "cta_bio": [
-      "Catálogo inteiro tá no link da bio 👆",
       "Link na bio 🔗",
       "Catálogo completo — link na bio ✨",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
-      "Os outros modelos estão no link da bio 👆"
+      "Os outros modelos estão no link da bio 👆",
+      "Pedido pelo site, link na bio 🛍️"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -434,10 +435,10 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "Vendida avulsa, sem precisar levar kit fechado.",
       "Peça avulsa premium — você monta o pedido do seu jeito.",
       "É peça avulsa, na malha premium.",
-      "Peça avulsa, malha premium."
+      "Peça avulsa, malha premium.",
+      "Você escolhe peça por peça (mínimo de 10 no pedido)."
     ],
     "qualidade_avulso": [
       "Toque macio, tecido encorpado, acabamento de loja boa.",
@@ -484,14 +485,14 @@
       "Dá pra começar com o pedido mínimo de 4 kits e ir crescendo."
     ],
     "estilo": [
-      "Modelagem atual, cores que estão em alta — moda fitness que também é moda de rua.",
       "Peça que fica linda na foto — ajuda muito na hora de divulgar.",
       "Aquele visual que a cliente vê no feed e já quer pro guarda-roupa.",
       "Sai da academia e já segue o dia sem trocar de roupa.",
       "Detalhes que fazem diferença e deixam o conjunto mais bonito.",
       "Modelo que não sai de moda de uma estação pra outra.",
       "Combina com tênis, sandália ou papete — serve pra tudo.",
-      "Cores que chamam atenção na vitrine e no seu status."
+      "Cores que chamam atenção na vitrine e no seu status.",
+      "Visual arrumado sem esforço nenhum."
     ],
     "qualidade_kits": [
       "Pode fazer o teste do agachamento: zero transparência.",
@@ -528,7 +529,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-07",
-    "n": 2,
+    "n": 3,
     "feed": 2
   },
   "novidades_feed": [
