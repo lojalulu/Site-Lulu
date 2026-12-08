@@ -44,6 +44,15 @@
       "visitantes": null,
       "pedidos": null,
       "valor": null
+    },
+    "2026-11-30": {
+      "alcance": 1608,
+      "views": 5091,
+      "cliques_links": 2,
+      "seguidores": 46781,
+      "visitantes": 24,
+      "pedidos": 0,
+      "valor": 0
     }
   }
 }
