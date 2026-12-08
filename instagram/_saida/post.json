@@ -1,15 +1,18 @@
 {
   "loja": "kits",
-  "produto_id": "2049307",
-  "produto_nome": "Pacote com 5 Conjuntos de Calça Estampado Plus Faixa",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1721258274_e6295fc22de3a0f9e974.jpeg.webp",
+  "produto_id": "318133",
+  "produto_nome": "Pacote Com 5 Conjuntos Plus Size Viés 02",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1674043997_e056926556cf494f2fb6.jpeg",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "🏋️‍♀️ Suplex vip que segura bem e não deixa marquinha.\n\nKit fechado — ótimo pra começar a revender.\n\nLink da bio te leva direto pro catálogo 📲\n\n#modafitnesssalvador #modafitnessevangelica",
-  "formato_feed": "produto",
-  "carrossel": null,
-  "legenda_reserva": "🏋️‍♀️ Suplex vip que segura bem e não deixa marquinha.\n\nKit fechado — ótimo pra começar a revender.\n\nLink da bio te leva direto pro catálogo 📲\n\n#modafitnesssalvador #modafitnessevangelica",
-  "pilar": "qualidade",
+  "legenda_feed": "Arrasta pra ver esse kit de todos os ângulos 👉\n\nConjuntos Plus Size Viés 02\n\n5 Conjuntos por R$ 228,90. Cores variadas em cada kit.\n\nA partir de 6 kits, o frete Vip é grátis.\n\nMonte seu pedido em luluextra.com (link na bio) 🛍️\n\n#rendaextra #salvador",
+  "formato_feed": "carrossel_produto",
+  "carrossel": [
+    "instagram/_saida/carrossel_1.jpg",
+    "instagram/_saida/carrossel_2.jpg"
+  ],
+  "legenda_reserva": "🌸 Atacado com preço pensado pra quem revende.\n\nKit com cores variadas.\n\nLink na bio 🔗\n\n#modafitnessevangelica",
+  "pilar": "lucratividade",
   "eh_lancamento": false,
   "publicar_feed": true,
-  "rodada_do_dia": 1
+  "rodada_do_dia": 2
 }
