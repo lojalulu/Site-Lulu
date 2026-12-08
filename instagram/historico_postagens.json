@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "1366405",
@@ -89,7 +89,8 @@
       "3347522",
       "318143",
       "2049307",
-      "318133"
+      "318133",
+      "3388638"
     ],
     "avulso": [
       "328359",
@@ -111,11 +112,11 @@
     ]
   },
   "ultimos_pilares": [
-    "lucratividade",
     "estilo",
     "qualidade",
     "lucratividade",
-    "cliente_ama"
+    "cliente_ama",
+    "conforto"
   ],
   "conhecidos": {
     "kits": [
@@ -419,17 +420,17 @@
       "Fechando 6 kits, o frete sai grátis pra todo o Brasil 🚚"
     ],
     "tag_kits": [
-      "É kit fechado com 5 peças, em suplex vip.",
       "Vendido em kit fechado, cores sortidas.",
       "Kit fechado — ótimo pra começar a revender.",
-      "Kit com cores variadas."
+      "Kit com cores variadas.",
+      "Kit fechado, 5 peças, suplex vip."
     ],
     "cta_bio": [
-      "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Os outros modelos estão no link da bio 👆",
       "Pedido pelo site, link na bio 🛍️",
       "Link da bio te leva direto pro catálogo 📲",
-      "Link na bio 🔗"
+      "Link na bio 🔗",
+      "Catálogo completo — link na bio ✨"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -468,14 +469,14 @@
       "Me chama no direct que te passo os detalhes 💬"
     ],
     "conforto": [
-      "Modelagem que dá liberdade pra se mexer.",
       "Tecido macio, que não pinica nem esquenta demais.",
       "Veste bem do treino da manhã até o fim do dia.",
       "Cós que não enrola e não aperta a barriga.",
       "Dá pra agachar, correr e alongar sem ficar ajeitando a roupa.",
       "Costura bem feita, que não incomoda na pele.",
       "Elástico que não marca, tecido que respira. Conforto de verdade.",
-      "Feita pra treinar, trabalhar ou só ficar em casa — confortável do mesmo jeito."
+      "Feita pra treinar, trabalhar ou só ficar em casa — confortável do mesmo jeito.",
+      "Peça leve, que não pesa nem nos dias mais quentes."
     ],
     "renda_extra": [
       "Peça que você posta no status e já aparece gente perguntando o preço.",
@@ -532,7 +533,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-08",
-    "n": 3,
+    "n": 4,
     "feed": 2
   },
   "novidades_feed": [
