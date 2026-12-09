@@ -95,7 +95,8 @@
       "684191",
       "4514241",
       "4485653",
-      "4430522"
+      "4430522",
+      "3347483"
     ],
     "avulso": [
       "328359",
@@ -118,11 +119,11 @@
     ]
   },
   "ultimos_pilares": [
-    "lucratividade",
     "cliente_ama",
     "conforto",
     "renda_extra",
-    "estilo"
+    "estilo",
+    "cliente_ama"
   ],
   "conhecidos": {
     "kits": [
@@ -426,17 +427,17 @@
       "Fechando 6 kits, o frete sai grátis pra todo o Brasil 🚚"
     ],
     "tag_kits": [
-      "Kit fechado — ótimo pra começar a revender.",
       "Kit com cores variadas.",
       "Kit fechado, 5 peças, suplex vip.",
-      "Vem em kit fechado de 5, tecido suplex vip."
+      "Vem em kit fechado de 5, tecido suplex vip.",
+      "É kit fechado com 5 peças, em suplex vip."
     ],
     "cta_bio": [
-      "Pedido pelo site, link na bio 🛍️",
       "Link da bio te leva direto pro catálogo 📲",
       "Link na bio 🔗",
       "Catálogo completo — link na bio ✨",
-      "Vê as cores e monta seu pedido pelo link da bio 🔗"
+      "Vê as cores e monta seu pedido pelo link da bio 🔗",
+      "Catálogo inteiro tá no link da bio 👆"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -531,16 +532,16 @@
       "Atacado com preço pensado pra quem revende."
     ],
     "cliente_ama": [
-      "Caimento bonito na foto e no corpo — ajuda a vender.",
       "Cores variadas no kit: cada cliente acha a cor que gosta.",
       "Peça que a cliente usa no treino e no dia a dia.",
-      "Modelagem pensada pra valorizar o corpo sem apertar."
+      "Modelagem pensada pra valorizar o corpo sem apertar.",
+      "Cliente gosta de peça que dá pra usar muito — essa é assim."
     ]
   },
   "contagem_dia": {
     "data": "2026-12-09",
-    "n": 1,
-    "feed": 1
+    "n": 2,
+    "feed": 2
   },
   "novidades_feed": [
     "3378707",
@@ -552,7 +553,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "vitrine",
     "carrossel_produto",
     "produto",
     "carrossel_produto",
@@ -571,7 +571,8 @@
     "info",
     "produto",
     "carrossel_produto",
-    "vitrine"
+    "vitrine",
+    "produto"
   ],
   "temas_info": [
     "lulu",
