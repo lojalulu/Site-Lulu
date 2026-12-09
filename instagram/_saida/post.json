@@ -1,15 +1,23 @@
 {
-  "loja": "avulso",
-  "produto_id": "4323187",
-  "produto_nome": "CALÇA FLARE 001",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1793132751_8d0e10dea3a984b36ce1.webp",
+  "loja": "kits",
+  "produto_id": "4430522",
+  "produto_nome": "Pacote com 5 Conjuntos de Short Duplo em Tactel+ Corta Vento Ref 04",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1788227152_96f27bf71f1d5a9158ef.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "🌸 Modelo fácil de mostrar no status e no Instagram.\n\nPeça avulsa premium — você monta o pedido do seu jeito.\n\nChama no direct que a gente te ajuda 💬",
-  "formato_feed": null,
-  "carrossel": null,
-  "legenda_reserva": "🌸 Modelo fácil de mostrar no status e no Instagram.\n\nPeça avulsa premium — você monta o pedido do seu jeito.\n\nChama no direct que a gente te ajuda 💬",
-  "pilar": "renda_extra",
+  "legenda_feed": "Separei 5 kits pra você conferir 👇\n\n• 5 Conjuntos por R$ 320,90 — Conjuntos de Short Duplo em Tactel+ Corta…\n• 5 Conjuntos por R$ 264,90 — Conjuntos de Short 04 Suplex PLUS SIZE\n• 5 Macaquinhos por R$ 160,90 — Macaquinhos Curto Ref 06\n• 5 Corta Vento por R$ 160,90 — Corta Vento Ref 04 Tactel\n• 5 Macaquinhos por R$ 512,90 — Macaquinhos De Poliamida Canelado Ref 07\n\nPedido mínimo de 4 kits • frete Vip grátis a partir de 6 • Pix com 10% de desconto nas peças.\n\nMonte seu pedido em luluextra.com (link na bio) 🛍️\n\n#modafitness",
+  "formato_feed": "vitrine",
+  "carrossel": [
+    "instagram/_saida/carrossel_1.jpg",
+    "instagram/_saida/carrossel_2.jpg",
+    "instagram/_saida/carrossel_3.jpg",
+    "instagram/_saida/carrossel_4.jpg",
+    "instagram/_saida/carrossel_5.jpg",
+    "instagram/_saida/carrossel_6.jpg",
+    "instagram/_saida/carrossel_7.jpg"
+  ],
+  "legenda_reserva": "⭐ Tem cara de peça cara, mas com preço de atacado.\n\nR$ 320,90 no kit com 5 Conjuntos.\n\nVem em kit fechado de 5, tecido suplex vip.\n\nVê as cores e monta seu pedido pelo link da bio 🔗\n\n#salvador #modafitness #rendaextra",
+  "pilar": "estilo",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 5
+  "publicar_feed": true,
+  "rodada_do_dia": 1
 }
