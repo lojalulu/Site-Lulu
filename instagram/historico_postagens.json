@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "1366405",
@@ -96,7 +96,8 @@
       "4514241",
       "4485653",
       "4430522",
-      "3347483"
+      "3347483",
+      "684178"
     ],
     "avulso": [
       "328359",
@@ -120,11 +121,11 @@
     ]
   },
   "ultimos_pilares": [
-    "conforto",
     "renda_extra",
     "estilo",
     "cliente_ama",
-    "conforto"
+    "conforto",
+    "estilo"
   ],
   "conhecidos": {
     "kits": [
@@ -428,17 +429,17 @@
       "Fechando 6 kits, o frete sai grátis pra todo o Brasil 🚚"
     ],
     "tag_kits": [
-      "Kit com cores variadas.",
       "Kit fechado, 5 peças, suplex vip.",
       "Vem em kit fechado de 5, tecido suplex vip.",
-      "É kit fechado com 5 peças, em suplex vip."
+      "É kit fechado com 5 peças, em suplex vip.",
+      "Vendido em kit fechado, cores sortidas."
     ],
     "cta_bio": [
-      "Link na bio 🔗",
       "Catálogo completo — link na bio ✨",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Catálogo inteiro tá no link da bio 👆",
-      "Os outros modelos estão no link da bio 👆"
+      "Os outros modelos estão no link da bio 👆",
+      "Pedido pelo site, link na bio 🛍️"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -497,14 +498,14 @@
       "Modelo fácil de mostrar no status e no Instagram."
     ],
     "estilo": [
-      "Aquele visual que a cliente vê no feed e já quer pro guarda-roupa.",
       "Sai da academia e já segue o dia sem trocar de roupa.",
       "Detalhes que fazem diferença e deixam o conjunto mais bonito.",
       "Modelo que não sai de moda de uma estação pra outra.",
       "Combina com tênis, sandália ou papete — serve pra tudo.",
       "Cores que chamam atenção na vitrine e no seu status.",
       "Visual arrumado sem esforço nenhum.",
-      "Tem cara de peça cara, mas com preço de atacado."
+      "Tem cara de peça cara, mas com preço de atacado.",
+      "Moda fitness que dá pra usar no mercado, no passeio e na academia."
     ],
     "qualidade_kits": [
       "Todas as peças do kit no mesmo padrão de qualidade.",
@@ -540,9 +541,9 @@
     ]
   },
   "contagem_dia": {
-    "data": "2026-12-09",
-    "n": 3,
-    "feed": 2
+    "data": "2026-12-10",
+    "n": 1,
+    "feed": 1
   },
   "novidades_feed": [
     "3378707",
@@ -554,7 +555,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "carrossel_produto",
     "produto",
     "carrossel_produto",
     "produto",
@@ -573,7 +573,8 @@
     "produto",
     "carrossel_produto",
     "vitrine",
-    "produto"
+    "produto",
+    "carrossel_produto"
   ],
   "temas_info": [
     "lulu",
