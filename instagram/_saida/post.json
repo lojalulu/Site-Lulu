@@ -1,15 +1,15 @@
 {
-  "loja": "kits",
-  "produto_id": "3347483",
-  "produto_nome": "Pacote com 5 Conjuntos de Short Bolso 04 Plus Suplex",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1757289374_b18d7e5690d7a99e33dc.jpeg.webp",
+  "loja": "avulso",
+  "produto_id": "331422",
+  "produto_nome": "BLUSA CORTE LATERAL POLIAMIDA DRYFIT REF 340",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1675169423_8593a554caea15e722ed.jpeg",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "👗 Cliente gosta de peça que dá pra usar muito — essa é assim.\n\nÉ kit fechado com 5 peças, em suplex vip.\n\nCatálogo inteiro tá no link da bio 👆\n\n#modafitnessevangelica",
-  "formato_feed": "produto",
+  "legenda_feed": "🌸 Firme sem ser apertada. É isso que a cliente procura.\n\nAproveite a opção de frete grátis (Vip) pra Salvador e o Brasil 🚚\n\nÉ peça avulsa, na malha premium.\n\nOs outros modelos estão no link da bio 👆\n\n#modafitnesssalvador #salvador #modafitness",
+  "formato_feed": null,
   "carrossel": null,
-  "legenda_reserva": "👗 Cliente gosta de peça que dá pra usar muito — essa é assim.\n\nÉ kit fechado com 5 peças, em suplex vip.\n\nCatálogo inteiro tá no link da bio 👆\n\n#modafitnessevangelica",
-  "pilar": "cliente_ama",
+  "legenda_reserva": "🌸 Firme sem ser apertada. É isso que a cliente procura.\n\nAproveite a opção de frete grátis (Vip) pra Salvador e o Brasil 🚚\n\nÉ peça avulsa, na malha premium.\n\nOs outros modelos estão no link da bio 👆\n\n#modafitnesssalvador #salvador #modafitness",
+  "pilar": "conforto",
   "eh_lancamento": false,
-  "publicar_feed": true,
-  "rodada_do_dia": 2
+  "publicar_feed": false,
+  "rodada_do_dia": 3
 }

@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "1366405",
@@ -115,15 +115,16 @@
       "4588258",
       "331427",
       "331423",
-      "4323187"
+      "4323187",
+      "331422"
     ]
   },
   "ultimos_pilares": [
-    "cliente_ama",
     "conforto",
     "renda_extra",
     "estilo",
-    "cliente_ama"
+    "cliente_ama",
+    "conforto"
   ],
   "conhecidos": {
     "kits": [
@@ -433,11 +434,11 @@
       "É kit fechado com 5 peças, em suplex vip."
     ],
     "cta_bio": [
-      "Link da bio te leva direto pro catálogo 📲",
       "Link na bio 🔗",
       "Catálogo completo — link na bio ✨",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
-      "Catálogo inteiro tá no link da bio 👆"
+      "Catálogo inteiro tá no link da bio 👆",
+      "Os outros modelos estão no link da bio 👆"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -446,10 +447,10 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "Peça avulsa, malha premium.",
       "Você escolhe peça por peça (mínimo de 10 no pedido).",
       "Atacado de peça avulsa, a partir de 10 peças.",
-      "Peça avulsa premium — você monta o pedido do seu jeito."
+      "Peça avulsa premium — você monta o pedido do seu jeito.",
+      "É peça avulsa, na malha premium."
     ],
     "qualidade_avulso": [
       "Toque macio, tecido encorpado, acabamento de loja boa.",
@@ -461,9 +462,9 @@
       "Malha premium, qualidade superior — você sente a diferença assim que veste."
     ],
     "frete_avulso": [
-      "Frete grátis (Vip) pra Salvador e todo o Brasil 🚚",
       "Tem opção de frete grátis (Vip), de 4 a 7 dias úteis 📦",
-      "Pedido de peça avulsa com frete grátis (Vip) 📦"
+      "Pedido de peça avulsa com frete grátis (Vip) 📦",
+      "Aproveite a opção de frete grátis (Vip) pra Salvador e o Brasil 🚚"
     ],
     "preco_kits": [
       "Hoje, {quantidade} saem por {preco}.",
@@ -476,14 +477,14 @@
       "Chama no direct que a gente te ajuda 💬"
     ],
     "conforto": [
-      "Tecido macio, que não pinica nem esquenta demais.",
       "Veste bem do treino da manhã até o fim do dia.",
       "Cós que não enrola e não aperta a barriga.",
       "Dá pra agachar, correr e alongar sem ficar ajeitando a roupa.",
       "Costura bem feita, que não incomoda na pele.",
       "Elástico que não marca, tecido que respira. Conforto de verdade.",
       "Feita pra treinar, trabalhar ou só ficar em casa — confortável do mesmo jeito.",
-      "Peça leve, que não pesa nem nos dias mais quentes."
+      "Peça leve, que não pesa nem nos dias mais quentes.",
+      "Firme sem ser apertada. É isso que a cliente procura."
     ],
     "renda_extra": [
       "Pra quem vende no WhatsApp ou no Instagram, essa peça ajuda a fechar pedido.",
@@ -540,7 +541,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-09",
-    "n": 2,
+    "n": 3,
     "feed": 2
   },
   "novidades_feed": [
