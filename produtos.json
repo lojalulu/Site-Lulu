@@ -1,5 +1,34 @@
 [
   {
+    "id": "3745064",
+    "nome": "Pacote com 5 Conjuntos – Short Duplo em Suplex 05",
+    "preco_original": 150.0,
+    "preco_final": 240.9,
+    "imagens": [
+      "https://arquivos.facilzap.app.br/produtos/1769452941_ea4ff6e14df2dea6efe3.webp",
+      "https://arquivos.facilzap.app.br/produtos/1769452938_da8ac2d3a78dd4453c7c.webp",
+      "https://arquivos.facilzap.app.br/produtos/1769452861_d749549268838ecb52ff.webp"
+    ],
+    "cores_variadas": true,
+    "lancamento": false
+  },
+  {
+    "id": "4430530",
+    "nome": "Pacote com 5 Conjuntos de Colete com Viés+ Short Duplo em Tactel Ref 05",
+    "preco_original": 190.0,
+    "preco_final": 304.9,
+    "imagens": [
+      "https://arquivos.facilzap.app.br/produtos/1788227728_f013ea7b6dd40f3d0c2e.webp",
+      "https://arquivos.facilzap.app.br/produtos/1788227826_514746e0949be199eb83.webp",
+      "https://arquivos.facilzap.app.br/produtos/1788227831_81f70bf3cf3f3667fd78.webp",
+      "https://arquivos.facilzap.app.br/produtos/1788227743_d28e6e111220484391a3.webp",
+      "https://arquivos.facilzap.app.br/produtos/1788227841_95508d8c576093e9d9c7.webp",
+      "https://arquivos.facilzap.app.br/produtos/1788227845_2d0087c5b0568e0969a9.webp"
+    ],
+    "cores_variadas": true,
+    "lancamento": false
+  },
+  {
     "id": "4514241",
     "nome": "Pacote com 5 Corta Vento Ref 04 Tactel",
     "preco_original": 100.0,
@@ -260,7 +289,7 @@
   },
   {
     "id": "4613760",
-    "nome": "Pacote com 5 Conjunto Uv Ref 12 Poliamida",
+    "nome": "Pacote com 5 Conjunto Short Duplo Uv Ref 12 Poliamida",
     "preco_original": 275.0,
     "preco_final": 440.9,
     "imagens": [
