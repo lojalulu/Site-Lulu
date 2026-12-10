@@ -1,18 +1,15 @@
 {
-  "loja": "kits",
-  "produto_id": "684178",
-  "produto_nome": "PACOTE COM 5 MACACÃO PLUS 01",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1695078952_c1989be3bc779caf93a7.jpg",
+  "loja": "avulso",
+  "produto_id": "365104",
+  "produto_nome": "SHORT DE BOLSO REF 360",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1793818468_b7e3b427354db8824130.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "Arrasta pra ver esse kit de todos os ângulos 👉\n\nMacacão Plus 01\n\n5 Macacão por R$ 240,90. Cores variadas em cada kit.\n\nPedido mínimo de 4 kits.\n\nVê todos os modelos e cores no link da bio 👆\n\n#rendaextra #modafitnesssalvador",
-  "formato_feed": "carrossel_produto",
-  "carrossel": [
-    "instagram/_saida/carrossel_1.jpg",
-    "instagram/_saida/carrossel_2.jpg"
-  ],
-  "legenda_reserva": "🛍️ Moda fitness que dá pra usar no mercado, no passeio e na academia.\n\nVendido em kit fechado, cores sortidas.\n\nPedido pelo site, link na bio 🛍️",
-  "pilar": "estilo",
+  "legenda_feed": "✨ Peça avulsa com malha premium: acabamento caprichado, preço de atacado.\n\nPeça avulsa, malha premium.\n\nLink da bio te leva direto pro catálogo 📲\n\n#salvador #modafitnesssalvador #modafitness",
+  "formato_feed": null,
+  "carrossel": null,
+  "legenda_reserva": "✨ Peça avulsa com malha premium: acabamento caprichado, preço de atacado.\n\nPeça avulsa, malha premium.\n\nLink da bio te leva direto pro catálogo 📲\n\n#salvador #modafitnesssalvador #modafitness",
+  "pilar": "qualidade",
   "eh_lancamento": false,
-  "publicar_feed": true,
-  "rodada_do_dia": 1
+  "publicar_feed": false,
+  "rodada_do_dia": 2
 }
