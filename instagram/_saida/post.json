@@ -1,15 +1,15 @@
 {
-  "loja": "avulso",
-  "produto_id": "365104",
-  "produto_nome": "SHORT DE BOLSO REF 360",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1793818468_b7e3b427354db8824130.webp",
+  "loja": "kits",
+  "produto_id": "3347534",
+  "produto_nome": "Pacote com 5 Conjuntos de Short Duplo Suplex Bicolor",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1757289912_48daaf37bf7741116be8.jpeg.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "✨ Peça avulsa com malha premium: acabamento caprichado, preço de atacado.\n\nPeça avulsa, malha premium.\n\nLink da bio te leva direto pro catálogo 📲\n\n#salvador #modafitnesssalvador #modafitness",
-  "formato_feed": null,
+  "legenda_feed": "🏋️‍♀️ Custo baixo por peça é o que faz a revenda valer a pena.\n\nKit com cores variadas.\n\nDá uma espiada no link da bio 💗\n\n#modafitnessevangelica #modafitnesssalvador #modafitness",
+  "formato_feed": "produto",
   "carrossel": null,
-  "legenda_reserva": "✨ Peça avulsa com malha premium: acabamento caprichado, preço de atacado.\n\nPeça avulsa, malha premium.\n\nLink da bio te leva direto pro catálogo 📲\n\n#salvador #modafitnesssalvador #modafitness",
-  "pilar": "qualidade",
+  "legenda_reserva": "🏋️‍♀️ Custo baixo por peça é o que faz a revenda valer a pena.\n\nKit com cores variadas.\n\nDá uma espiada no link da bio 💗\n\n#modafitnessevangelica #modafitnesssalvador #modafitness",
+  "pilar": "lucratividade",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 2
+  "publicar_feed": true,
+  "rodada_do_dia": 3
 }
