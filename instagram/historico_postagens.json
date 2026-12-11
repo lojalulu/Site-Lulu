@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "1366405",
@@ -98,7 +98,8 @@
       "4430522",
       "3347483",
       "684178",
-      "3347534"
+      "3347534",
+      "853848"
     ],
     "avulso": [
       "328359",
@@ -124,11 +125,11 @@
     ]
   },
   "ultimos_pilares": [
-    "conforto",
     "estilo",
     "qualidade",
     "lucratividade",
-    "estilo"
+    "estilo",
+    "qualidade"
   ],
   "conhecidos": {
     "kits": [
@@ -432,17 +433,17 @@
       "Fechando 6 kits, o frete sai grátis pra todo o Brasil 🚚"
     ],
     "tag_kits": [
-      "Vem em kit fechado de 5, tecido suplex vip.",
       "É kit fechado com 5 peças, em suplex vip.",
       "Vendido em kit fechado, cores sortidas.",
-      "Kit com cores variadas."
+      "Kit com cores variadas.",
+      "Kit fechado — ótimo pra começar a revender."
     ],
     "cta_bio": [
-      "Catálogo inteiro tá no link da bio 👆",
       "Os outros modelos estão no link da bio 👆",
       "Pedido pelo site, link na bio 🛍️",
       "Link da bio te leva direto pro catálogo 📲",
-      "Dá uma espiada no link da bio 💗"
+      "Dá uma espiada no link da bio 💗",
+      "Catálogo completo — link na bio ✨"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -511,13 +512,13 @@
       "Modelagem atual, cores que estão em alta — moda fitness que também é moda de rua."
     ],
     "qualidade_kits": [
-      "Todas as peças do kit no mesmo padrão de qualidade.",
       "Zero transparência de verdade — o padrão do suplex vip da Lulu.",
       "Qualidade de confecção própria, em kit fechado.",
       "Tecido suplex vip, grosso e sem transparência nem agachando.",
       "Não desbota fácil e não faz bolinha — qualidade que dura.",
       "Suplex vip, zero transparência.",
-      "Suplex vip que segura bem e não deixa marquinha."
+      "Suplex vip que segura bem e não deixa marquinha.",
+      "Tecido firme, que não perde a forma depois de lavar."
     ],
     "disponibilidade": [
       "Esse aqui já está saindo bastante essa semana.",
@@ -545,8 +546,8 @@
   },
   "contagem_dia": {
     "data": "2026-12-11",
-    "n": 1,
-    "feed": 0
+    "n": 2,
+    "feed": 1
   },
   "novidades_feed": [
     "3378707",
@@ -558,7 +559,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "carrossel_produto",
     "produto",
     "info",
     "carrossel_produto",
@@ -577,7 +577,8 @@
     "vitrine",
     "produto",
     "carrossel_produto",
-    "produto"
+    "produto",
+    "carrossel_produto"
   ],
   "temas_info": [
     "lulu",
