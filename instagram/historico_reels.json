@@ -1,13 +1,5 @@
 {
  "ids": [
-  "3709232",
-  "3221685",
-  "3703562",
-  "3249086",
-  "3347550",
-  "3950065",
-  "3950022",
-  "684175",
   "449556",
   "4019589",
   "3388638",
@@ -299,10 +291,17 @@
   "2816743",
   "1366405",
   "947443",
-  "3378713"
+  "3378713",
+  "4430512",
+  "2049299",
+  "684180",
+  "3874845",
+  "2049282",
+  "477732",
+  "3703559",
+  "3769137"
  ],
  "ganchos": [
-  "A *Lulu* nasceu em Salvador e cresceu em Recife",
   "Seu primeiro pedido de revenda pode ser simples assim",
   "Acham que revender fitness pede muito dinheiro. Será?",
   "Revendedora do Nordeste, o catálogo da Lulu muda toda semana.",
@@ -361,11 +360,11 @@
   "Roupa boa *muda o treino* da sua cliente",
   "Chegaram modelos *novos* no catálogo",
   "Sua cliente tem dúvida de *tamanho*? Faça assim",
-  "Cansada de pagar *frete caro* no atacado?"
+  "Cansada de pagar *frete caro* no atacado?",
+  "Você quer decidir o preço de venda das suas clientes?"
  ],
  "ultimo_post": "2026-12-10",
  "angulos": [
-  "fq_comeco",
   "pix",
   "bastidores",
   "tecido",
@@ -394,10 +393,10 @@
   "treino",
   "novidade",
   "atendimento",
-  "frete"
+  "frete",
+  "fq_margem"
  ],
  "formatos": [
-  "rapido",
   "pergunta",
   "classico",
   "vitrine",
@@ -426,10 +425,10 @@
   "classico",
   "rapido",
   "vitrine",
-  "pergunta"
+  "pergunta",
+  "rapido"
  ],
  "musicas": [
-  "phonk-mountain.mp3",
   "upbeat-alex.mp3",
   "phonk-subclair.mp3",
   "phonk-brasileiro.mp3",
@@ -458,8 +457,9 @@
   "phonk-instrumental.mp3",
   "upbeat-alex.mp3",
   "upbeat-corporate.mp3",
-  "phonk-subclair.mp3"
+  "phonk-subclair.mp3",
+  "lofi-reel.mp3"
  ],
- "ultimo_post_meio": "2026-12-10",
- "contagem_meio": 34
+ "ultimo_post_meio": "2026-12-11",
+ "contagem_meio": 35
 }
