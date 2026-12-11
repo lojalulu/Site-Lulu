@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "1366405",
@@ -99,7 +99,12 @@
       "3347483",
       "684178",
       "3347534",
-      "853848"
+      "853848",
+      "1366446",
+      "4430530",
+      "2773815",
+      "3745064",
+      "3249092"
     ],
     "avulso": [
       "328359",
@@ -126,11 +131,11 @@
     ]
   },
   "ultimos_pilares": [
-    "qualidade",
     "lucratividade",
     "estilo",
     "qualidade",
-    "renda_extra"
+    "renda_extra",
+    "estilo"
   ],
   "conhecidos": {
     "kits": [
@@ -429,15 +434,15 @@
       "Você está entre as primeiras a ver essa peça."
     ],
     "frete_kits": [
-      "E tem mais: frete grátis pra Salvador e o Brasil inteiro em pedidos a partir de 6 kits 🚚",
       "A partir de 6 kits você não paga frete, pra Salvador e pro Brasil todo 📦",
-      "Fechando 6 kits, o frete sai grátis pra todo o Brasil 🚚"
+      "Fechando 6 kits, o frete sai grátis pra todo o Brasil 🚚",
+      "Frete grátis pra Salvador e qualquer canto do Brasil, a partir de 6 kits no pedido 📦"
     ],
     "tag_kits": [
-      "É kit fechado com 5 peças, em suplex vip.",
       "Vendido em kit fechado, cores sortidas.",
       "Kit com cores variadas.",
-      "Kit fechado — ótimo pra começar a revender."
+      "Kit fechado — ótimo pra começar a revender.",
+      "Vem em kit fechado de 5, tecido suplex vip."
     ],
     "cta_bio": [
       "Pedido pelo site, link na bio 🛍️",
@@ -479,8 +484,8 @@
       "{preco} no kit com {quantidade}."
     ],
     "cta_alt": [
-      "Chama no direct que a gente te ajuda 💬",
-      "Ficou com dúvida? Chama no direct 💬"
+      "Ficou com dúvida? Chama no direct 💬",
+      "Me chama no direct que te passo os detalhes 💬"
     ],
     "conforto": [
       "Veste bem do treino da manhã até o fim do dia.",
@@ -503,14 +508,14 @@
       "Peça que você posta no status e já aparece gente perguntando o preço."
     ],
     "estilo": [
-      "Detalhes que fazem diferença e deixam o conjunto mais bonito.",
       "Modelo que não sai de moda de uma estação pra outra.",
       "Combina com tênis, sandália ou papete — serve pra tudo.",
       "Cores que chamam atenção na vitrine e no seu status.",
       "Visual arrumado sem esforço nenhum.",
       "Tem cara de peça cara, mas com preço de atacado.",
       "Moda fitness que dá pra usar no mercado, no passeio e na academia.",
-      "Modelagem atual, cores que estão em alta — moda fitness que também é moda de rua."
+      "Modelagem atual, cores que estão em alta — moda fitness que também é moda de rua.",
+      "Sai da academia e já segue o dia sem trocar de roupa."
     ],
     "qualidade_kits": [
       "Zero transparência de verdade — o padrão do suplex vip da Lulu.",
@@ -547,8 +552,8 @@
   },
   "contagem_dia": {
     "data": "2026-12-11",
-    "n": 3,
-    "feed": 1
+    "n": 4,
+    "feed": 2
   },
   "novidades_feed": [
     "3378707",
@@ -560,7 +565,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "produto",
     "info",
     "carrossel_produto",
     "produto",
@@ -579,7 +583,8 @@
     "produto",
     "carrossel_produto",
     "produto",
-    "carrossel_produto"
+    "carrossel_produto",
+    "vitrine"
   ],
   "temas_info": [
     "lulu",
