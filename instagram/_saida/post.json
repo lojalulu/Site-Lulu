@@ -1,15 +1,15 @@
 {
-  "loja": "kits",
-  "produto_id": "3347534",
-  "produto_nome": "Pacote com 5 Conjuntos de Short Duplo Suplex Bicolor",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1757289912_48daaf37bf7741116be8.jpeg.webp",
+  "loja": "avulso",
+  "produto_id": "3133783",
+  "produto_nome": "LEGGING 3D GG",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1777381245_a156228f4bfec4ea3884.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "🏋️‍♀️ Custo baixo por peça é o que faz a revenda valer a pena.\n\nKit com cores variadas.\n\nDá uma espiada no link da bio 💗\n\n#modafitnessevangelica #modafitnesssalvador #modafitness",
-  "formato_feed": "produto",
+  "legenda_feed": "💪 Modelagem atual, cores que estão em alta — moda fitness que também é moda de rua.\n\nVocê escolhe peça por peça (mínimo de 10 no pedido).\n\nFicou com dúvida? Chama no direct 💬",
+  "formato_feed": null,
   "carrossel": null,
-  "legenda_reserva": "🏋️‍♀️ Custo baixo por peça é o que faz a revenda valer a pena.\n\nKit com cores variadas.\n\nDá uma espiada no link da bio 💗\n\n#modafitnessevangelica #modafitnesssalvador #modafitness",
-  "pilar": "lucratividade",
+  "legenda_reserva": "💪 Modelagem atual, cores que estão em alta — moda fitness que também é moda de rua.\n\nVocê escolhe peça por peça (mínimo de 10 no pedido).\n\nFicou com dúvida? Chama no direct 💬",
+  "pilar": "estilo",
   "eh_lancamento": false,
-  "publicar_feed": true,
-  "rodada_do_dia": 3
+  "publicar_feed": false,
+  "rodada_do_dia": 1
 }

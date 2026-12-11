@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "1366405",
@@ -119,15 +119,16 @@
       "331423",
       "4323187",
       "331422",
-      "365104"
+      "365104",
+      "3133783"
     ]
   },
   "ultimos_pilares": [
-    "cliente_ama",
     "conforto",
     "estilo",
     "qualidade",
-    "lucratividade"
+    "lucratividade",
+    "estilo"
   ],
   "conhecidos": {
     "kits": [
@@ -450,10 +451,10 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "Atacado de peça avulsa, a partir de 10 peças.",
       "Peça avulsa premium — você monta o pedido do seu jeito.",
       "É peça avulsa, na malha premium.",
-      "Peça avulsa, malha premium."
+      "Peça avulsa, malha premium.",
+      "Você escolhe peça por peça (mínimo de 10 no pedido)."
     ],
     "qualidade_avulso": [
       "Malha premium com toque macio e caimento bonito.",
@@ -476,8 +477,8 @@
       "{preco} no kit com {quantidade}."
     ],
     "cta_alt": [
-      "Me chama no direct que te passo os detalhes 💬",
-      "Chama no direct que a gente te ajuda 💬"
+      "Chama no direct que a gente te ajuda 💬",
+      "Ficou com dúvida? Chama no direct 💬"
     ],
     "conforto": [
       "Veste bem do treino da manhã até o fim do dia.",
@@ -500,14 +501,14 @@
       "Modelo fácil de mostrar no status e no Instagram."
     ],
     "estilo": [
-      "Sai da academia e já segue o dia sem trocar de roupa.",
       "Detalhes que fazem diferença e deixam o conjunto mais bonito.",
       "Modelo que não sai de moda de uma estação pra outra.",
       "Combina com tênis, sandália ou papete — serve pra tudo.",
       "Cores que chamam atenção na vitrine e no seu status.",
       "Visual arrumado sem esforço nenhum.",
       "Tem cara de peça cara, mas com preço de atacado.",
-      "Moda fitness que dá pra usar no mercado, no passeio e na academia."
+      "Moda fitness que dá pra usar no mercado, no passeio e na academia.",
+      "Modelagem atual, cores que estão em alta — moda fitness que também é moda de rua."
     ],
     "qualidade_kits": [
       "Todas as peças do kit no mesmo padrão de qualidade.",
@@ -543,9 +544,9 @@
     ]
   },
   "contagem_dia": {
-    "data": "2026-12-10",
-    "n": 3,
-    "feed": 2
+    "data": "2026-12-11",
+    "n": 1,
+    "feed": 0
   },
   "novidades_feed": [
     "3378707",
