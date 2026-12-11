@@ -1,13 +1,5 @@
 {
  "ids": [
-  "449556",
-  "4019589",
-  "3388638",
-  "3347534",
-  "3221639",
-  "318145",
-  "684191",
-  "3221653",
   "2049293",
   "318143",
   "318126",
@@ -299,10 +291,17 @@
   "2049282",
   "477732",
   "3703559",
-  "3769137"
+  "3769137",
+  "906628",
+  "2049307",
+  "3555110",
+  "2107380",
+  "1139922",
+  "2816699",
+  "4430522",
+  "4485658"
  ],
  "ganchos": [
-  "Seu primeiro pedido de revenda pode ser simples assim",
   "Acham que revender fitness pede muito dinheiro. Será?",
   "Revendedora do Nordeste, o catálogo da Lulu muda toda semana.",
   "São *5 peças plus size* em um kit",
@@ -361,11 +360,11 @@
   "Chegaram modelos *novos* no catálogo",
   "Sua cliente tem dúvida de *tamanho*? Faça assim",
   "Cansada de pagar *frete caro* no atacado?",
-  "Você quer decidir o preço de venda das suas clientes?"
+  "Você quer decidir o preço de venda das suas clientes?",
+  "Quer comprar kit fitness no atacado pagando menos no Pix?"
  ],
- "ultimo_post": "2026-12-10",
+ "ultimo_post": "2026-12-11",
  "angulos": [
-  "pix",
   "bastidores",
   "tecido",
   "atendimento",
@@ -394,10 +393,10 @@
   "novidade",
   "atendimento",
   "frete",
-  "fq_margem"
+  "fq_margem",
+  "pix"
  ],
  "formatos": [
-  "pergunta",
   "classico",
   "vitrine",
   "rapido",
@@ -426,10 +425,10 @@
   "rapido",
   "vitrine",
   "pergunta",
-  "rapido"
+  "rapido",
+  "vitrine"
  ],
  "musicas": [
-  "upbeat-alex.mp3",
   "phonk-subclair.mp3",
   "phonk-brasileiro.mp3",
   "phonk-instrumental.mp3",
@@ -458,7 +457,8 @@
   "upbeat-alex.mp3",
   "upbeat-corporate.mp3",
   "phonk-subclair.mp3",
-  "lofi-reel.mp3"
+  "lofi-reel.mp3",
+  "phonk-mountain2.mp3"
  ],
  "ultimo_post_meio": "2026-12-11",
  "contagem_meio": 35
