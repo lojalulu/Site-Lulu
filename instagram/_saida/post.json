@@ -1,18 +1,15 @@
 {
-  "loja": "kits",
-  "produto_id": "853848",
-  "produto_nome": "Pacote com 5 conjuntos de calça plus Bolso 02",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1699298922_7fa03c2442b78d48a75f.jpeg",
+  "loja": "avulso",
+  "produto_id": "4555358",
+  "produto_nome": "CONJUNTO PREMIUM",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1793131189_93ffd72e7680e6c02f9d.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "Mais fotos desse kit, pra você ver o caimento 👉\n\nConjuntos de calça plus Bolso 02\n\n5 Conjuntos por R$ 280,90. Cores variadas em cada kit.\n\nA partir de 6 kits, o frete Vip é grátis.\n\nCatálogo completo no link da bio 🔗",
-  "formato_feed": "carrossel_produto",
-  "carrossel": [
-    "instagram/_saida/carrossel_1.jpg",
-    "instagram/_saida/carrossel_2.jpg"
-  ],
-  "legenda_reserva": "🛍️ Tecido firme, que não perde a forma depois de lavar.\n\nKit fechado — ótimo pra começar a revender.\n\nCatálogo completo — link na bio ✨",
-  "pilar": "qualidade",
+  "legenda_feed": "💫 Peça que você posta no status e já aparece gente perguntando o preço.\n\nVendida avulsa, sem precisar levar kit fechado.\n\nVê as cores e monta seu pedido pelo link da bio 🔗\n\n#modafitnesssalvador",
+  "formato_feed": null,
+  "carrossel": null,
+  "legenda_reserva": "💫 Peça que você posta no status e já aparece gente perguntando o preço.\n\nVendida avulsa, sem precisar levar kit fechado.\n\nVê as cores e monta seu pedido pelo link da bio 🔗\n\n#modafitnesssalvador",
+  "pilar": "renda_extra",
   "eh_lancamento": false,
-  "publicar_feed": true,
-  "rodada_do_dia": 2
+  "publicar_feed": false,
+  "rodada_do_dia": 3
 }

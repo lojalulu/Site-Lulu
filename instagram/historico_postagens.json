@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "1366405",
@@ -121,15 +121,16 @@
       "4323187",
       "331422",
       "365104",
-      "3133783"
+      "3133783",
+      "4555358"
     ]
   },
   "ultimos_pilares": [
-    "estilo",
     "qualidade",
     "lucratividade",
     "estilo",
-    "qualidade"
+    "qualidade",
+    "renda_extra"
   ],
   "conhecidos": {
     "kits": [
@@ -439,11 +440,11 @@
       "Kit fechado — ótimo pra começar a revender."
     ],
     "cta_bio": [
-      "Os outros modelos estão no link da bio 👆",
       "Pedido pelo site, link na bio 🛍️",
       "Link da bio te leva direto pro catálogo 📲",
       "Dá uma espiada no link da bio 💗",
-      "Catálogo completo — link na bio ✨"
+      "Catálogo completo — link na bio ✨",
+      "Vê as cores e monta seu pedido pelo link da bio 🔗"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -452,10 +453,10 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "Peça avulsa premium — você monta o pedido do seu jeito.",
       "É peça avulsa, na malha premium.",
       "Peça avulsa, malha premium.",
-      "Você escolhe peça por peça (mínimo de 10 no pedido)."
+      "Você escolhe peça por peça (mínimo de 10 no pedido).",
+      "Vendida avulsa, sem precisar levar kit fechado."
     ],
     "qualidade_avulso": [
       "Malha premium com toque macio e caimento bonito.",
@@ -492,14 +493,14 @@
       "Firme sem ser apertada. É isso que a cliente procura."
     ],
     "renda_extra": [
-      "Pra quem vende no WhatsApp ou no Instagram, essa peça ajuda a fechar pedido.",
       "Dá pra começar pequeno e ir crescendo — peça que gira bem ajuda muito.",
       "Revender moda fitness é bom porque a cliente sempre volta pra comprar mais.",
       "Se você revende moda fitness, vale ter esse modelo na vitrine.",
       "Boa pra quem vende pra academia, vizinhança ou grupo de amigas.",
       "Quem revende sabe: peça boa e com preço de atacado faz diferença no fim do mês.",
       "Dá pra começar com o pedido mínimo de 4 kits e ir crescendo.",
-      "Modelo fácil de mostrar no status e no Instagram."
+      "Modelo fácil de mostrar no status e no Instagram.",
+      "Peça que você posta no status e já aparece gente perguntando o preço."
     ],
     "estilo": [
       "Detalhes que fazem diferença e deixam o conjunto mais bonito.",
@@ -546,7 +547,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-11",
-    "n": 2,
+    "n": 3,
     "feed": 1
   },
   "novidades_feed": [
