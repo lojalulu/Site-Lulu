@@ -1,15 +1,23 @@
 {
-  "loja": "avulso",
-  "produto_id": "331480",
-  "produto_nome": "BABY LOOK POLIÉSTER REF 307",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1675171690_07c99d27c3cf9f901d34.jpeg",
+  "loja": "kits",
+  "produto_id": "2816726",
+  "produto_nome": "Pacote com 5 Conjuntos de Short Bolso 03 Plus",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1740420529_1e966ff90eb006ebd457.jpeg.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "💫 Você define seu preço de venda — a margem fica com você.\n\nÉ peça avulsa, na malha premium.\n\nCatálogo inteiro tá no link da bio 👆",
-  "formato_feed": null,
-  "carrossel": null,
-  "legenda_reserva": "💫 Você define seu preço de venda — a margem fica com você.\n\nÉ peça avulsa, na malha premium.\n\nCatálogo inteiro tá no link da bio 👆",
-  "pilar": "lucratividade",
+  "legenda_feed": "Vitrine da semana na Lulu 👇\n\n• 5 Conjuntos por R$ 224,90 — Conjuntos De Short Plus Viés 08\n• 5 Conjuntos por R$ 192,90 — Conjuntos de Calça Viés 04+Top Nó\n• 5 Conjuntos por R$ 232,90 — Conjuntos De Short Plus Vies 05\n• 5 Conjuntos por R$ 280,90 — Conjuntos De Calça Plus Viés 05\n• 5 Conjunto por R$ 160,90 — Conjunto Fitness em Suplex – Linha Slim REF…\n\nPedido mínimo de 4 kits • frete Vip grátis a partir de 6 • Pix com 10% de desconto nas peças.\n\nMonte seu pedido em luluextra.com (link na bio) 🛍️",
+  "formato_feed": "vitrine",
+  "carrossel": [
+    "instagram/_saida/carrossel_1.jpg",
+    "instagram/_saida/carrossel_2.jpg",
+    "instagram/_saida/carrossel_3.jpg",
+    "instagram/_saida/carrossel_4.jpg",
+    "instagram/_saida/carrossel_5.jpg",
+    "instagram/_saida/carrossel_6.jpg",
+    "instagram/_saida/carrossel_7.jpg"
+  ],
+  "legenda_reserva": "💪 Cores variadas no kit: cada cliente acha a cor que gosta.\n\nÉ kit fechado com 5 peças, em suplex vip.\n\nDá uma espiada no link da bio 💗\n\n#modafitnesssalvador",
+  "pilar": "cliente_ama",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 3
+  "publicar_feed": true,
+  "rodada_do_dia": 4
 }
