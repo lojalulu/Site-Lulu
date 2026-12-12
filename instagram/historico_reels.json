@@ -1,13 +1,5 @@
 {
  "ids": [
-  "3781598",
-  "449557",
-  "4431155",
-  "2967282",
-  "3249092",
-  "2632822",
-  "4613751",
-  "384568",
   "4210537",
   "318110",
   "1366446",
@@ -299,10 +291,17 @@
   "3703562",
   "3950065",
   "3950022",
-  "684175"
+  "684175",
+  "449556",
+  "4019589",
+  "3388638",
+  "3347534",
+  "3221639",
+  "318145",
+  "684191",
+  "3221653"
  ],
  "ganchos": [
-  "Revendedora do Nordeste, o catálogo da Lulu muda toda semana.",
   "São *5 peças plus size* em um kit",
   "O *detalhe* que muda a foto do conjunto",
   "Cansada de pagar frete caro no atacado?",
@@ -361,11 +360,11 @@
   "Cansada de pagar *frete caro* no atacado?",
   "Você quer decidir o preço de venda das suas clientes?",
   "Quer comprar kit fitness no atacado pagando menos no Pix?",
-  "Conjunto *coordenado* nunca sai de moda"
+  "Conjunto *coordenado* nunca sai de moda",
+  "Você tem medo de kit que transparece no agachamento?"
  ],
- "ultimo_post": "2026-12-11",
+ "ultimo_post": "2026-12-12",
  "angulos": [
-  "tecido",
   "atendimento",
   "novidade",
   "dica_vitrine",
@@ -394,10 +393,10 @@
   "frete",
   "fq_margem",
   "pix",
-  "tendencia"
+  "tendencia",
+  "tecido"
  ],
  "formatos": [
-  "vitrine",
   "rapido",
   "pergunta",
   "classico",
@@ -426,10 +425,10 @@
   "pergunta",
   "rapido",
   "vitrine",
-  "classico"
+  "classico",
+  "pergunta"
  ],
  "musicas": [
-  "phonk-brasileiro.mp3",
   "phonk-instrumental.mp3",
   "upbeat-corporate.mp3",
   "upbeat-rock.mp3",
@@ -458,7 +457,8 @@
   "phonk-subclair.mp3",
   "lofi-reel.mp3",
   "phonk-mountain2.mp3",
-  "upbeat-alex.mp3"
+  "upbeat-alex.mp3",
+  "phonk-hard.mp3"
  ],
  "ultimo_post_meio": "2026-12-12",
  "contagem_meio": 36
