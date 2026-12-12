@@ -1,110 +1,8 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
-      "1366405",
-      "318126",
-      "4613751",
-      "3378707",
-      "906628",
-      "4598001",
-      "2816726",
-      "384565",
-      "2967282",
-      "3249070",
-      "402270",
-      "2632822",
-      "4364027",
-      "3249117",
-      "684180",
-      "449557",
-      "3703564",
-      "3709232",
-      "3405523",
-      "3724372",
-      "384568",
-      "2816699",
-      "684193",
-      "4430502",
-      "3703562",
-      "318145",
-      "3555118",
-      "3769137",
-      "2049287",
-      "3781598",
-      "318117",
-      "3555110",
-      "2049293",
-      "3221639",
-      "4430515",
-      "2049296",
-      "3221669",
-      "570213",
-      "3405521",
-      "2049286",
-      "4210537",
-      "4430512",
-      "3950065",
-      "3311193",
-      "3874845",
-      "2049299",
-      "477632",
-      "4019589",
-      "318144",
-      "477732",
-      "3950068",
-      "2049282",
-      "477655",
-      "1139922",
-      "3221653",
-      "2107380",
-      "449556",
-      "4485658",
-      "3552957",
-      "3361887",
-      "3378713",
-      "947443",
-      "318146",
-      "3221685",
-      "318110",
-      "1026249",
-      "684175",
-      "384571",
-      "4431155",
-      "3745068",
-      "2632922",
-      "317284",
-      "4613760",
-      "4116139",
-      "947432",
-      "3865600",
-      "3950022",
-      "318129",
-      "402269",
-      "477630",
-      "317277",
-      "3769158",
-      "3703559",
-      "2816717",
-      "3347522",
-      "318143",
-      "2049307",
-      "318133",
-      "3388638",
-      "2816743",
-      "684191",
-      "4514241",
-      "4485653",
-      "4430522",
-      "3347483",
-      "684178",
-      "3347534",
-      "853848",
-      "1366446",
-      "4430530",
-      "2773815",
-      "3745064",
-      "3249092"
+      "2632922"
     ],
     "avulso": [
       "328359",
@@ -132,11 +30,11 @@
     ]
   },
   "ultimos_pilares": [
-    "estilo",
     "qualidade",
     "renda_extra",
     "estilo",
-    "cliente_ama"
+    "cliente_ama",
+    "renda_extra"
   ],
   "conhecidos": {
     "kits": [
@@ -440,17 +338,17 @@
       "Frete grátis pra Salvador e qualquer canto do Brasil, a partir de 6 kits no pedido 📦"
     ],
     "tag_kits": [
-      "Vendido em kit fechado, cores sortidas.",
       "Kit com cores variadas.",
       "Kit fechado — ótimo pra começar a revender.",
-      "Vem em kit fechado de 5, tecido suplex vip."
+      "Vem em kit fechado de 5, tecido suplex vip.",
+      "Kit fechado, 5 peças, suplex vip."
     ],
     "cta_bio": [
-      "Link da bio te leva direto pro catálogo 📲",
       "Dá uma espiada no link da bio 💗",
       "Catálogo completo — link na bio ✨",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
-      "Link na bio 🔗"
+      "Link na bio 🔗",
+      "Os outros modelos estão no link da bio 👆"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -499,14 +397,14 @@
       "Firme sem ser apertada. É isso que a cliente procura."
     ],
     "renda_extra": [
-      "Dá pra começar pequeno e ir crescendo — peça que gira bem ajuda muito.",
       "Revender moda fitness é bom porque a cliente sempre volta pra comprar mais.",
       "Se você revende moda fitness, vale ter esse modelo na vitrine.",
       "Boa pra quem vende pra academia, vizinhança ou grupo de amigas.",
       "Quem revende sabe: peça boa e com preço de atacado faz diferença no fim do mês.",
       "Dá pra começar com o pedido mínimo de 4 kits e ir crescendo.",
       "Modelo fácil de mostrar no status e no Instagram.",
-      "Peça que você posta no status e já aparece gente perguntando o preço."
+      "Peça que você posta no status e já aparece gente perguntando o preço.",
+      "Renda extra de verdade começa com produto que a cliente quer comprar."
     ],
     "estilo": [
       "Modelo que não sai de moda de uma estação pra outra.",
@@ -553,8 +451,8 @@
   },
   "contagem_dia": {
     "data": "2026-12-12",
-    "n": 1,
-    "feed": 0
+    "n": 2,
+    "feed": 1
   },
   "novidades_feed": [
     "3378707",
@@ -566,7 +464,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "info",
     "carrossel_produto",
     "produto",
     "carrossel_produto",
@@ -585,7 +482,8 @@
     "carrossel_produto",
     "produto",
     "carrossel_produto",
-    "vitrine"
+    "vitrine",
+    "carrossel_produto"
   ],
   "temas_info": [
     "lulu",
