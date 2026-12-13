@@ -1,13 +1,5 @@
 {
  "ids": [
-  "4210537",
-  "318110",
-  "1366446",
-  "3745068",
-  "2632822",
-  "3249092",
-  "2816726",
-  "318129",
   "3347483",
   "3347522",
   "318133",
@@ -299,10 +291,17 @@
   "3221639",
   "318145",
   "684191",
-  "3221653"
+  "3221653",
+  "2049293",
+  "318143",
+  "318126",
+  "3221669",
+  "3378707",
+  "384571",
+  "3311193",
+  "449557"
  ],
  "ganchos": [
-  "São *5 peças plus size* em um kit",
   "O *detalhe* que muda a foto do conjunto",
   "Cansada de pagar frete caro no atacado?",
   "Você lava sua legging do jeito certo, revendedora de Salvador?",
@@ -361,11 +360,11 @@
   "Você quer decidir o preço de venda das suas clientes?",
   "Quer comprar kit fitness no atacado pagando menos no Pix?",
   "Conjunto *coordenado* nunca sai de moda",
-  "Você tem medo de kit que transparece no agachamento?"
+  "Você tem medo de kit que transparece no agachamento?",
+  "Sua legging perde elasticidade rápido? Veja 2 cuidados simples"
  ],
  "ultimo_post": "2026-12-12",
  "angulos": [
-  "atendimento",
   "novidade",
   "dica_vitrine",
   "comecar",
@@ -394,10 +393,10 @@
   "fq_margem",
   "pix",
   "tendencia",
-  "tecido"
+  "tecido",
+  "dica_tecido"
  ],
  "formatos": [
-  "rapido",
   "pergunta",
   "classico",
   "vitrine",
@@ -426,10 +425,10 @@
   "rapido",
   "vitrine",
   "classico",
-  "pergunta"
+  "pergunta",
+  "vitrine"
  ],
  "musicas": [
-  "phonk-instrumental.mp3",
   "upbeat-corporate.mp3",
   "upbeat-rock.mp3",
   "phonk-mountain2.mp3",
@@ -458,8 +457,9 @@
   "lofi-reel.mp3",
   "phonk-mountain2.mp3",
   "upbeat-alex.mp3",
-  "phonk-hard.mp3"
+  "phonk-hard.mp3",
+  "lofi-reel.mp3"
  ],
- "ultimo_post_meio": "2026-12-12",
- "contagem_meio": 36
+ "ultimo_post_meio": "2026-12-13",
+ "contagem_meio": 37
 }
