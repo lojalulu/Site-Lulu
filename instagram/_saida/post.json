@@ -1,15 +1,15 @@
 {
-  "loja": "avulso",
-  "produto_id": "331414",
-  "produto_nome": "REGATA LONGA DRYFIT POLIAMIDA REF 095",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1675168690_99240ddf61f27cd3f90c.jpeg",
+  "loja": "kits",
+  "produto_id": "1366446",
+  "produto_nome": "Pacote com 5 Conjuntos De Calça Viés 07",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1710179238_27c5e4b1b28229d325b9.jpeg.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "✨ Malha que acompanha o corpo sem apertar — conforto o dia inteiro.\n\nPeça avulsa premium — você monta o pedido do seu jeito.\n\nManda mensagem que a gente te ajuda a montar o pedido 💬\n\n#rendaextra #salvador",
-  "formato_feed": null,
+  "legenda_feed": "💪 Custo por peça de atacado, pra você montar sua margem.\n\nKit com 5 Conjuntos por R$ 192,90.\n\nKit com cores variadas.\n\nLink da bio te leva direto pro catálogo 📲\n\n#rendaextra",
+  "formato_feed": "produto",
   "carrossel": null,
-  "legenda_reserva": "✨ Malha que acompanha o corpo sem apertar — conforto o dia inteiro.\n\nPeça avulsa premium — você monta o pedido do seu jeito.\n\nManda mensagem que a gente te ajuda a montar o pedido 💬\n\n#rendaextra #salvador",
-  "pilar": "conforto",
+  "legenda_reserva": "💪 Custo por peça de atacado, pra você montar sua margem.\n\nKit com 5 Conjuntos por R$ 192,90.\n\nKit com cores variadas.\n\nLink da bio te leva direto pro catálogo 📲\n\n#rendaextra",
+  "pilar": "lucratividade",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 1
+  "publicar_feed": true,
+  "rodada_do_dia": 2
 }
