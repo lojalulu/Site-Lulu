@@ -1,15 +1,19 @@
 {
   "loja": "kits",
-  "produto_id": "1366446",
-  "produto_nome": "Pacote com 5 Conjuntos De Calça Viés 07",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1710179238_27c5e4b1b28229d325b9.jpeg.webp",
+  "produto_id": "3555110",
+  "produto_nome": "Pacote com 5 Conjuntos de Short Suplex Bicolor 05 Plus Size",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1762954266_e1d8863a79d8776f6324.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "💪 Custo por peça de atacado, pra você montar sua margem.\n\nKit com 5 Conjuntos por R$ 192,90.\n\nKit com cores variadas.\n\nLink da bio te leva direto pro catálogo 📲\n\n#rendaextra",
-  "formato_feed": "produto",
-  "carrossel": null,
-  "legenda_reserva": "💪 Custo por peça de atacado, pra você montar sua margem.\n\nKit com 5 Conjuntos por R$ 192,90.\n\nKit com cores variadas.\n\nLink da bio te leva direto pro catálogo 📲\n\n#rendaextra",
-  "pilar": "lucratividade",
+  "legenda_feed": "Mais fotos desse kit, pra você ver o caimento 👉\n\nConjuntos de Short Suplex Bicolor 05 Plus Size\n\n5 Conjuntos por R$ 200,90. Cores variadas em cada kit.\n\nPedido mínimo de 4 kits.\n\nMonte seu pedido em luluextra.com (link na bio) 🛍️",
+  "formato_feed": "carrossel_produto",
+  "carrossel": [
+    "instagram/_saida/carrossel_1.jpg",
+    "instagram/_saida/carrossel_2.jpg",
+    "instagram/_saida/carrossel_3.jpg"
+  ],
+  "legenda_reserva": "🌸 Todas as peças do kit no mesmo padrão de qualidade.\n\nKit fechado — ótimo pra começar a revender.\n\nVê as cores e monta seu pedido pelo link da bio 🔗\n\n#modafitnesssalvador",
+  "pilar": "qualidade",
   "eh_lancamento": false,
   "publicar_feed": true,
-  "rodada_do_dia": 2
+  "rodada_do_dia": 3
 }

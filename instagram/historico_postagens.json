@@ -9,7 +9,8 @@
       "684180",
       "3703559",
       "2816726",
-      "1366446"
+      "1366446",
+      "3555110"
     ],
     "avulso": [
       "328359",
@@ -39,11 +40,11 @@
     ]
   },
   "ultimos_pilares": [
-    "renda_extra",
     "lucratividade",
     "cliente_ama",
     "conforto",
-    "lucratividade"
+    "lucratividade",
+    "qualidade"
   ],
   "conhecidos": {
     "kits": [
@@ -347,17 +348,17 @@
       "Frete grátis pra Salvador e qualquer canto do Brasil, a partir de 6 kits no pedido 📦"
     ],
     "tag_kits": [
-      "Vem em kit fechado de 5, tecido suplex vip.",
       "Kit fechado, 5 peças, suplex vip.",
       "É kit fechado com 5 peças, em suplex vip.",
-      "Kit com cores variadas."
+      "Kit com cores variadas.",
+      "Kit fechado — ótimo pra começar a revender."
     ],
     "cta_bio": [
-      "Link na bio 🔗",
       "Os outros modelos estão no link da bio 👆",
       "Catálogo inteiro tá no link da bio 👆",
       "Dá uma espiada no link da bio 💗",
-      "Link da bio te leva direto pro catálogo 📲"
+      "Link da bio te leva direto pro catálogo 📲",
+      "Vê as cores e monta seu pedido pelo link da bio 🔗"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -426,13 +427,13 @@
       "Sai da academia e já segue o dia sem trocar de roupa."
     ],
     "qualidade_kits": [
-      "Zero transparência de verdade — o padrão do suplex vip da Lulu.",
       "Qualidade de confecção própria, em kit fechado.",
       "Tecido suplex vip, grosso e sem transparência nem agachando.",
       "Não desbota fácil e não faz bolinha — qualidade que dura.",
       "Suplex vip, zero transparência.",
       "Suplex vip que segura bem e não deixa marquinha.",
-      "Tecido firme, que não perde a forma depois de lavar."
+      "Tecido firme, que não perde a forma depois de lavar.",
+      "Todas as peças do kit no mesmo padrão de qualidade."
     ],
     "disponibilidade": [
       "Esse aqui já está saindo bastante essa semana.",
@@ -460,8 +461,8 @@
   },
   "contagem_dia": {
     "data": "2026-12-13",
-    "n": 2,
-    "feed": 1
+    "n": 3,
+    "feed": 2
   },
   "novidades_feed": [
     "3378707",
@@ -473,7 +474,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "carrossel_produto",
     "produto",
     "info",
     "vitrine",
@@ -492,7 +492,8 @@
     "vitrine",
     "carrossel_produto",
     "vitrine",
-    "produto"
+    "produto",
+    "carrossel_produto"
   ],
   "temas_info": [
     "lulu",
