@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "2632922",
@@ -33,15 +33,16 @@
       "3133783",
       "4555358",
       "3480260",
-      "331480"
+      "331480",
+      "331414"
     ]
   },
   "ultimos_pilares": [
-    "estilo",
     "cliente_ama",
     "renda_extra",
     "lucratividade",
-    "cliente_ama"
+    "cliente_ama",
+    "conforto"
   ],
   "conhecidos": {
     "kits": [
@@ -364,10 +365,10 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "Você escolhe peça por peça (mínimo de 10 no pedido).",
       "Vendida avulsa, sem precisar levar kit fechado.",
       "Atacado de peça avulsa, a partir de 10 peças.",
-      "É peça avulsa, na malha premium."
+      "É peça avulsa, na malha premium.",
+      "Peça avulsa premium — você monta o pedido do seu jeito."
     ],
     "qualidade_avulso": [
       "Malha premium com toque macio e caimento bonito.",
@@ -390,18 +391,18 @@
       "{preco} no kit com {quantidade}."
     ],
     "cta_alt": [
-      "Ficou com dúvida? Chama no direct 💬",
-      "Me chama no direct que te passo os detalhes 💬"
+      "Me chama no direct que te passo os detalhes 💬",
+      "Manda mensagem que a gente te ajuda a montar o pedido 💬"
     ],
     "conforto": [
-      "Veste bem do treino da manhã até o fim do dia.",
       "Cós que não enrola e não aperta a barriga.",
       "Dá pra agachar, correr e alongar sem ficar ajeitando a roupa.",
       "Costura bem feita, que não incomoda na pele.",
       "Elástico que não marca, tecido que respira. Conforto de verdade.",
       "Feita pra treinar, trabalhar ou só ficar em casa — confortável do mesmo jeito.",
       "Peça leve, que não pesa nem nos dias mais quentes.",
-      "Firme sem ser apertada. É isso que a cliente procura."
+      "Firme sem ser apertada. É isso que a cliente procura.",
+      "Malha que acompanha o corpo sem apertar — conforto o dia inteiro."
     ],
     "renda_extra": [
       "Revender moda fitness é bom porque a cliente sempre volta pra comprar mais.",
@@ -457,9 +458,9 @@
     ]
   },
   "contagem_dia": {
-    "data": "2026-12-12",
-    "n": 4,
-    "feed": 2
+    "data": "2026-12-13",
+    "n": 1,
+    "feed": 0
   },
   "novidades_feed": [
     "3378707",
