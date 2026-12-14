@@ -1,15 +1,15 @@
 {
-  "loja": "avulso",
-  "produto_id": "4298763",
-  "produto_nome": "SHORT SAIA PREMIUM",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1793815633_1ab3b586ba7894ee4bf4.webp",
+  "loja": "kits",
+  "produto_id": "3249117",
+  "produto_nome": "Pacote com 5 Conjuntos de Calça Bolso Suplex Ref 06",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1754399708_ab1b80ec416b30ae970d.jpeg.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "👗 Dá pra começar pequeno e ir crescendo — peça que gira bem ajuda muito.\n\nVocê escolhe peça por peça (mínimo de 10 no pedido).\n\nLink na bio 🔗\n\n#salvador #rendaextra #modafitnesssalvador",
-  "formato_feed": null,
+  "legenda_feed": "✨ Veste bem do treino da manhã até o fim do dia.\n\nSão 5 Conjuntos por R$ 184,90. Faz a conta de quanto sai cada peça.\n\nVendido em kit fechado, cores sortidas.\n\nCatálogo completo — link na bio ✨\n\n#modafitness",
+  "formato_feed": "produto",
   "carrossel": null,
-  "legenda_reserva": "👗 Dá pra começar pequeno e ir crescendo — peça que gira bem ajuda muito.\n\nVocê escolhe peça por peça (mínimo de 10 no pedido).\n\nLink na bio 🔗\n\n#salvador #rendaextra #modafitnesssalvador",
-  "pilar": "renda_extra",
+  "legenda_reserva": "✨ Veste bem do treino da manhã até o fim do dia.\n\nSão 5 Conjuntos por R$ 184,90. Faz a conta de quanto sai cada peça.\n\nVendido em kit fechado, cores sortidas.\n\nCatálogo completo — link na bio ✨\n\n#modafitness",
+  "pilar": "conforto",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 1
+  "publicar_feed": true,
+  "rodada_do_dia": 2
 }

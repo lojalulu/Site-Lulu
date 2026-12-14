@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "2632922",
@@ -10,7 +10,8 @@
       "3703559",
       "2816726",
       "1366446",
-      "3555110"
+      "3555110",
+      "3249117"
     ],
     "avulso": [
       "328359",
@@ -41,11 +42,11 @@
     ]
   },
   "ultimos_pilares": [
-    "cliente_ama",
     "conforto",
     "lucratividade",
     "qualidade",
-    "renda_extra"
+    "renda_extra",
+    "conforto"
   ],
   "conhecidos": {
     "kits": [
@@ -349,17 +350,17 @@
       "Frete grátis pra Salvador e qualquer canto do Brasil, a partir de 6 kits no pedido 📦"
     ],
     "tag_kits": [
-      "Kit fechado, 5 peças, suplex vip.",
       "É kit fechado com 5 peças, em suplex vip.",
       "Kit com cores variadas.",
-      "Kit fechado — ótimo pra começar a revender."
+      "Kit fechado — ótimo pra começar a revender.",
+      "Vendido em kit fechado, cores sortidas."
     ],
     "cta_bio": [
-      "Catálogo inteiro tá no link da bio 👆",
       "Dá uma espiada no link da bio 💗",
       "Link da bio te leva direto pro catálogo 📲",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
-      "Link na bio 🔗"
+      "Link na bio 🔗",
+      "Catálogo completo — link na bio ✨"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -388,24 +389,24 @@
       "Frete grátis (Vip) pra Salvador e todo o Brasil 🚚"
     ],
     "preco_kits": [
-      "{quantidade}: {preco}.",
       "{quantidade} - só {preco}.",
       "{preco} no kit com {quantidade}.",
-      "Kit com {quantidade} por {preco}."
+      "Kit com {quantidade} por {preco}.",
+      "São {quantidade} por {preco}. Faz a conta de quanto sai cada peça."
     ],
     "cta_alt": [
       "Me chama no direct que te passo os detalhes 💬",
       "Manda mensagem que a gente te ajuda a montar o pedido 💬"
     ],
     "conforto": [
-      "Cós que não enrola e não aperta a barriga.",
       "Dá pra agachar, correr e alongar sem ficar ajeitando a roupa.",
       "Costura bem feita, que não incomoda na pele.",
       "Elástico que não marca, tecido que respira. Conforto de verdade.",
       "Feita pra treinar, trabalhar ou só ficar em casa — confortável do mesmo jeito.",
       "Peça leve, que não pesa nem nos dias mais quentes.",
       "Firme sem ser apertada. É isso que a cliente procura.",
-      "Malha que acompanha o corpo sem apertar — conforto o dia inteiro."
+      "Malha que acompanha o corpo sem apertar — conforto o dia inteiro.",
+      "Veste bem do treino da manhã até o fim do dia."
     ],
     "renda_extra": [
       "Se você revende moda fitness, vale ter esse modelo na vitrine.",
@@ -462,8 +463,8 @@
   },
   "contagem_dia": {
     "data": "2026-12-14",
-    "n": 1,
-    "feed": 0
+    "n": 2,
+    "feed": 1
   },
   "novidades_feed": [
     "3378707",
@@ -475,7 +476,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "produto",
     "info",
     "vitrine",
     "produto",
@@ -494,7 +494,8 @@
     "carrossel_produto",
     "vitrine",
     "produto",
-    "carrossel_produto"
+    "carrossel_produto",
+    "produto"
   ],
   "temas_info": [
     "lulu",
