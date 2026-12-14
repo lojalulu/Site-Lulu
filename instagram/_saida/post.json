@@ -1,15 +1,23 @@
 {
   "loja": "kits",
-  "produto_id": "3249117",
-  "produto_nome": "Pacote com 5 Conjuntos de Calça Bolso Suplex Ref 06",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1754399708_ab1b80ec416b30ae970d.jpeg.webp",
+  "produto_id": "3745064",
+  "produto_nome": "Pacote com 5 Conjuntos – Short Duplo em Suplex 05",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1769452941_ea4ff6e14df2dea6efe3.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "✨ Veste bem do treino da manhã até o fim do dia.\n\nSão 5 Conjuntos por R$ 184,90. Faz a conta de quanto sai cada peça.\n\nVendido em kit fechado, cores sortidas.\n\nCatálogo completo — link na bio ✨\n\n#modafitness",
-  "formato_feed": "produto",
-  "carrossel": null,
-  "legenda_reserva": "✨ Veste bem do treino da manhã até o fim do dia.\n\nSão 5 Conjuntos por R$ 184,90. Faz a conta de quanto sai cada peça.\n\nVendido em kit fechado, cores sortidas.\n\nCatálogo completo — link na bio ✨\n\n#modafitness",
-  "pilar": "conforto",
+  "legenda_feed": "Vitrine da semana na Lulu 👇\n\n• 5 Conjuntos por R$ 280,90 — Conjuntos de calça plus Bolso 02\n• 5 Conjuntos por R$ 280,90 — Conjuntos de Calça Suplex Bicolor 05\n• 5 Conjuntos por R$ 256,90 — Conjuntos de Calça Plus Bolso 02 Estampado\n• 5 Conjuntos por R$ 248,90 — Conjuntos de Calça Ref 68 Suplex\n• 5 Conjuntos por R$ 224,90 — Conjunto Bicolor 08 Plus Size – Suplex…\n\nPedido mínimo de 4 kits • frete Vip grátis a partir de 6 • Pix com 10% de desconto nas peças.\n\nVê todos os modelos e cores no link da bio 👆\n\n#modafitness",
+  "formato_feed": "vitrine",
+  "carrossel": [
+    "instagram/_saida/carrossel_1.jpg",
+    "instagram/_saida/carrossel_2.jpg",
+    "instagram/_saida/carrossel_3.jpg",
+    "instagram/_saida/carrossel_4.jpg",
+    "instagram/_saida/carrossel_5.jpg",
+    "instagram/_saida/carrossel_6.jpg",
+    "instagram/_saida/carrossel_7.jpg"
+  ],
+  "legenda_reserva": "💫 Peça que a cliente usa no treino e no dia a dia.\n\nHoje, 5 Conjuntos saem por R$ 240,90.\n\nKit fechado, 5 peças, suplex vip.\n\nPedido pelo site, link na bio 🛍️\n\n#modafitnessevangelica #salvador #modafitness",
+  "pilar": "cliente_ama",
   "eh_lancamento": false,
   "publicar_feed": true,
-  "rodada_do_dia": 2
+  "rodada_do_dia": 3
 }
