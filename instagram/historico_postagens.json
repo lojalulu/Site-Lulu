@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "2632922",
@@ -25,7 +25,8 @@
       "318117",
       "2049286",
       "3311193",
-      "4485653"
+      "4485653",
+      "4514241"
     ],
     "avulso": [
       "328359",
@@ -58,11 +59,11 @@
     ]
   },
   "ultimos_pilares": [
-    "conforto",
     "cliente_ama",
     "renda_extra",
     "qualidade",
-    "conforto"
+    "conforto",
+    "lucratividade"
   ],
   "conhecidos": {
     "kits": [
@@ -366,17 +367,17 @@
       "Frete grátis pra Salvador e qualquer canto do Brasil, a partir de 6 kits no pedido 📦"
     ],
     "tag_kits": [
-      "Kit fechado — ótimo pra começar a revender.",
       "Vendido em kit fechado, cores sortidas.",
       "Kit fechado, 5 peças, suplex vip.",
-      "É kit fechado com 5 peças, em suplex vip."
+      "É kit fechado com 5 peças, em suplex vip.",
+      "Vem em kit fechado de 5, tecido suplex vip."
     ],
     "cta_bio": [
-      "Catálogo completo — link na bio ✨",
       "Pedido pelo site, link na bio 🛍️",
       "Os outros modelos estão no link da bio 👆",
       "Dá uma espiada no link da bio 💗",
-      "Vê as cores e monta seu pedido pelo link da bio 🔗"
+      "Vê as cores e monta seu pedido pelo link da bio 🔗",
+      "Link da bio te leva direto pro catálogo 📲"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -463,12 +464,12 @@
       "Poucas peças disponíveis por enquanto."
     ],
     "lucratividade": [
-      "Compra no kit e o valor por peça fica mais em conta.",
       "Preço de fábrica pra você vender com uma margem boa de verdade.",
       "Atacado com preço pensado pra quem revende.",
       "Custo baixo por peça é o que faz a revenda valer a pena.",
       "Você define seu preço de venda — a margem fica com você.",
-      "Custo por peça de atacado, pra você montar sua margem."
+      "Custo por peça de atacado, pra você montar sua margem.",
+      "Comprando direto da fábrica, sem intermediário."
     ],
     "cliente_ama": [
       "Cliente gosta de peça que dá pra usar muito — essa é assim.",
@@ -479,8 +480,8 @@
   },
   "contagem_dia": {
     "data": "2026-12-15",
-    "n": 3,
-    "feed": 1
+    "n": 4,
+    "feed": 2
   },
   "novidades_feed": [
     "3378707",
@@ -492,7 +493,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "produto",
     "carrossel_produto",
     "info",
     "vitrine",
@@ -511,7 +511,8 @@
     "carrossel_produto",
     "produto",
     "vitrine",
-    "info"
+    "info",
+    "produto"
   ],
   "temas_info": [
     "lulu",
