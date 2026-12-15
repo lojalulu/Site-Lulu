@@ -1,13 +1,5 @@
 {
  "ids": [
-  "570213",
-  "853848",
-  "317284",
-  "3555118",
-  "2773815",
-  "3950068",
-  "3361887",
-  "3249070",
   "684193",
   "384565",
   "477632",
@@ -299,10 +291,17 @@
   "402269",
   "3249117",
   "477630",
-  "1026249"
+  "1026249",
+  "3405521",
+  "317277",
+  "3865600",
+  "3724372",
+  "3703564",
+  "3769158",
+  "318146",
+  "4116139"
  ],
  "ganchos": [
-  "Que tal ter sua *loja online* pronta?",
   "Monte uma vitrine *colorida* com um pedido só",
   "Sua foto de *conjunto fitness* pode vender mais",
   "Frete caro tá comendo sua margem no atacado?",
@@ -361,11 +360,11 @@
   "Pagando no *Pix*, seu kit sai 10% mais barato",
   "Sua cliente tem dúvida de *tamanho*? Faça assim",
   "Quanto custa um *kit* de moda fitness da Lulu?",
-  "Você sabia que a Lulu Extra Fitness nasceu em Salvador?"
+  "Você sabia que a Lulu Extra Fitness nasceu em Salvador?",
+  "Você precisa de kit plus size pronto pra revender?"
  ],
- "ultimo_post": "2026-12-14",
+ "ultimo_post": "2026-12-15",
  "angulos": [
-  "plus",
   "fq_margem",
   "novidade",
   "dica_tecido",
@@ -394,10 +393,10 @@
   "pix",
   "atendimento",
   "preco",
-  "bastidores"
+  "bastidores",
+  "plus"
  ],
  "formatos": [
-  "classico",
   "vitrine",
   "rapido",
   "classico",
@@ -426,10 +425,10 @@
   "classico",
   "pergunta",
   "vitrine",
-  "classico"
+  "classico",
+  "pergunta"
  ],
  "musicas": [
-  "phonk-brasileiro.mp3",
   "phonk-mountain.mp3",
   "phonk-hard.mp3",
   "upbeat-corporate.mp3",
@@ -458,7 +457,8 @@
   "upbeat-corporate.mp3",
   "phonk-solarflex.mp3",
   "upbeat-rock.mp3",
-  "phonk-mountain2.mp3"
+  "phonk-mountain2.mp3",
+  "phonk-hard.mp3"
  ],
  "ultimo_post_meio": "2026-12-15",
  "contagem_meio": 39
