@@ -1,21 +1,15 @@
 {
-  "loja": "kits",
-  "produto_id": "4485653",
-  "produto_nome": "Pacote com 5 Macaquinhos De Poliamida Canelado Ref 07",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1789921035_90996fb897b06d189cd0.webp",
+  "loja": "avulso",
+  "produto_id": "332840",
+  "produto_nome": "MACACÃO LISO POLIAMIDA REF 315",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1793819688_bee950ae80fb2ffb1088.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "3 dicas simples pra vender mais moda fitness 💡\n\nSalva pra consultar depois.\n\nPrecisando de peça pra revender? Os kits estão em luluextra.com.\n\nCatálogo completo no link da bio 🔗",
-  "formato_feed": "info",
-  "carrossel": [
-    "instagram/_saida/carrossel_1.jpg",
-    "instagram/_saida/carrossel_2.jpg",
-    "instagram/_saida/carrossel_3.jpg",
-    "instagram/_saida/carrossel_4.jpg",
-    "instagram/_saida/carrossel_5.jpg"
-  ],
-  "legenda_reserva": "🌸 Suplex encorpado, que não fica transparente no agachamento.\n\n5 Macaquinhos - só R$ 512,90.\n\nÉ kit fechado com 5 peças, em suplex vip.\n\nDá uma espiada no link da bio 💗",
-  "pilar": "qualidade",
+  "legenda_feed": "🔥 Tecido macio, que não pinica nem esquenta demais.\n\nVendida avulsa, sem precisar levar kit fechado.\n\nVê as cores e monta seu pedido pelo link da bio 🔗\n\n#modafitnesssalvador #modafitness",
+  "formato_feed": null,
+  "carrossel": null,
+  "legenda_reserva": "🔥 Tecido macio, que não pinica nem esquenta demais.\n\nVendida avulsa, sem precisar levar kit fechado.\n\nVê as cores e monta seu pedido pelo link da bio 🔗\n\n#modafitnesssalvador #modafitness",
+  "pilar": "conforto",
   "eh_lancamento": false,
-  "publicar_feed": true,
-  "rodada_do_dia": 2
+  "publicar_feed": false,
+  "rodada_do_dia": 3
 }

@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "2632922",
@@ -53,15 +53,16 @@
       "331480",
       "331414",
       "4298763",
-      "4573060"
+      "4573060",
+      "332840"
     ]
   },
   "ultimos_pilares": [
-    "renda_extra",
     "conforto",
     "cliente_ama",
     "renda_extra",
-    "qualidade"
+    "qualidade",
+    "conforto"
   ],
   "conhecidos": {
     "kits": [
@@ -371,11 +372,11 @@
       "É kit fechado com 5 peças, em suplex vip."
     ],
     "cta_bio": [
-      "Link na bio 🔗",
       "Catálogo completo — link na bio ✨",
       "Pedido pelo site, link na bio 🛍️",
       "Os outros modelos estão no link da bio 👆",
-      "Dá uma espiada no link da bio 💗"
+      "Dá uma espiada no link da bio 💗",
+      "Vê as cores e monta seu pedido pelo link da bio 🔗"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -384,10 +385,10 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "É peça avulsa, na malha premium.",
       "Peça avulsa premium — você monta o pedido do seu jeito.",
       "Você escolhe peça por peça (mínimo de 10 no pedido).",
-      "Peça avulsa, malha premium."
+      "Peça avulsa, malha premium.",
+      "Vendida avulsa, sem precisar levar kit fechado."
     ],
     "qualidade_avulso": [
       "Malha premium com toque macio e caimento bonito.",
@@ -414,14 +415,14 @@
       "Manda mensagem que a gente te ajuda a montar o pedido 💬"
     ],
     "conforto": [
-      "Dá pra agachar, correr e alongar sem ficar ajeitando a roupa.",
       "Costura bem feita, que não incomoda na pele.",
       "Elástico que não marca, tecido que respira. Conforto de verdade.",
       "Feita pra treinar, trabalhar ou só ficar em casa — confortável do mesmo jeito.",
       "Peça leve, que não pesa nem nos dias mais quentes.",
       "Firme sem ser apertada. É isso que a cliente procura.",
       "Malha que acompanha o corpo sem apertar — conforto o dia inteiro.",
-      "Veste bem do treino da manhã até o fim do dia."
+      "Veste bem do treino da manhã até o fim do dia.",
+      "Tecido macio, que não pinica nem esquenta demais."
     ],
     "renda_extra": [
       "Boa pra quem vende pra academia, vizinhança ou grupo de amigas.",
@@ -478,7 +479,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-15",
-    "n": 2,
+    "n": 3,
     "feed": 1
   },
   "novidades_feed": [
