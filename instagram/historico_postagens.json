@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "2632922",
@@ -44,15 +44,16 @@
       "3480260",
       "331480",
       "331414",
-      "4298763"
+      "4298763",
+      "4573060"
     ]
   },
   "ultimos_pilares": [
-    "lucratividade",
     "qualidade",
     "renda_extra",
     "conforto",
-    "cliente_ama"
+    "cliente_ama",
+    "renda_extra"
   ],
   "conhecidos": {
     "kits": [
@@ -362,11 +363,11 @@
       "Kit fechado, 5 peças, suplex vip."
     ],
     "cta_bio": [
-      "Link da bio te leva direto pro catálogo 📲",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Link na bio 🔗",
       "Catálogo completo — link na bio ✨",
-      "Pedido pelo site, link na bio 🛍️"
+      "Pedido pelo site, link na bio 🛍️",
+      "Os outros modelos estão no link da bio 👆"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -375,10 +376,10 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "Atacado de peça avulsa, a partir de 10 peças.",
       "É peça avulsa, na malha premium.",
       "Peça avulsa premium — você monta o pedido do seu jeito.",
-      "Você escolhe peça por peça (mínimo de 10 no pedido)."
+      "Você escolhe peça por peça (mínimo de 10 no pedido).",
+      "Peça avulsa, malha premium."
     ],
     "qualidade_avulso": [
       "Malha premium com toque macio e caimento bonito.",
@@ -390,9 +391,9 @@
       "Peça avulsa com malha premium: acabamento caprichado, preço de atacado."
     ],
     "frete_avulso": [
-      "Pedido de peça avulsa com frete grátis (Vip) 📦",
       "Aproveite a opção de frete grátis (Vip) pra Salvador e o Brasil 🚚",
-      "Frete grátis (Vip) pra Salvador e todo o Brasil 🚚"
+      "Frete grátis (Vip) pra Salvador e todo o Brasil 🚚",
+      "Dá pra aproveitar o frete grátis (Vip) nesse pedido 🚛"
     ],
     "preco_kits": [
       "{preco} no kit com {quantidade}.",
@@ -415,14 +416,14 @@
       "Veste bem do treino da manhã até o fim do dia."
     ],
     "renda_extra": [
-      "Se você revende moda fitness, vale ter esse modelo na vitrine.",
       "Boa pra quem vende pra academia, vizinhança ou grupo de amigas.",
       "Quem revende sabe: peça boa e com preço de atacado faz diferença no fim do mês.",
       "Dá pra começar com o pedido mínimo de 4 kits e ir crescendo.",
       "Modelo fácil de mostrar no status e no Instagram.",
       "Peça que você posta no status e já aparece gente perguntando o preço.",
       "Renda extra de verdade começa com produto que a cliente quer comprar.",
-      "Dá pra começar pequeno e ir crescendo — peça que gira bem ajuda muito."
+      "Dá pra começar pequeno e ir crescendo — peça que gira bem ajuda muito.",
+      "Quer começar a revender? Esse é o tipo de peça que facilita."
     ],
     "estilo": [
       "Modelo que não sai de moda de uma estação pra outra.",
@@ -468,9 +469,9 @@
     ]
   },
   "contagem_dia": {
-    "data": "2026-12-14",
-    "n": 3,
-    "feed": 2
+    "data": "2026-12-15",
+    "n": 1,
+    "feed": 0
   },
   "novidades_feed": [
     "3378707",
