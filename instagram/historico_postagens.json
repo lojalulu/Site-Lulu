@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "2632922",
@@ -17,7 +17,15 @@
       "2049299",
       "3221685",
       "3769158",
-      "3745064"
+      "3745064",
+      "2049282",
+      "318146",
+      "684193",
+      "4431155",
+      "318117",
+      "2049286",
+      "3311193",
+      "4485653"
     ],
     "avulso": [
       "328359",
@@ -49,11 +57,11 @@
     ]
   },
   "ultimos_pilares": [
-    "qualidade",
     "renda_extra",
     "conforto",
     "cliente_ama",
-    "renda_extra"
+    "renda_extra",
+    "qualidade"
   ],
   "conhecidos": {
     "kits": [
@@ -357,17 +365,17 @@
       "Frete grátis pra Salvador e qualquer canto do Brasil, a partir de 6 kits no pedido 📦"
     ],
     "tag_kits": [
-      "Kit com cores variadas.",
       "Kit fechado — ótimo pra começar a revender.",
       "Vendido em kit fechado, cores sortidas.",
-      "Kit fechado, 5 peças, suplex vip."
+      "Kit fechado, 5 peças, suplex vip.",
+      "É kit fechado com 5 peças, em suplex vip."
     ],
     "cta_bio": [
-      "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Link na bio 🔗",
       "Catálogo completo — link na bio ✨",
       "Pedido pelo site, link na bio 🛍️",
-      "Os outros modelos estão no link da bio 👆"
+      "Os outros modelos estão no link da bio 👆",
+      "Dá uma espiada no link da bio 💗"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -396,10 +404,10 @@
       "Dá pra aproveitar o frete grátis (Vip) nesse pedido 🚛"
     ],
     "preco_kits": [
-      "{preco} no kit com {quantidade}.",
       "Kit com {quantidade} por {preco}.",
       "São {quantidade} por {preco}. Faz a conta de quanto sai cada peça.",
-      "Hoje, {quantidade} saem por {preco}."
+      "Hoje, {quantidade} saem por {preco}.",
+      "{quantidade} - só {preco}."
     ],
     "cta_alt": [
       "Me chama no direct que te passo os detalhes 💬",
@@ -436,13 +444,13 @@
       "Sai da academia e já segue o dia sem trocar de roupa."
     ],
     "qualidade_kits": [
-      "Qualidade de confecção própria, em kit fechado.",
       "Tecido suplex vip, grosso e sem transparência nem agachando.",
       "Não desbota fácil e não faz bolinha — qualidade que dura.",
       "Suplex vip, zero transparência.",
       "Suplex vip que segura bem e não deixa marquinha.",
       "Tecido firme, que não perde a forma depois de lavar.",
-      "Todas as peças do kit no mesmo padrão de qualidade."
+      "Todas as peças do kit no mesmo padrão de qualidade.",
+      "Suplex encorpado, que não fica transparente no agachamento."
     ],
     "disponibilidade": [
       "Esse aqui já está saindo bastante essa semana.",
@@ -470,8 +478,8 @@
   },
   "contagem_dia": {
     "data": "2026-12-15",
-    "n": 1,
-    "feed": 0
+    "n": 2,
+    "feed": 1
   },
   "novidades_feed": [
     "3378707",
@@ -483,7 +491,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "vitrine",
     "produto",
     "carrossel_produto",
     "info",
@@ -502,7 +509,8 @@
     "produto",
     "carrossel_produto",
     "produto",
-    "vitrine"
+    "vitrine",
+    "info"
   ],
   "temas_info": [
     "lulu",
@@ -512,6 +520,7 @@
     "como_comprar",
     "tamanhos",
     "lulu",
-    "tecido"
+    "tecido",
+    "dicas_venda"
   ]
 }
