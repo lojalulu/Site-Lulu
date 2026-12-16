@@ -1,15 +1,19 @@
 {
-  "loja": "avulso",
-  "produto_id": "875523",
-  "produto_nome": "TOP FRANZIDO POLIAMIDA REF 374",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1777398930_624fb6879027f18e4cc0.webp",
+  "loja": "kits",
+  "produto_id": "3221639",
+  "produto_nome": "Pacote com 5 Conjuntos de Calça Ref 67 Suplex",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1753794431_d6bf27bf3afe301cb29c.jpeg.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "💫 Compra no kit e o valor por peça fica mais em conta.\n\nAproveite a opção de frete grátis (Vip) pra Salvador e o Brasil 🚚\n\nÉ peça avulsa, na malha premium.\n\nCatálogo completo — link na bio ✨",
-  "formato_feed": null,
-  "carrossel": null,
-  "legenda_reserva": "💫 Compra no kit e o valor por peça fica mais em conta.\n\nAproveite a opção de frete grátis (Vip) pra Salvador e o Brasil 🚚\n\nÉ peça avulsa, na malha premium.\n\nCatálogo completo — link na bio ✨",
-  "pilar": "lucratividade",
+  "legenda_feed": "Olha esse kit por todos os lados 👉\n\nConjuntos de Calça Ref 67 Suplex\n\n5 Conjuntos por R$ 200,90. Cores variadas em cada kit.\n\nPedido mínimo de 4 kits.\n\nVê todos os modelos e cores no link da bio 👆\n\n#modafitnessevangelica",
+  "formato_feed": "carrossel_produto",
+  "carrossel": [
+    "instagram/_saida/carrossel_1.jpg",
+    "instagram/_saida/carrossel_2.jpg",
+    "instagram/_saida/carrossel_3.jpg"
+  ],
+  "legenda_reserva": "🏋️‍♀️ Boa pra quem vende pra academia, vizinhança ou grupo de amigas.\n\nR$ 200,90 no kit com 5 Conjuntos.\n\nVendido em kit fechado, cores sortidas.\n\nDá uma espiada no link da bio 💗\n\n#salvador #modafitness",
+  "pilar": "renda_extra",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 3
+  "publicar_feed": true,
+  "rodada_do_dia": 4
 }
