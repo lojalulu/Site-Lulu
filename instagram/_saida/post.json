@@ -1,15 +1,21 @@
 {
-  "loja": "avulso",
-  "produto_id": "3480272",
-  "produto_nome": "BLUSA MASCULINA",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1777379690_7094cd86e4d3080b2f23.webp",
+  "loja": "kits",
+  "produto_id": "3249070",
+  "produto_nome": "Pacote com 5 Conjuntos de Calça Suplex Ref 14",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1754399218_e52542a9d86b3461cd1b.jpeg.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "💫 Revender moda fitness é bom porque a cliente sempre volta pra comprar mais.\n\nPedido de peça avulsa com frete grátis (Vip) 📦\n\nAtacado de peça avulsa, a partir de 10 peças.\n\nLink na bio 🔗",
-  "formato_feed": null,
-  "carrossel": null,
-  "legenda_reserva": "💫 Revender moda fitness é bom porque a cliente sempre volta pra comprar mais.\n\nPedido de peça avulsa com frete grátis (Vip) 📦\n\nAtacado de peça avulsa, a partir de 10 peças.\n\nLink na bio 🔗",
-  "pilar": "renda_extra",
+  "legenda_feed": "O que vem num kit da Lulu? 👇\n\n5 peças do mesmo modelo e tamanho, em cores variadas.\n\nPedido mínimo de 4 kits, catálogo novo toda semana.\n\nVê todos os modelos e cores no link da bio 👆\n\n#modafitness",
+  "formato_feed": "info",
+  "carrossel": [
+    "instagram/_saida/carrossel_1.jpg",
+    "instagram/_saida/carrossel_2.jpg",
+    "instagram/_saida/carrossel_3.jpg",
+    "instagram/_saida/carrossel_4.jpg",
+    "instagram/_saida/carrossel_5.jpg"
+  ],
+  "legenda_reserva": "⭐ Modelo versátil, que combina com vários estilos.\n\nE o frete? Sai grátis pra Salvador e o Brasil inteiro fechando 6 kits ou mais 🚛\n\nKit fechado — ótimo pra começar a revender.\n\nPedido pelo site, link na bio 🛍️\n\n#modafitness",
+  "pilar": "cliente_ama",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 1
+  "publicar_feed": true,
+  "rodada_do_dia": 2
 }
