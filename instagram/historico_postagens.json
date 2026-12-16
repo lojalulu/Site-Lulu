@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "2632922",
@@ -66,15 +66,16 @@
       "4573060",
       "332840",
       "3480272",
-      "875523"
+      "875523",
+      "3592535"
     ]
   },
   "ultimos_pilares": [
-    "lucratividade",
     "renda_extra",
     "cliente_ama",
     "lucratividade",
-    "renda_extra"
+    "renda_extra",
+    "estilo"
   ],
   "conhecidos": {
     "kits": [
@@ -397,10 +398,10 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "Peça avulsa, malha premium.",
       "Vendida avulsa, sem precisar levar kit fechado.",
       "Atacado de peça avulsa, a partir de 10 peças.",
-      "É peça avulsa, na malha premium."
+      "É peça avulsa, na malha premium.",
+      "Você escolhe peça por peça (mínimo de 10 no pedido)."
     ],
     "qualidade_avulso": [
       "Malha premium com toque macio e caimento bonito.",
@@ -423,8 +424,8 @@
       "{preco} no kit com {quantidade}."
     ],
     "cta_alt": [
-      "Me chama no direct que te passo os detalhes 💬",
-      "Manda mensagem que a gente te ajuda a montar o pedido 💬"
+      "Manda mensagem que a gente te ajuda a montar o pedido 💬",
+      "Ficou com dúvida? Chama no direct 💬"
     ],
     "conforto": [
       "Costura bem feita, que não incomoda na pele.",
@@ -447,14 +448,14 @@
       "Boa pra quem vende pra academia, vizinhança ou grupo de amigas."
     ],
     "estilo": [
-      "Modelo que não sai de moda de uma estação pra outra.",
       "Combina com tênis, sandália ou papete — serve pra tudo.",
       "Cores que chamam atenção na vitrine e no seu status.",
       "Visual arrumado sem esforço nenhum.",
       "Tem cara de peça cara, mas com preço de atacado.",
       "Moda fitness que dá pra usar no mercado, no passeio e na academia.",
       "Modelagem atual, cores que estão em alta — moda fitness que também é moda de rua.",
-      "Sai da academia e já segue o dia sem trocar de roupa."
+      "Sai da academia e já segue o dia sem trocar de roupa.",
+      "Peça que fica linda na foto — ajuda muito na hora de divulgar."
     ],
     "qualidade_kits": [
       "Tecido suplex vip, grosso e sem transparência nem agachando.",
@@ -491,7 +492,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-16",
-    "n": 4,
+    "n": 5,
     "feed": 2
   },
   "novidades_feed": [
