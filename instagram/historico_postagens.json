@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "2632922",
@@ -41,7 +41,8 @@
       "3874845",
       "318110",
       "3221669",
-      "3865600"
+      "3865600",
+      "4430530"
     ],
     "avulso": [
       "328359",
@@ -78,11 +79,11 @@
     ]
   },
   "ultimos_pilares": [
-    "renda_extra",
     "estilo",
     "conforto",
     "lucratividade",
-    "qualidade"
+    "qualidade",
+    "estilo"
   ],
   "conhecidos": {
     "kits": [
@@ -381,15 +382,15 @@
       "Você está entre as primeiras a ver essa peça."
     ],
     "frete_kits": [
-      "Fechando 6 kits, o frete sai grátis pra todo o Brasil 🚚",
       "Frete grátis pra Salvador e qualquer canto do Brasil, a partir de 6 kits no pedido 📦",
-      "E o frete? Sai grátis pra Salvador e o Brasil inteiro fechando 6 kits ou mais 🚛"
+      "E o frete? Sai grátis pra Salvador e o Brasil inteiro fechando 6 kits ou mais 🚛",
+      "A partir de 6 kits você não paga frete, pra Salvador e pro Brasil todo 📦"
     ],
     "tag_kits": [
-      "Kit fechado — ótimo pra começar a revender.",
       "Vendido em kit fechado, cores sortidas.",
       "Kit fechado, 5 peças, suplex vip.",
-      "Kit com cores variadas."
+      "Kit com cores variadas.",
+      "É kit fechado com 5 peças, em suplex vip."
     ],
     "cta_bio": [
       "Catálogo completo — link na bio ✨",
@@ -431,8 +432,8 @@
       "{quantidade}: {preco}."
     ],
     "cta_alt": [
-      "Manda mensagem que a gente te ajuda a montar o pedido 💬",
-      "Ficou com dúvida? Chama no direct 💬"
+      "Ficou com dúvida? Chama no direct 💬",
+      "Me chama no direct que te passo os detalhes 💬"
     ],
     "conforto": [
       "Elástico que não marca, tecido que respira. Conforto de verdade.",
@@ -455,14 +456,14 @@
       "Boa pra quem vende pra academia, vizinhança ou grupo de amigas."
     ],
     "estilo": [
-      "Combina com tênis, sandália ou papete — serve pra tudo.",
       "Cores que chamam atenção na vitrine e no seu status.",
       "Visual arrumado sem esforço nenhum.",
       "Tem cara de peça cara, mas com preço de atacado.",
       "Moda fitness que dá pra usar no mercado, no passeio e na academia.",
       "Modelagem atual, cores que estão em alta — moda fitness que também é moda de rua.",
       "Sai da academia e já segue o dia sem trocar de roupa.",
-      "Peça que fica linda na foto — ajuda muito na hora de divulgar."
+      "Peça que fica linda na foto — ajuda muito na hora de divulgar.",
+      "Detalhes que fazem diferença e deixam o conjunto mais bonito."
     ],
     "qualidade_kits": [
       "Tecido suplex vip, grosso e sem transparência nem agachando.",
@@ -499,7 +500,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-17",
-    "n": 2,
+    "n": 3,
     "feed": 1
   },
   "novidades_feed": [
