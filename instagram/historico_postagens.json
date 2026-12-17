@@ -42,7 +42,14 @@
       "318110",
       "3221669",
       "3865600",
-      "4430530"
+      "4430530",
+      "3703562",
+      "2967282",
+      "3378707",
+      "4430515",
+      "3347534",
+      "477630",
+      "2773815"
     ],
     "avulso": [
       "328359",
@@ -79,11 +86,11 @@
     ]
   },
   "ultimos_pilares": [
-    "estilo",
     "conforto",
     "lucratividade",
     "qualidade",
-    "estilo"
+    "estilo",
+    "renda_extra"
   ],
   "conhecidos": {
     "kits": [
@@ -382,22 +389,22 @@
       "Você está entre as primeiras a ver essa peça."
     ],
     "frete_kits": [
-      "Frete grátis pra Salvador e qualquer canto do Brasil, a partir de 6 kits no pedido 📦",
       "E o frete? Sai grátis pra Salvador e o Brasil inteiro fechando 6 kits ou mais 🚛",
-      "A partir de 6 kits você não paga frete, pra Salvador e pro Brasil todo 📦"
+      "A partir de 6 kits você não paga frete, pra Salvador e pro Brasil todo 📦",
+      "Fechando 6 kits, o frete sai grátis pra todo o Brasil 🚚"
     ],
     "tag_kits": [
-      "Vendido em kit fechado, cores sortidas.",
       "Kit fechado, 5 peças, suplex vip.",
       "Kit com cores variadas.",
-      "É kit fechado com 5 peças, em suplex vip."
+      "É kit fechado com 5 peças, em suplex vip.",
+      "Kit fechado — ótimo pra começar a revender."
     ],
     "cta_bio": [
-      "Catálogo completo — link na bio ✨",
       "Dá uma espiada no link da bio 💗",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Link da bio te leva direto pro catálogo 📲",
-      "Link na bio 🔗"
+      "Link na bio 🔗",
+      "Pedido pelo site, link na bio 🛍️"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -446,14 +453,14 @@
       "Cós que não enrola e não aperta a barriga."
     ],
     "renda_extra": [
-      "Dá pra começar com o pedido mínimo de 4 kits e ir crescendo.",
       "Modelo fácil de mostrar no status e no Instagram.",
       "Peça que você posta no status e já aparece gente perguntando o preço.",
       "Renda extra de verdade começa com produto que a cliente quer comprar.",
       "Dá pra começar pequeno e ir crescendo — peça que gira bem ajuda muito.",
       "Quer começar a revender? Esse é o tipo de peça que facilita.",
       "Revender moda fitness é bom porque a cliente sempre volta pra comprar mais.",
-      "Boa pra quem vende pra academia, vizinhança ou grupo de amigas."
+      "Boa pra quem vende pra academia, vizinhança ou grupo de amigas.",
+      "Se você revende moda fitness, vale ter esse modelo na vitrine."
     ],
     "estilo": [
       "Cores que chamam atenção na vitrine e no seu status.",
@@ -500,8 +507,8 @@
   },
   "contagem_dia": {
     "data": "2026-12-17",
-    "n": 3,
-    "feed": 1
+    "n": 4,
+    "feed": 2
   },
   "novidades_feed": [
     "3378707",
@@ -513,7 +520,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "info",
     "produto",
     "carrossel_produto",
     "vitrine",
@@ -532,7 +538,8 @@
     "produto",
     "info",
     "carrossel_produto",
-    "vitrine"
+    "vitrine",
+    "info"
   ],
   "temas_info": [
     "lulu",
@@ -544,6 +551,7 @@
     "lulu",
     "tecido",
     "dicas_venda",
-    "kit"
+    "kit",
+    "frete"
   ]
 }
