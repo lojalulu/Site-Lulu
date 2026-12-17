@@ -1,23 +1,15 @@
 {
-  "loja": "kits",
-  "produto_id": "3865600",
-  "produto_nome": "Pacote com 10 Blusa Uv Unisexx",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1773060718_c5bc13c015a45f27e3b4.webp",
+  "loja": "avulso",
+  "produto_id": "3145398",
+  "produto_nome": "LEGGING CANELADA DE BOLSO",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1793821398_b0662efbae6e994b59de.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "Separei 5 kits pra você conferir 👇\n\n• 5 Conjuntos por R$ 224,90 — Conjuntos De Calça Faixa 02\n• 10 Blusa por R$ 248,90 — Blusa Uv Unisexx\n• 10 Blusão por R$ 320,90 — BLUSÃO Tule Poliamida Recorte Lateral\n• 5 Calça por R$ 280,90 — Calça Viés Plus Size\n• 5 Conjuntos por R$ 192,90 — Conjuntos de Calça Ref 69 Suplex\n\nPedido mínimo de 4 kits • frete Vip grátis a partir de 6 • Pix com 10% de desconto nas peças.\n\nManda esse post pra quem vai revender com você 💌\n\nMonte seu pedido em luluextra.com (link na bio) 🛍️",
-  "formato_feed": "vitrine",
-  "carrossel": [
-    "instagram/_saida/carrossel_1.jpg",
-    "instagram/_saida/carrossel_2.jpg",
-    "instagram/_saida/carrossel_3.jpg",
-    "instagram/_saida/carrossel_4.jpg",
-    "instagram/_saida/carrossel_5.jpg",
-    "instagram/_saida/carrossel_6.jpg",
-    "instagram/_saida/carrossel_7.jpg"
-  ],
-  "legenda_reserva": "🛍️ Preço de atacado de verdade, sem intermediário no meio.\n\nKit com cores variadas.\n\nLink da bio te leva direto pro catálogo 📲\n\n#rendaextra #modafitnesssalvador",
-  "pilar": "lucratividade",
+  "legenda_feed": "🏋️‍♀️ Qualidade superior peça por peça, sem precisar levar kit fechado.\n\nPeça avulsa, malha premium.\n\nLink na bio 🔗\n\n#modafitnessevangelica",
+  "formato_feed": null,
+  "carrossel": null,
+  "legenda_reserva": "🏋️‍♀️ Qualidade superior peça por peça, sem precisar levar kit fechado.\n\nPeça avulsa, malha premium.\n\nLink na bio 🔗\n\n#modafitnessevangelica",
+  "pilar": "qualidade",
   "eh_lancamento": false,
-  "publicar_feed": true,
-  "rodada_do_dia": 1
+  "publicar_feed": false,
+  "rodada_do_dia": 2
 }
