@@ -36,7 +36,12 @@
       "402270",
       "3249070",
       "3221639",
-      "3950068"
+      "3950068",
+      "477655",
+      "3874845",
+      "318110",
+      "3221669",
+      "3865600"
     ],
     "avulso": [
       "328359",
@@ -72,11 +77,11 @@
     ]
   },
   "ultimos_pilares": [
-    "cliente_ama",
     "lucratividade",
     "renda_extra",
     "estilo",
-    "conforto"
+    "conforto",
+    "lucratividade"
   ],
   "conhecidos": {
     "kits": [
@@ -380,17 +385,17 @@
       "E o frete? Sai grátis pra Salvador e o Brasil inteiro fechando 6 kits ou mais 🚛"
     ],
     "tag_kits": [
-      "Vem em kit fechado de 5, tecido suplex vip.",
       "Kit fechado — ótimo pra começar a revender.",
       "Vendido em kit fechado, cores sortidas.",
-      "Kit fechado, 5 peças, suplex vip."
+      "Kit fechado, 5 peças, suplex vip.",
+      "Kit com cores variadas."
     ],
     "cta_bio": [
-      "Link na bio 🔗",
       "Pedido pelo site, link na bio 🛍️",
       "Catálogo completo — link na bio ✨",
       "Dá uma espiada no link da bio 💗",
-      "Vê as cores e monta seu pedido pelo link da bio 🔗"
+      "Vê as cores e monta seu pedido pelo link da bio 🔗",
+      "Link da bio te leva direto pro catálogo 📲"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -477,12 +482,12 @@
       "Poucas peças disponíveis por enquanto."
     ],
     "lucratividade": [
-      "Atacado com preço pensado pra quem revende.",
       "Custo baixo por peça é o que faz a revenda valer a pena.",
       "Você define seu preço de venda — a margem fica com você.",
       "Custo por peça de atacado, pra você montar sua margem.",
       "Comprando direto da fábrica, sem intermediário.",
-      "Compra no kit e o valor por peça fica mais em conta."
+      "Compra no kit e o valor por peça fica mais em conta.",
+      "Preço de atacado de verdade, sem intermediário no meio."
     ],
     "cliente_ama": [
       "Caimento bonito na foto e no corpo — ajuda a vender.",
@@ -492,9 +497,9 @@
     ]
   },
   "contagem_dia": {
-    "data": "2026-12-16",
-    "n": 6,
-    "feed": 2
+    "data": "2026-12-17",
+    "n": 1,
+    "feed": 1
   },
   "novidades_feed": [
     "3378707",
@@ -506,7 +511,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "vitrine",
     "info",
     "produto",
     "carrossel_produto",
@@ -525,7 +529,8 @@
     "info",
     "produto",
     "info",
-    "carrossel_produto"
+    "carrossel_produto",
+    "vitrine"
   ],
   "temas_info": [
     "lulu",
