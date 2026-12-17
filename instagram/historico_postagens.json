@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "2632922",
@@ -35,7 +35,8 @@
       "318143",
       "402270",
       "3249070",
-      "3221639"
+      "3221639",
+      "3950068"
     ],
     "avulso": [
       "328359",
@@ -71,11 +72,11 @@
     ]
   },
   "ultimos_pilares": [
-    "renda_extra",
     "cliente_ama",
     "lucratividade",
     "renda_extra",
-    "estilo"
+    "estilo",
+    "conforto"
   ],
   "conhecidos": {
     "kits": [
@@ -379,17 +380,17 @@
       "E o frete? Sai grátis pra Salvador e o Brasil inteiro fechando 6 kits ou mais 🚛"
     ],
     "tag_kits": [
-      "É kit fechado com 5 peças, em suplex vip.",
       "Vem em kit fechado de 5, tecido suplex vip.",
       "Kit fechado — ótimo pra começar a revender.",
-      "Vendido em kit fechado, cores sortidas."
+      "Vendido em kit fechado, cores sortidas.",
+      "Kit fechado, 5 peças, suplex vip."
     ],
     "cta_bio": [
-      "Link da bio te leva direto pro catálogo 📲",
       "Link na bio 🔗",
       "Pedido pelo site, link na bio 🛍️",
       "Catálogo completo — link na bio ✨",
-      "Dá uma espiada no link da bio 💗"
+      "Dá uma espiada no link da bio 💗",
+      "Vê as cores e monta seu pedido pelo link da bio 🔗"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -418,24 +419,24 @@
       "Aproveite a opção de frete grátis (Vip) pra Salvador e o Brasil 🚚"
     ],
     "preco_kits": [
-      "São {quantidade} por {preco}. Faz a conta de quanto sai cada peça.",
       "Hoje, {quantidade} saem por {preco}.",
       "{quantidade} - só {preco}.",
-      "{preco} no kit com {quantidade}."
+      "{preco} no kit com {quantidade}.",
+      "{quantidade}: {preco}."
     ],
     "cta_alt": [
       "Manda mensagem que a gente te ajuda a montar o pedido 💬",
       "Ficou com dúvida? Chama no direct 💬"
     ],
     "conforto": [
-      "Costura bem feita, que não incomoda na pele.",
       "Elástico que não marca, tecido que respira. Conforto de verdade.",
       "Feita pra treinar, trabalhar ou só ficar em casa — confortável do mesmo jeito.",
       "Peça leve, que não pesa nem nos dias mais quentes.",
       "Firme sem ser apertada. É isso que a cliente procura.",
       "Malha que acompanha o corpo sem apertar — conforto o dia inteiro.",
       "Veste bem do treino da manhã até o fim do dia.",
-      "Tecido macio, que não pinica nem esquenta demais."
+      "Tecido macio, que não pinica nem esquenta demais.",
+      "Cós que não enrola e não aperta a barriga."
     ],
     "renda_extra": [
       "Dá pra começar com o pedido mínimo de 4 kits e ir crescendo.",
@@ -492,7 +493,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-16",
-    "n": 5,
+    "n": 6,
     "feed": 2
   },
   "novidades_feed": [
