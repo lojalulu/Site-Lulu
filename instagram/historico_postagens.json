@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "2632922",
@@ -82,15 +82,16 @@
       "3480272",
       "875523",
       "3592535",
-      "3145398"
+      "3145398",
+      "327294"
     ]
   },
   "ultimos_pilares": [
-    "conforto",
     "lucratividade",
     "qualidade",
     "estilo",
-    "renda_extra"
+    "renda_extra",
+    "conforto"
   ],
   "conhecidos": {
     "kits": [
@@ -400,11 +401,11 @@
       "Kit fechado — ótimo pra começar a revender."
     ],
     "cta_bio": [
-      "Dá uma espiada no link da bio 💗",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Link da bio te leva direto pro catálogo 📲",
       "Link na bio 🔗",
-      "Pedido pelo site, link na bio 🛍️"
+      "Pedido pelo site, link na bio 🛍️",
+      "Catálogo completo — link na bio ✨"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -413,10 +414,10 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "Atacado de peça avulsa, a partir de 10 peças.",
       "É peça avulsa, na malha premium.",
       "Você escolhe peça por peça (mínimo de 10 no pedido).",
-      "Peça avulsa, malha premium."
+      "Peça avulsa, malha premium.",
+      "Vendida avulsa, sem precisar levar kit fechado."
     ],
     "qualidade_avulso": [
       "Você escolhe a peça certa pra sua cliente — sem sortimento fechado.",
@@ -443,14 +444,14 @@
       "Me chama no direct que te passo os detalhes 💬"
     ],
     "conforto": [
-      "Elástico que não marca, tecido que respira. Conforto de verdade.",
       "Feita pra treinar, trabalhar ou só ficar em casa — confortável do mesmo jeito.",
       "Peça leve, que não pesa nem nos dias mais quentes.",
       "Firme sem ser apertada. É isso que a cliente procura.",
       "Malha que acompanha o corpo sem apertar — conforto o dia inteiro.",
       "Veste bem do treino da manhã até o fim do dia.",
       "Tecido macio, que não pinica nem esquenta demais.",
-      "Cós que não enrola e não aperta a barriga."
+      "Cós que não enrola e não aperta a barriga.",
+      "Dá pra agachar, correr e alongar sem ficar ajeitando a roupa."
     ],
     "renda_extra": [
       "Modelo fácil de mostrar no status e no Instagram.",
@@ -507,7 +508,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-17",
-    "n": 4,
+    "n": 5,
     "feed": 2
   },
   "novidades_feed": [
