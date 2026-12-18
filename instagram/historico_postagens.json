@@ -50,7 +50,8 @@
       "3347534",
       "477630",
       "2773815",
-      "4210537"
+      "4210537",
+      "4019589"
     ],
     "avulso": [
       "328359",
@@ -88,11 +89,11 @@
     ]
   },
   "ultimos_pilares": [
-    "qualidade",
     "estilo",
     "renda_extra",
     "conforto",
-    "estilo"
+    "estilo",
+    "renda_extra"
   ],
   "conhecidos": {
     "kits": [
@@ -396,10 +397,10 @@
       "Fechando 6 kits, o frete sai grátis pra todo o Brasil 🚚"
     ],
     "tag_kits": [
-      "Kit com cores variadas.",
       "É kit fechado com 5 peças, em suplex vip.",
       "Kit fechado — ótimo pra começar a revender.",
-      "Vendido em kit fechado, cores sortidas."
+      "Vendido em kit fechado, cores sortidas.",
+      "Vem em kit fechado de 5, tecido suplex vip."
     ],
     "cta_bio": [
       "Link da bio te leva direto pro catálogo 📲",
@@ -441,8 +442,8 @@
       "{quantidade}: {preco}."
     ],
     "cta_alt": [
-      "Ficou com dúvida? Chama no direct 💬",
-      "Me chama no direct que te passo os detalhes 💬"
+      "Me chama no direct que te passo os detalhes 💬",
+      "Chama no direct que a gente te ajuda 💬"
     ],
     "conforto": [
       "Feita pra treinar, trabalhar ou só ficar em casa — confortável do mesmo jeito.",
@@ -455,14 +456,14 @@
       "Dá pra agachar, correr e alongar sem ficar ajeitando a roupa."
     ],
     "renda_extra": [
-      "Modelo fácil de mostrar no status e no Instagram.",
       "Peça que você posta no status e já aparece gente perguntando o preço.",
       "Renda extra de verdade começa com produto que a cliente quer comprar.",
       "Dá pra começar pequeno e ir crescendo — peça que gira bem ajuda muito.",
       "Quer começar a revender? Esse é o tipo de peça que facilita.",
       "Revender moda fitness é bom porque a cliente sempre volta pra comprar mais.",
       "Boa pra quem vende pra academia, vizinhança ou grupo de amigas.",
-      "Se você revende moda fitness, vale ter esse modelo na vitrine."
+      "Se você revende moda fitness, vale ter esse modelo na vitrine.",
+      "Se o objetivo é aumentar a renda, começa pelo que vende fácil."
     ],
     "estilo": [
       "Visual arrumado sem esforço nenhum.",
@@ -508,9 +509,9 @@
     ]
   },
   "contagem_dia": {
-    "data": "2026-12-17",
-    "n": 6,
-    "feed": 2
+    "data": "2026-12-18",
+    "n": 1,
+    "feed": 1
   },
   "novidades_feed": [
     "3378707",
@@ -522,7 +523,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "produto",
     "carrossel_produto",
     "vitrine",
     "produto",
@@ -541,7 +541,8 @@
     "info",
     "carrossel_produto",
     "vitrine",
-    "info"
+    "info",
+    "carrossel_produto"
   ],
   "temas_info": [
     "lulu",
