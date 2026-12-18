@@ -1,19 +1,15 @@
 {
-  "loja": "kits",
-  "produto_id": "4019589",
-  "produto_nome": "Pacote com 5 Conjuntos Ref 150 Em Suplex",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1777481809_58171181d599ea48535d.webp",
+  "loja": "avulso",
+  "produto_id": "3667508",
+  "produto_nome": "CROPPED DE TULE REF 397",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1793821077_3934c0a87b62f75a92b9.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "Mais fotos desse kit, pra você ver o caimento 👉\n\nConjuntos Ref 150 Em Suplex\n\n5 Conjuntos por R$ 176,90. Cores variadas em cada kit.\n\nPix com 10% de desconto nas peças.\n\nEnvia pra sua sócia de revenda ver também 💌\n\nVê todos os modelos e cores no link da bio 👆\n\n#modafitnessevangelica",
-  "formato_feed": "carrossel_produto",
-  "carrossel": [
-    "instagram/_saida/carrossel_1.jpg",
-    "instagram/_saida/carrossel_2.jpg",
-    "instagram/_saida/carrossel_3.jpg"
-  ],
-  "legenda_reserva": "⭐ Se o objetivo é aumentar a renda, começa pelo que vende fácil.\n\nVem em kit fechado de 5, tecido suplex vip.\n\nChama no direct que a gente te ajuda 💬\n\n#modafitnesssalvador #modafitnessevangelica",
-  "pilar": "renda_extra",
+  "legenda_feed": "💗 Preço de fábrica pra você vender com uma margem boa de verdade.\n\nFrete grátis (Vip) pra Salvador e todo o Brasil 🚚\n\nPeça avulsa premium — você monta o pedido do seu jeito.\n\nVê as cores e monta seu pedido pelo link da bio 🔗",
+  "formato_feed": null,
+  "carrossel": null,
+  "legenda_reserva": "💗 Preço de fábrica pra você vender com uma margem boa de verdade.\n\nFrete grátis (Vip) pra Salvador e todo o Brasil 🚚\n\nPeça avulsa premium — você monta o pedido do seu jeito.\n\nVê as cores e monta seu pedido pelo link da bio 🔗",
+  "pilar": "lucratividade",
   "eh_lancamento": false,
-  "publicar_feed": true,
-  "rodada_do_dia": 1
+  "publicar_feed": false,
+  "rodada_do_dia": 2
 }
