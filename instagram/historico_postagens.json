@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "2632922",
@@ -49,7 +49,8 @@
       "4430515",
       "3347534",
       "477630",
-      "2773815"
+      "2773815",
+      "4210537"
     ],
     "avulso": [
       "328359",
@@ -87,11 +88,11 @@
     ]
   },
   "ultimos_pilares": [
-    "lucratividade",
     "qualidade",
     "estilo",
     "renda_extra",
-    "conforto"
+    "conforto",
+    "estilo"
   ],
   "conhecidos": {
     "kits": [
@@ -395,17 +396,17 @@
       "Fechando 6 kits, o frete sai grátis pra todo o Brasil 🚚"
     ],
     "tag_kits": [
-      "Kit fechado, 5 peças, suplex vip.",
       "Kit com cores variadas.",
       "É kit fechado com 5 peças, em suplex vip.",
-      "Kit fechado — ótimo pra começar a revender."
+      "Kit fechado — ótimo pra começar a revender.",
+      "Vendido em kit fechado, cores sortidas."
     ],
     "cta_bio": [
-      "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Link da bio te leva direto pro catálogo 📲",
       "Link na bio 🔗",
       "Pedido pelo site, link na bio 🛍️",
-      "Catálogo completo — link na bio ✨"
+      "Catálogo completo — link na bio ✨",
+      "Dá uma espiada no link da bio 💗"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -464,14 +465,14 @@
       "Se você revende moda fitness, vale ter esse modelo na vitrine."
     ],
     "estilo": [
-      "Cores que chamam atenção na vitrine e no seu status.",
       "Visual arrumado sem esforço nenhum.",
       "Tem cara de peça cara, mas com preço de atacado.",
       "Moda fitness que dá pra usar no mercado, no passeio e na academia.",
       "Modelagem atual, cores que estão em alta — moda fitness que também é moda de rua.",
       "Sai da academia e já segue o dia sem trocar de roupa.",
       "Peça que fica linda na foto — ajuda muito na hora de divulgar.",
-      "Detalhes que fazem diferença e deixam o conjunto mais bonito."
+      "Detalhes que fazem diferença e deixam o conjunto mais bonito.",
+      "Modelo que não sai de moda de uma estação pra outra."
     ],
     "qualidade_kits": [
       "Tecido suplex vip, grosso e sem transparência nem agachando.",
@@ -508,7 +509,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-17",
-    "n": 5,
+    "n": 6,
     "feed": 2
   },
   "novidades_feed": [
