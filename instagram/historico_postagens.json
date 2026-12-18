@@ -52,7 +52,15 @@
       "2773815",
       "4210537",
       "4019589",
-      "2049293"
+      "2049293",
+      "318133",
+      "477632",
+      "1366405",
+      "3769137",
+      "449557",
+      "318126",
+      "947443",
+      "1139922"
     ],
     "avulso": [
       "328359",
@@ -91,11 +99,11 @@
     ]
   },
   "ultimos_pilares": [
-    "conforto",
     "estilo",
     "renda_extra",
     "lucratividade",
-    "cliente_ama"
+    "cliente_ama",
+    "estilo"
   ],
   "conhecidos": {
     "kits": [
@@ -399,17 +407,17 @@
       "Fechando 6 kits, o frete sai grátis pra todo o Brasil 🚚"
     ],
     "tag_kits": [
-      "Kit fechado — ótimo pra começar a revender.",
       "Vendido em kit fechado, cores sortidas.",
       "Vem em kit fechado de 5, tecido suplex vip.",
-      "Kit fechado, 5 peças, suplex vip."
+      "Kit fechado, 5 peças, suplex vip.",
+      "É kit fechado com 5 peças, em suplex vip."
     ],
     "cta_bio": [
-      "Pedido pelo site, link na bio 🛍️",
       "Catálogo completo — link na bio ✨",
       "Dá uma espiada no link da bio 💗",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
-      "Catálogo inteiro tá no link da bio 👆"
+      "Catálogo inteiro tá no link da bio 👆",
+      "Os outros modelos estão no link da bio 👆"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -468,14 +476,14 @@
       "Se o objetivo é aumentar a renda, começa pelo que vende fácil."
     ],
     "estilo": [
-      "Visual arrumado sem esforço nenhum.",
       "Tem cara de peça cara, mas com preço de atacado.",
       "Moda fitness que dá pra usar no mercado, no passeio e na academia.",
       "Modelagem atual, cores que estão em alta — moda fitness que também é moda de rua.",
       "Sai da academia e já segue o dia sem trocar de roupa.",
       "Peça que fica linda na foto — ajuda muito na hora de divulgar.",
       "Detalhes que fazem diferença e deixam o conjunto mais bonito.",
-      "Modelo que não sai de moda de uma estação pra outra."
+      "Modelo que não sai de moda de uma estação pra outra.",
+      "Cores que chamam atenção na vitrine e no seu status."
     ],
     "qualidade_kits": [
       "Tecido suplex vip, grosso e sem transparência nem agachando.",
@@ -512,8 +520,8 @@
   },
   "contagem_dia": {
     "data": "2026-12-18",
-    "n": 3,
-    "feed": 1
+    "n": 4,
+    "feed": 2
   },
   "novidades_feed": [
     "3378707",
@@ -525,7 +533,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "carrossel_produto",
     "vitrine",
     "produto",
     "carrossel_produto",
@@ -544,7 +551,8 @@
     "carrossel_produto",
     "vitrine",
     "info",
-    "carrossel_produto"
+    "carrossel_produto",
+    "info"
   ],
   "temas_info": [
     "lulu",
@@ -557,6 +565,7 @@
     "tecido",
     "dicas_venda",
     "kit",
-    "frete"
+    "frete",
+    "como_comprar"
   ]
 }
