@@ -1,15 +1,23 @@
 {
   "loja": "kits",
-  "produto_id": "684175",
-  "produto_nome": "PACOTE COM 5 MACACÃO PLUS 02",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1695078824_3964622c4050d782dd3c.jpg",
+  "produto_id": "3347522",
+  "produto_nome": "Pacote com 5 Conjuntos de Short Suplex Bicolor 04",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1757289785_618bdb1016324ca075a0.jpeg.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "🛍️ Custo baixo por peça é o que faz a revenda valer a pena.\n\nE tem mais: frete grátis pra Salvador e o Brasil inteiro em pedidos a partir de 6 kits 🚚\n\nKit fechado — ótimo pra começar a revender.\n\nCatálogo completo — link na bio ✨\n\n#modafitnesssalvador #rendaextra #modafitnessevangelica",
-  "formato_feed": null,
-  "carrossel": null,
-  "legenda_reserva": "🛍️ Custo baixo por peça é o que faz a revenda valer a pena.\n\nE tem mais: frete grátis pra Salvador e o Brasil inteiro em pedidos a partir de 6 kits 🚚\n\nKit fechado — ótimo pra começar a revender.\n\nCatálogo completo — link na bio ✨\n\n#modafitnesssalvador #rendaextra #modafitnessevangelica",
-  "pilar": "lucratividade",
+  "legenda_feed": "Qual desses entra no seu pedido? 👇\n\n• 5 Macaquinhos por R$ 160,90 — Macaquinhos Curto Ref 06\n• 5 Macaquinho por R$ 200,90 — Macaquinho Ref 01 Em Suplex\n• 5 Conjuntos por R$ 560,90 — Conjuntos de Calça Ref 80 Poliamida Canelado\n• 5 Conjuntos por R$ 280,90 — Conjuntos de Calça Plus Bolso 04 Suplex\n• 5 Conjuntos por R$ 264,90 — Conjuntos de Short 04 Suplex PLUS SIZE\n\nPedido mínimo de 4 kits • frete Vip grátis a partir de 6 • Pix com 10% de desconto nas peças.\n\nCatálogo completo no link da bio 🔗\n\n#modafitness #salvador #rendaextra",
+  "formato_feed": "vitrine",
+  "carrossel": [
+    "instagram/_saida/carrossel_1.jpg",
+    "instagram/_saida/carrossel_2.jpg",
+    "instagram/_saida/carrossel_3.jpg",
+    "instagram/_saida/carrossel_4.jpg",
+    "instagram/_saida/carrossel_5.jpg",
+    "instagram/_saida/carrossel_6.jpg",
+    "instagram/_saida/carrossel_7.jpg"
+  ],
+  "legenda_reserva": "✨ Caimento bonito na foto e no corpo — ajuda a vender.\n\nVendido em kit fechado, cores sortidas.\n\nDá uma espiada no link da bio 💗",
+  "pilar": "cliente_ama",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 6
+  "publicar_feed": true,
+  "rodada_do_dia": 1
 }

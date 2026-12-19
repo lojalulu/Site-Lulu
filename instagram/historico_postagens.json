@@ -61,7 +61,13 @@
       "318126",
       "947443",
       "1139922",
-      "684175"
+      "684175",
+      "684191",
+      "4364027",
+      "4485658",
+      "3378713",
+      "2816743",
+      "3347522"
     ],
     "avulso": [
       "328359",
@@ -101,11 +107,11 @@
     ]
   },
   "ultimos_pilares": [
-    "lucratividade",
     "cliente_ama",
     "estilo",
     "conforto",
-    "lucratividade"
+    "lucratividade",
+    "cliente_ama"
   ],
   "conhecidos": {
     "kits": [
@@ -409,17 +415,17 @@
       "E tem mais: frete grátis pra Salvador e o Brasil inteiro em pedidos a partir de 6 kits 🚚"
     ],
     "tag_kits": [
-      "Vem em kit fechado de 5, tecido suplex vip.",
       "Kit fechado, 5 peças, suplex vip.",
       "É kit fechado com 5 peças, em suplex vip.",
-      "Kit fechado — ótimo pra começar a revender."
+      "Kit fechado — ótimo pra começar a revender.",
+      "Vendido em kit fechado, cores sortidas."
     ],
     "cta_bio": [
-      "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Catálogo inteiro tá no link da bio 👆",
       "Os outros modelos estão no link da bio 👆",
       "Link na bio 🔗",
-      "Catálogo completo — link na bio ✨"
+      "Catálogo completo — link na bio ✨",
+      "Dá uma espiada no link da bio 💗"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -514,16 +520,16 @@
       "Custo baixo por peça é o que faz a revenda valer a pena."
     ],
     "cliente_ama": [
-      "Cores variadas no kit: cada cliente acha a cor que gosta.",
       "Peça que a cliente usa no treino e no dia a dia.",
       "Modelo versátil, que combina com vários estilos.",
-      "Modelagem pensada pra valorizar o corpo sem apertar."
+      "Modelagem pensada pra valorizar o corpo sem apertar.",
+      "Caimento bonito na foto e no corpo — ajuda a vender."
     ]
   },
   "contagem_dia": {
-    "data": "2026-12-18",
-    "n": 6,
-    "feed": 2
+    "data": "2026-12-19",
+    "n": 1,
+    "feed": 1
   },
   "novidades_feed": [
     "3378707",
@@ -535,7 +541,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "vitrine",
     "produto",
     "carrossel_produto",
     "produto",
@@ -554,7 +559,8 @@
     "vitrine",
     "info",
     "carrossel_produto",
-    "info"
+    "info",
+    "vitrine"
   ],
   "temas_info": [
     "lulu",
