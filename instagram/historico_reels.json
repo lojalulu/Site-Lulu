@@ -1,13 +1,5 @@
 {
  "ids": [
-  "3221669",
-  "3378707",
-  "384571",
-  "3311193",
-  "3781598",
-  "449557",
-  "4431155",
-  "2967282",
   "4613751",
   "384568",
   "4210537",
@@ -299,10 +291,17 @@
   "449556",
   "4019589",
   "3388638",
-  "3347534"
+  "3347534",
+  "3221639",
+  "318145",
+  "684191",
+  "3221653",
+  "2049293",
+  "318143",
+  "318126",
+  "3221669"
  ],
  "ganchos": [
-  "Sua cliente *plus size* também treina",
   "Conjunto *coordenado* nunca sai de moda",
   "Chegaram modelos *novos* no catálogo",
   "Que tal ter sua *loja online* pronta?",
@@ -361,11 +360,11 @@
   "Temos fábrica própria em *Recife* desde 2013",
   "Acha que pra começar precisa de muito pedido?",
   "Dá pra começar a revender fitness com 4 kits prontos?",
-  "Pagando no *Pix*, seu kit sai 10% mais barato"
+  "Pagando no *Pix*, seu kit sai 10% mais barato",
+  "Você sabe de onde vem a moda fitness que revende?"
  ],
  "ultimo_post": "2026-12-18",
  "angulos": [
-  "tecido",
   "bastidores",
   "preco",
   "fq_comeco",
@@ -394,10 +393,10 @@
   "bastidores",
   "comecar",
   "mito",
-  "pix"
+  "pix",
+  "bastidores"
  ],
  "formatos": [
-  "pergunta",
   "rapido",
   "vitrine",
   "pergunta",
@@ -426,10 +425,10 @@
   "vitrine",
   "rapido",
   "classico",
-  "pergunta"
+  "pergunta",
+  "vitrine"
  ],
  "musicas": [
-  "upbeat-atlas.mp3",
   "phonk-instrumental.mp3",
   "phonk-mountain2.mp3",
   "phonk-solarflex.mp3",
@@ -458,8 +457,9 @@
   "phonk-mountain.mp3",
   "upbeat-rock.mp3",
   "upbeat-corporate.mp3",
-  "upbeat-alex.mp3"
+  "upbeat-alex.mp3",
+  "phonk-instrumental.mp3"
  ],
- "ultimo_post_meio": "2026-12-18",
- "contagem_meio": 42
+ "ultimo_post_meio": "2026-12-19",
+ "contagem_meio": 43
 }
