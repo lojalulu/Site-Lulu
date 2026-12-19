@@ -1,15 +1,15 @@
 {
-  "loja": "kits",
-  "produto_id": "318144",
-  "produto_nome": "Pacote Com 5 Conjuntos Midi Short Faixa",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1674044276_4cb8a545c2c0baa85ac4.png",
+  "loja": "avulso",
+  "produto_id": "332904",
+  "produto_nome": "LEGGING LISA CADARÇO POLIAMIDA REF 023",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1747770651_e53122da674e98f0e239.jpeg.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "💗 Costura bem feita, que não incomoda na pele.\n\nKit fechado, 5 peças, suplex vip.\n\nCatálogo inteiro tá no link da bio 👆\n\n#modafitnessevangelica #modafitnesssalvador",
-  "formato_feed": "produto",
+  "legenda_feed": "💪 Cores variadas no kit: cada cliente acha a cor que gosta.\n\nPeça avulsa, malha premium.\n\nFicou com dúvida? Chama no direct 💬\n\n#modafitness",
+  "formato_feed": null,
   "carrossel": null,
-  "legenda_reserva": "💗 Costura bem feita, que não incomoda na pele.\n\nKit fechado, 5 peças, suplex vip.\n\nCatálogo inteiro tá no link da bio 👆\n\n#modafitnessevangelica #modafitnesssalvador",
-  "pilar": "conforto",
+  "legenda_reserva": "💪 Cores variadas no kit: cada cliente acha a cor que gosta.\n\nPeça avulsa, malha premium.\n\nFicou com dúvida? Chama no direct 💬\n\n#modafitness",
+  "pilar": "cliente_ama",
   "eh_lancamento": false,
-  "publicar_feed": true,
-  "rodada_do_dia": 4
+  "publicar_feed": false,
+  "rodada_do_dia": 5
 }

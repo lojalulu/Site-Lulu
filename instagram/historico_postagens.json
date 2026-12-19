@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "2632922",
@@ -106,15 +106,16 @@
       "327294",
       "3667508",
       "327777",
-      "334036"
+      "334036",
+      "332904"
     ]
   },
   "ultimos_pilares": [
-    "lucratividade",
     "cliente_ama",
     "qualidade",
     "estilo",
-    "conforto"
+    "conforto",
+    "cliente_ama"
   ],
   "conhecidos": {
     "kits": [
@@ -437,10 +438,10 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "Vendida avulsa, sem precisar levar kit fechado.",
       "Peça avulsa premium — você monta o pedido do seu jeito.",
       "Atacado de peça avulsa, a partir de 10 peças.",
-      "É peça avulsa, na malha premium."
+      "É peça avulsa, na malha premium.",
+      "Peça avulsa, malha premium."
     ],
     "qualidade_avulso": [
       "Acabamento caprichado, costura reforçada, peça que dura.",
@@ -463,8 +464,8 @@
       "{quantidade}: {preco}."
     ],
     "cta_alt": [
-      "Me chama no direct que te passo os detalhes 💬",
-      "Chama no direct que a gente te ajuda 💬"
+      "Chama no direct que a gente te ajuda 💬",
+      "Ficou com dúvida? Chama no direct 💬"
     ],
     "conforto": [
       "Firme sem ser apertada. É isso que a cliente procura.",
@@ -523,15 +524,15 @@
       "Custo baixo por peça é o que faz a revenda valer a pena."
     ],
     "cliente_ama": [
-      "Peça que a cliente usa no treino e no dia a dia.",
       "Modelo versátil, que combina com vários estilos.",
       "Modelagem pensada pra valorizar o corpo sem apertar.",
-      "Caimento bonito na foto e no corpo — ajuda a vender."
+      "Caimento bonito na foto e no corpo — ajuda a vender.",
+      "Cores variadas no kit: cada cliente acha a cor que gosta."
     ]
   },
   "contagem_dia": {
     "data": "2026-12-19",
-    "n": 4,
+    "n": 5,
     "feed": 2
   },
   "novidades_feed": [
