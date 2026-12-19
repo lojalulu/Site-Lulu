@@ -68,7 +68,8 @@
       "3378713",
       "2816743",
       "3347522",
-      "318129"
+      "318129",
+      "318144"
     ],
     "avulso": [
       "328359",
@@ -109,11 +110,11 @@
     ]
   },
   "ultimos_pilares": [
-    "conforto",
     "lucratividade",
     "cliente_ama",
     "qualidade",
-    "estilo"
+    "estilo",
+    "conforto"
   ],
   "conhecidos": {
     "kits": [
@@ -417,17 +418,17 @@
       "E o frete? Sai grátis pra Salvador e o Brasil inteiro fechando 6 kits ou mais 🚛"
     ],
     "tag_kits": [
-      "É kit fechado com 5 peças, em suplex vip.",
       "Kit fechado — ótimo pra começar a revender.",
       "Vendido em kit fechado, cores sortidas.",
-      "Vem em kit fechado de 5, tecido suplex vip."
+      "Vem em kit fechado de 5, tecido suplex vip.",
+      "Kit fechado, 5 peças, suplex vip."
     ],
     "cta_bio": [
-      "Link na bio 🔗",
       "Catálogo completo — link na bio ✨",
       "Dá uma espiada no link da bio 💗",
       "Pedido pelo site, link na bio 🛍️",
-      "Link da bio te leva direto pro catálogo 📲"
+      "Link da bio te leva direto pro catálogo 📲",
+      "Catálogo inteiro tá no link da bio 👆"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -466,14 +467,14 @@
       "Chama no direct que a gente te ajuda 💬"
     ],
     "conforto": [
-      "Peça leve, que não pesa nem nos dias mais quentes.",
       "Firme sem ser apertada. É isso que a cliente procura.",
       "Malha que acompanha o corpo sem apertar — conforto o dia inteiro.",
       "Veste bem do treino da manhã até o fim do dia.",
       "Tecido macio, que não pinica nem esquenta demais.",
       "Cós que não enrola e não aperta a barriga.",
       "Dá pra agachar, correr e alongar sem ficar ajeitando a roupa.",
-      "Elástico que não marca, tecido que respira. Conforto de verdade."
+      "Elástico que não marca, tecido que respira. Conforto de verdade.",
+      "Costura bem feita, que não incomoda na pele."
     ],
     "renda_extra": [
       "Peça que você posta no status e já aparece gente perguntando o preço.",
@@ -530,8 +531,8 @@
   },
   "contagem_dia": {
     "data": "2026-12-19",
-    "n": 3,
-    "feed": 1
+    "n": 4,
+    "feed": 2
   },
   "novidades_feed": [
     "3378707",
@@ -543,7 +544,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "produto",
     "carrossel_produto",
     "produto",
     "carrossel_produto",
@@ -562,7 +562,8 @@
     "info",
     "carrossel_produto",
     "info",
-    "vitrine"
+    "vitrine",
+    "produto"
   ],
   "temas_info": [
     "lulu",
