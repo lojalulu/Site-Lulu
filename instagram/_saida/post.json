@@ -1,15 +1,15 @@
 {
   "loja": "kits",
-  "produto_id": "3405523",
-  "produto_nome": "Pacote com 10 Blusa de Tule em Poliamida",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1758651718_fe7124a1b6b6feafce56.jpeg.webp",
+  "produto_id": "2816717",
+  "produto_nome": "Pacote com 5 Conjuntos de Calça Bolso 03 Plus",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1740420335_6efa9dd78e8c18b33d50.jpeg.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "🌸 Visual arrumado sem esforço nenhum.\n\nVendido em kit fechado, cores sortidas.\n\nDá uma espiada no link da bio 💗\n\n#modafitness #salvador #modafitnessevangelica",
-  "formato_feed": null,
+  "legenda_feed": "🛍️ Zero transparência de verdade — o padrão do suplex vip da Lulu.\n\nKit fechado — ótimo pra começar a revender.\n\nLink da bio te leva direto pro catálogo 📲",
+  "formato_feed": "produto",
   "carrossel": null,
-  "legenda_reserva": "🌸 Visual arrumado sem esforço nenhum.\n\nVendido em kit fechado, cores sortidas.\n\nDá uma espiada no link da bio 💗\n\n#modafitness #salvador #modafitnessevangelica",
-  "pilar": "estilo",
+  "legenda_reserva": "🛍️ Zero transparência de verdade — o padrão do suplex vip da Lulu.\n\nKit fechado — ótimo pra começar a revender.\n\nLink da bio te leva direto pro catálogo 📲",
+  "pilar": "qualidade",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 3
+  "publicar_feed": true,
+  "rodada_do_dia": 4
 }
