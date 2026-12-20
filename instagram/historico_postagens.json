@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "2632922",
@@ -78,7 +78,8 @@
       "570213",
       "4430512",
       "684178",
-      "384571"
+      "384571",
+      "3405523"
     ],
     "avulso": [
       "328359",
@@ -121,11 +122,11 @@
     ]
   },
   "ultimos_pilares": [
-    "conforto",
     "cliente_ama",
     "renda_extra",
     "lucratividade",
-    "cliente_ama"
+    "cliente_ama",
+    "estilo"
   ],
   "conhecidos": {
     "kits": [
@@ -429,17 +430,17 @@
       "A partir de 6 kits você não paga frete, pra Salvador e pro Brasil todo 📦"
     ],
     "tag_kits": [
-      "Vem em kit fechado de 5, tecido suplex vip.",
       "Kit fechado, 5 peças, suplex vip.",
       "É kit fechado com 5 peças, em suplex vip.",
-      "Kit com cores variadas."
+      "Kit com cores variadas.",
+      "Vendido em kit fechado, cores sortidas."
     ],
     "cta_bio": [
-      "Link da bio te leva direto pro catálogo 📲",
       "Catálogo inteiro tá no link da bio 👆",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Link na bio 🔗",
-      "Catálogo completo — link na bio ✨"
+      "Catálogo completo — link na bio ✨",
+      "Dá uma espiada no link da bio 💗"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -498,14 +499,14 @@
       "Dá pra começar com o pedido mínimo de 4 kits e ir crescendo."
     ],
     "estilo": [
-      "Moda fitness que dá pra usar no mercado, no passeio e na academia.",
       "Modelagem atual, cores que estão em alta — moda fitness que também é moda de rua.",
       "Sai da academia e já segue o dia sem trocar de roupa.",
       "Peça que fica linda na foto — ajuda muito na hora de divulgar.",
       "Detalhes que fazem diferença e deixam o conjunto mais bonito.",
       "Modelo que não sai de moda de uma estação pra outra.",
       "Cores que chamam atenção na vitrine e no seu status.",
-      "Combina com tênis, sandália ou papete — serve pra tudo."
+      "Combina com tênis, sandália ou papete — serve pra tudo.",
+      "Visual arrumado sem esforço nenhum."
     ],
     "qualidade_kits": [
       "Tecido suplex vip, grosso e sem transparência nem agachando.",
@@ -542,7 +543,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-20",
-    "n": 2,
+    "n": 3,
     "feed": 1
   },
   "novidades_feed": [
