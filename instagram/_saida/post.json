@@ -1,15 +1,21 @@
 {
   "loja": "kits",
-  "produto_id": "318145",
-  "produto_nome": "Pacote com 5 conjuntos Midi Viés 02",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1674044327_01f8257d4554abd1a571.png",
+  "produto_id": "384571",
+  "produto_nome": "PACOTE COM 5 CONJUNTOS DE SHORT BICOLOR PLUS",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1679942359_405a4f5ff647a9279851.jpeg",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "💪 Dá pra começar com o pedido mínimo de 4 kits e ir crescendo.\n\nSão 5 Conjuntos por R$ 228,90. Faz a conta de quanto sai cada peça.\n\nÉ kit fechado com 5 peças, em suplex vip.\n\nVê as cores e monta seu pedido pelo link da bio 🔗\n\n#rendaextra #modafitnessevangelica",
-  "formato_feed": null,
-  "carrossel": null,
-  "legenda_reserva": "💪 Dá pra começar com o pedido mínimo de 4 kits e ir crescendo.\n\nSão 5 Conjuntos por R$ 228,90. Faz a conta de quanto sai cada peça.\n\nÉ kit fechado com 5 peças, em suplex vip.\n\nVê as cores e monta seu pedido pelo link da bio 🔗\n\n#rendaextra #modafitnessevangelica",
-  "pilar": "renda_extra",
+  "legenda_feed": "Salva esse guia de tamanhos 📌\n\nSlim (ou sem tamanho no nome): 36 ao 42. Midi: 42/44. Plus/GG: 46 ao 50.\n\nNo site dá pra filtrar os modelos por tamanho.\n\nEnvia pra sua sócia de revenda ver também 💌\n\nMonte seu pedido em luluextra.com (link na bio) 🛍️\n\n#salvador",
+  "formato_feed": "info",
+  "carrossel": [
+    "instagram/_saida/carrossel_1.jpg",
+    "instagram/_saida/carrossel_2.jpg",
+    "instagram/_saida/carrossel_3.jpg",
+    "instagram/_saida/carrossel_4.jpg",
+    "instagram/_saida/carrossel_5.jpg"
+  ],
+  "legenda_reserva": "⭐ Atacado com preço pensado pra quem revende.\n\nA partir de 6 kits você não paga frete, pra Salvador e pro Brasil todo 📦\n\nKit com cores variadas.\n\nLink na bio 🔗\n\n#modafitness",
+  "pilar": "lucratividade",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 6
+  "publicar_feed": true,
+  "rodada_do_dia": 1
 }
