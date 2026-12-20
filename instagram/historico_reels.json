@@ -1,13 +1,5 @@
 {
  "ids": [
-  "3347483",
-  "3347522",
-  "318133",
-  "2816717",
-  "318117",
-  "2049296",
-  "4514241",
-  "4430515",
   "4598001",
   "947432",
   "318144",
@@ -299,10 +291,17 @@
   "4431155",
   "2967282",
   "384568",
-  "4210537"
+  "4210537",
+  "318110",
+  "1366446",
+  "3745068",
+  "2816726",
+  "318129",
+  "3347483",
+  "3347522",
+  "318133"
  ],
  "ganchos": [
-  "Chegaram modelos *novos* no catálogo",
   "Que tal ter sua *loja online* pronta?",
   "Sua cliente faz o teste do *agachamento*?",
   "Você lava a *legging* do jeito certo?",
@@ -361,11 +360,11 @@
   "Dá pra começar a revender fitness com 4 kits prontos?",
   "Pagando no *Pix*, seu kit sai 10% mais barato",
   "Você sabe de onde vem a moda fitness que revende?",
-  "Quanto custa um *kit* de moda fitness da Lulu?"
+  "Quanto custa um *kit* de moda fitness da Lulu?",
+  "Sua roupa de treino atrapalha o movimento? Veja 3 sinais"
  ],
  "ultimo_post": "2026-12-19",
  "angulos": [
-  "preco",
   "fq_comeco",
   "novidade",
   "treino",
@@ -394,10 +393,10 @@
   "mito",
   "pix",
   "bastidores",
-  "preco"
+  "preco",
+  "treino"
  ],
  "formatos": [
-  "vitrine",
   "pergunta",
   "rapido",
   "classico",
@@ -426,10 +425,10 @@
   "classico",
   "pergunta",
   "vitrine",
-  "rapido"
+  "rapido",
+  "classico"
  ],
  "musicas": [
-  "phonk-mountain2.mp3",
   "phonk-solarflex.mp3",
   "phonk-brasileiro.mp3",
   "upbeat-atlas.mp3",
@@ -458,8 +457,9 @@
   "upbeat-corporate.mp3",
   "upbeat-alex.mp3",
   "phonk-instrumental.mp3",
-  "phonk-subclair.mp3"
+  "phonk-subclair.mp3",
+  "phonk-solarflex.mp3"
  ],
- "ultimo_post_meio": "2026-12-19",
- "contagem_meio": 43
+ "ultimo_post_meio": "2026-12-20",
+ "contagem_meio": 44
 }
