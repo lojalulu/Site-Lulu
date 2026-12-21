@@ -1,15 +1,23 @@
 {
   "loja": "kits",
-  "produto_id": "402269",
-  "produto_nome": "PACOTE COM 5 CONJUNTOS DE CALÇA MIDI SIZE DE VIES",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1681733286_bd040482acd76c7fe05e.jpeg",
+  "produto_id": "3950065",
+  "produto_nome": "Pacote com 5 Casacos Tactel Ref 03",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1775600663_ce5f004463fbf618c3f1.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "💗 Tem cara de peça cara, mas com preço de atacado.\n\nFrete grátis pra Salvador e qualquer canto do Brasil, a partir de 6 kits no pedido 📦\n\nVem em kit fechado de 5, tecido suplex vip.\n\nCatálogo inteiro tá no link da bio 👆",
-  "formato_feed": null,
-  "carrossel": null,
-  "legenda_reserva": "💗 Tem cara de peça cara, mas com preço de atacado.\n\nFrete grátis pra Salvador e qualquer canto do Brasil, a partir de 6 kits no pedido 📦\n\nVem em kit fechado de 5, tecido suplex vip.\n\nCatálogo inteiro tá no link da bio 👆",
-  "pilar": "estilo",
+  "legenda_feed": "Separei 5 kits pra você conferir 👇\n\n• 5 Conjuntos por R$ 200,90 — Conjuntos de Calça Ombro\n• 5 Conjuntos por R$ 232,90 — Conjuntos de Short Bolso 04 Plus Suplex\n• 10 Regata por R$ 264,90 — Regata croped tule\n• 5 Conjuntos por R$ 200,90 — Conjuntos Short Plus Size Faixa 02\n• 10 Cropped por R$ 264,90 — Cropped de Tule\n\nPedido mínimo de 4 kits • frete Vip grátis a partir de 6 • Pix com 10% de desconto nas peças.\n\nEnvia pra sua sócia de revenda ver também 💌\n\nMonte seu pedido em luluextra.com (link na bio) 🛍️",
+  "formato_feed": "vitrine",
+  "carrossel": [
+    "instagram/_saida/carrossel_1.jpg",
+    "instagram/_saida/carrossel_2.jpg",
+    "instagram/_saida/carrossel_3.jpg",
+    "instagram/_saida/carrossel_4.jpg",
+    "instagram/_saida/carrossel_5.jpg",
+    "instagram/_saida/carrossel_6.jpg",
+    "instagram/_saida/carrossel_7.jpg"
+  ],
+  "legenda_reserva": "💫 Pode fazer o teste do agachamento: zero transparência.\n\nHoje, 5 Casacos saem por R$ 160,90.\n\nÉ kit fechado com 5 peças, em suplex vip.\n\nManda mensagem que a gente te ajuda a montar o pedido 💬\n\n#modafitnessevangelica",
+  "pilar": "qualidade",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 6
+  "publicar_feed": true,
+  "rodada_do_dia": 1
 }

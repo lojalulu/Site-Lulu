@@ -81,7 +81,13 @@
       "384571",
       "3405523",
       "2816717",
-      "402269"
+      "402269",
+      "317284",
+      "3347483",
+      "4598001",
+      "477732",
+      "3405521",
+      "3950065"
     ],
     "avulso": [
       "328359",
@@ -125,11 +131,11 @@
     ]
   },
   "ultimos_pilares": [
-    "cliente_ama",
     "estilo",
     "qualidade",
     "lucratividade",
-    "estilo"
+    "estilo",
+    "qualidade"
   ],
   "conhecidos": {
     "kits": [
@@ -433,10 +439,10 @@
       "Frete grátis pra Salvador e qualquer canto do Brasil, a partir de 6 kits no pedido 📦"
     ],
     "tag_kits": [
-      "Kit com cores variadas.",
       "Vendido em kit fechado, cores sortidas.",
       "Kit fechado — ótimo pra começar a revender.",
-      "Vem em kit fechado de 5, tecido suplex vip."
+      "Vem em kit fechado de 5, tecido suplex vip.",
+      "É kit fechado com 5 peças, em suplex vip."
     ],
     "cta_bio": [
       "Catálogo completo — link na bio ✨",
@@ -472,14 +478,14 @@
       "Tem opção de frete grátis (Vip), de 4 a 7 dias úteis 📦"
     ],
     "preco_kits": [
-      "{quantidade} - só {preco}.",
       "{preco} no kit com {quantidade}.",
       "{quantidade}: {preco}.",
-      "São {quantidade} por {preco}. Faz a conta de quanto sai cada peça."
+      "São {quantidade} por {preco}. Faz a conta de quanto sai cada peça.",
+      "Hoje, {quantidade} saem por {preco}."
     ],
     "cta_alt": [
-      "Chama no direct que a gente te ajuda 💬",
-      "Ficou com dúvida? Chama no direct 💬"
+      "Ficou com dúvida? Chama no direct 💬",
+      "Manda mensagem que a gente te ajuda a montar o pedido 💬"
     ],
     "conforto": [
       "Firme sem ser apertada. É isso que a cliente procura.",
@@ -512,13 +518,13 @@
       "Tem cara de peça cara, mas com preço de atacado."
     ],
     "qualidade_kits": [
-      "Não desbota fácil e não faz bolinha — qualidade que dura.",
       "Suplex vip, zero transparência.",
       "Suplex vip que segura bem e não deixa marquinha.",
       "Tecido firme, que não perde a forma depois de lavar.",
       "Todas as peças do kit no mesmo padrão de qualidade.",
       "Suplex encorpado, que não fica transparente no agachamento.",
-      "Zero transparência de verdade — o padrão do suplex vip da Lulu."
+      "Zero transparência de verdade — o padrão do suplex vip da Lulu.",
+      "Pode fazer o teste do agachamento: zero transparência."
     ],
     "disponibilidade": [
       "Esse aqui já está saindo bastante essa semana.",
@@ -545,9 +551,9 @@
     ]
   },
   "contagem_dia": {
-    "data": "2026-12-20",
-    "n": 6,
-    "feed": 2
+    "data": "2026-12-21",
+    "n": 1,
+    "feed": 1
   },
   "novidades_feed": [
     "3378707",
@@ -559,7 +565,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "carrossel_produto",
     "vitrine",
     "carrossel_produto",
     "vitrine",
@@ -578,7 +583,8 @@
     "vitrine",
     "produto",
     "info",
-    "produto"
+    "produto",
+    "vitrine"
   ],
   "temas_info": [
     "kit",
