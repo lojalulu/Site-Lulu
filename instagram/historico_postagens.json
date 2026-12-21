@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "2632922",
@@ -80,7 +80,8 @@
       "684178",
       "384571",
       "3405523",
-      "2816717"
+      "2816717",
+      "402269"
     ],
     "avulso": [
       "328359",
@@ -124,11 +125,11 @@
     ]
   },
   "ultimos_pilares": [
-    "lucratividade",
     "cliente_ama",
     "estilo",
     "qualidade",
-    "lucratividade"
+    "lucratividade",
+    "estilo"
   ],
   "conhecidos": {
     "kits": [
@@ -427,22 +428,22 @@
       "Você está entre as primeiras a ver essa peça."
     ],
     "frete_kits": [
-      "E tem mais: frete grátis pra Salvador e o Brasil inteiro em pedidos a partir de 6 kits 🚚",
       "E o frete? Sai grátis pra Salvador e o Brasil inteiro fechando 6 kits ou mais 🚛",
-      "A partir de 6 kits você não paga frete, pra Salvador e pro Brasil todo 📦"
+      "A partir de 6 kits você não paga frete, pra Salvador e pro Brasil todo 📦",
+      "Frete grátis pra Salvador e qualquer canto do Brasil, a partir de 6 kits no pedido 📦"
     ],
     "tag_kits": [
-      "É kit fechado com 5 peças, em suplex vip.",
       "Kit com cores variadas.",
       "Vendido em kit fechado, cores sortidas.",
-      "Kit fechado — ótimo pra começar a revender."
+      "Kit fechado — ótimo pra começar a revender.",
+      "Vem em kit fechado de 5, tecido suplex vip."
     ],
     "cta_bio": [
-      "Link na bio 🔗",
       "Catálogo completo — link na bio ✨",
       "Dá uma espiada no link da bio 💗",
       "Link da bio te leva direto pro catálogo 📲",
-      "Os outros modelos estão no link da bio 👆"
+      "Os outros modelos estão no link da bio 👆",
+      "Catálogo inteiro tá no link da bio 👆"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -501,14 +502,14 @@
       "Dá pra começar com o pedido mínimo de 4 kits e ir crescendo."
     ],
     "estilo": [
-      "Modelagem atual, cores que estão em alta — moda fitness que também é moda de rua.",
       "Sai da academia e já segue o dia sem trocar de roupa.",
       "Peça que fica linda na foto — ajuda muito na hora de divulgar.",
       "Detalhes que fazem diferença e deixam o conjunto mais bonito.",
       "Modelo que não sai de moda de uma estação pra outra.",
       "Cores que chamam atenção na vitrine e no seu status.",
       "Combina com tênis, sandália ou papete — serve pra tudo.",
-      "Visual arrumado sem esforço nenhum."
+      "Visual arrumado sem esforço nenhum.",
+      "Tem cara de peça cara, mas com preço de atacado."
     ],
     "qualidade_kits": [
       "Não desbota fácil e não faz bolinha — qualidade que dura.",
@@ -545,7 +546,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-20",
-    "n": 5,
+    "n": 6,
     "feed": 2
   },
   "novidades_feed": [
