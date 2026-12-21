@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "2632922",
@@ -119,15 +119,16 @@
       "327777",
       "334036",
       "332904",
-      "4323904"
+      "4323904",
+      "3552750"
     ]
   },
   "ultimos_pilares": [
-    "renda_extra",
     "lucratividade",
     "cliente_ama",
     "estilo",
-    "qualidade"
+    "qualidade",
+    "lucratividade"
   ],
   "conhecidos": {
     "kits": [
@@ -437,11 +438,11 @@
       "Kit fechado — ótimo pra começar a revender."
     ],
     "cta_bio": [
-      "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Link na bio 🔗",
       "Catálogo completo — link na bio ✨",
       "Dá uma espiada no link da bio 💗",
-      "Link da bio te leva direto pro catálogo 📲"
+      "Link da bio te leva direto pro catálogo 📲",
+      "Os outros modelos estão no link da bio 👆"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -450,10 +451,10 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "Atacado de peça avulsa, a partir de 10 peças.",
       "É peça avulsa, na malha premium.",
       "Peça avulsa, malha premium.",
-      "Você escolhe peça por peça (mínimo de 10 no pedido)."
+      "Você escolhe peça por peça (mínimo de 10 no pedido).",
+      "Vendida avulsa, sem precisar levar kit fechado."
     ],
     "qualidade_avulso": [
       "Acabamento caprichado, costura reforçada, peça que dura.",
@@ -528,12 +529,12 @@
       "Poucas peças disponíveis por enquanto."
     ],
     "lucratividade": [
-      "Comprando direto da fábrica, sem intermediário.",
       "Compra no kit e o valor por peça fica mais em conta.",
       "Preço de atacado de verdade, sem intermediário no meio.",
       "Preço de fábrica pra você vender com uma margem boa de verdade.",
       "Custo baixo por peça é o que faz a revenda valer a pena.",
-      "Atacado com preço pensado pra quem revende."
+      "Atacado com preço pensado pra quem revende.",
+      "Você define seu preço de venda — a margem fica com você."
     ],
     "cliente_ama": [
       "Modelagem pensada pra valorizar o corpo sem apertar.",
@@ -544,7 +545,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-20",
-    "n": 4,
+    "n": 5,
     "feed": 2
   },
   "novidades_feed": [
