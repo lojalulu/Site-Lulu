@@ -1,15 +1,21 @@
 {
-  "loja": "avulso",
-  "produto_id": "2673571",
-  "produto_nome": "CONJUNTO CANELADO DE SHORT REF 386",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1793821751_05351c7844bd2e41ff52.webp",
+  "loja": "kits",
+  "produto_id": "3709232",
+  "produto_nome": "Pacote com 10 Blusa de Tule em Poliamida Ref 03",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1768320738_7233a3b5a97afbf82e33.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "🌸 Modelo versátil, que combina com vários estilos.\n\nPedido de peça avulsa com frete grátis (Vip) 📦\n\nPeça avulsa premium — você monta o pedido do seu jeito.\n\nVê as cores e monta seu pedido pelo link da bio 🔗\n\n#modafitnessevangelica #modafitness",
-  "formato_feed": null,
-  "carrossel": null,
-  "legenda_reserva": "🌸 Modelo versátil, que combina com vários estilos.\n\nPedido de peça avulsa com frete grátis (Vip) 📦\n\nPeça avulsa premium — você monta o pedido do seu jeito.\n\nVê as cores e monta seu pedido pelo link da bio 🔗\n\n#modafitnessevangelica #modafitness",
-  "pilar": "cliente_ama",
+  "legenda_feed": "Você já conhece a história da Lulu? 💗\n\nNascemos em Salvador e temos fábrica própria em Recife desde 2013.\n\nHoje a vitrine é toda online: luluextra.com.\n\nMarca aquela amiga que quer começar a revender 💌\n\nVê todos os modelos e cores no link da bio 👆",
+  "formato_feed": "info",
+  "carrossel": [
+    "instagram/_saida/carrossel_1.jpg",
+    "instagram/_saida/carrossel_2.jpg",
+    "instagram/_saida/carrossel_3.jpg",
+    "instagram/_saida/carrossel_4.jpg",
+    "instagram/_saida/carrossel_5.jpg"
+  ],
+  "legenda_reserva": "💪 Conforto é o que faz a cliente usar toda semana — e indicar.\n\nKit com 10 Blusa por R$ 264,90.\n\nKit fechado, 5 peças, suplex vip.\n\nMe chama no direct que te passo os detalhes 💬\n\n#modafitnesssalvador #rendaextra #modafitnessevangelica",
+  "pilar": "conforto",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 2
+  "publicar_feed": true,
+  "rodada_do_dia": 3
 }
