@@ -1,15 +1,18 @@
 {
-  "loja": "avulso",
-  "produto_id": "4414230",
-  "produto_nome": "COLETE CORTA VENTO COM BOLSO",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1787749869_161c5b76ab8e1a99a010.webp",
+  "loja": "kits",
+  "produto_id": "384568",
+  "produto_nome": "PACOTE COM 5 CONJUNTOS DE CALÇA BICOLOR PLUS SIZE",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1679942203_8ea33be29ea7c8d4b807.jpeg",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "🏋️‍♀️ Peça leve, que não pesa nem nos dias mais quentes.\n\nVocê escolhe peça por peça (mínimo de 10 no pedido).\n\nOs outros modelos estão no link da bio 👆\n\n#rendaextra #salvador #modafitnessevangelica",
-  "formato_feed": null,
-  "carrossel": null,
-  "legenda_reserva": "🏋️‍♀️ Peça leve, que não pesa nem nos dias mais quentes.\n\nVocê escolhe peça por peça (mínimo de 10 no pedido).\n\nOs outros modelos estão no link da bio 👆\n\n#rendaextra #salvador #modafitnessevangelica",
-  "pilar": "conforto",
+  "legenda_feed": "Mais fotos desse kit, pra você ver o caimento 👉\n\nConjuntos De Calça Bicolor Plus Size\n\n5 Conjuntos por R$ 280,90. Cores variadas em cada kit.\n\nPix com 10% de desconto nas peças.\n\nCatálogo completo no link da bio 🔗\n\n#modafitnessevangelica #rendaextra #modafitnesssalvador",
+  "formato_feed": "carrossel_produto",
+  "carrossel": [
+    "instagram/_saida/carrossel_1.jpg",
+    "instagram/_saida/carrossel_2.jpg"
+  ],
+  "legenda_reserva": "✨ Modelagem atual, cores que estão em alta — moda fitness que também é moda de rua.\n\nE o frete? Sai grátis pra Salvador e o Brasil inteiro fechando 6 kits ou mais 🚛\n\nVem em kit fechado de 5, tecido suplex vip.\n\nPedido pelo site, link na bio 🛍️",
+  "pilar": "estilo",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 4
+  "publicar_feed": true,
+  "rodada_do_dia": 5
 }
