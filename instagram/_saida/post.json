@@ -1,15 +1,15 @@
 {
   "loja": "kits",
-  "produto_id": "3724372",
-  "produto_nome": "Kit com 5 Conjuntos de Colete+ Short Duplo Tactel",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1794231097_6d02206b555702467dcb.webp",
+  "produto_id": "4430502",
+  "produto_nome": "Pacote com 5 Conjuntos Short Duplo Ref 09 Em Poliamida",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1788226162_509cfdcf2a315716becc.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "🌸 Custo por peça de atacado, pra você montar sua margem.\n\nR$ 320,90 no kit com 5 Conjuntos.\n\nE tem mais: frete grátis pra Salvador e o Brasil inteiro em pedidos a partir de 6 kits 🚚\n\nVendido em kit fechado, cores sortidas.\n\nLink na bio 🔗",
-  "formato_feed": null,
+  "legenda_feed": "💪 Feita pra treinar, trabalhar ou só ficar em casa — confortável do mesmo jeito.\n\nKit com cores variadas.\n\nFicou com dúvida? Chama no direct 💬",
+  "formato_feed": "produto",
   "carrossel": null,
-  "legenda_reserva": "🌸 Custo por peça de atacado, pra você montar sua margem.\n\nR$ 320,90 no kit com 5 Conjuntos.\n\nE tem mais: frete grátis pra Salvador e o Brasil inteiro em pedidos a partir de 6 kits 🚚\n\nVendido em kit fechado, cores sortidas.\n\nLink na bio 🔗",
-  "pilar": "lucratividade",
+  "legenda_reserva": "💪 Feita pra treinar, trabalhar ou só ficar em casa — confortável do mesmo jeito.\n\nKit com cores variadas.\n\nFicou com dúvida? Chama no direct 💬",
+  "pilar": "conforto",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 5
+  "publicar_feed": true,
+  "rodada_do_dia": 1
 }
