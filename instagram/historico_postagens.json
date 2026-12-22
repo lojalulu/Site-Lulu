@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "2632922",
@@ -139,15 +139,16 @@
       "4323904",
       "3552750",
       "2673571",
-      "2673557"
+      "2673557",
+      "3184620"
     ]
   },
   "ultimos_pilares": [
-    "cliente_ama",
     "conforto",
     "renda_extra",
     "lucratividade",
-    "conforto"
+    "conforto",
+    "estilo"
   ],
   "conhecidos": {
     "kits": [
@@ -457,11 +458,11 @@
       "Kit com cores variadas."
     ],
     "cta_bio": [
-      "Os outros modelos estão no link da bio 👆",
       "Catálogo inteiro tá no link da bio 👆",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Catálogo completo — link na bio ✨",
-      "Link na bio 🔗"
+      "Link na bio 🔗",
+      "Dá uma espiada no link da bio 💗"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -470,10 +471,10 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "Você escolhe peça por peça (mínimo de 10 no pedido).",
       "Vendida avulsa, sem precisar levar kit fechado.",
       "Peça avulsa premium — você monta o pedido do seu jeito.",
-      "Atacado de peça avulsa, a partir de 10 peças."
+      "Atacado de peça avulsa, a partir de 10 peças.",
+      "É peça avulsa, na malha premium."
     ],
     "qualidade_avulso": [
       "Acabamento caprichado, costura reforçada, peça que dura.",
@@ -520,14 +521,14 @@
       "Modelo fácil de mostrar no status e no Instagram."
     ],
     "estilo": [
-      "Sai da academia e já segue o dia sem trocar de roupa.",
       "Peça que fica linda na foto — ajuda muito na hora de divulgar.",
       "Detalhes que fazem diferença e deixam o conjunto mais bonito.",
       "Modelo que não sai de moda de uma estação pra outra.",
       "Cores que chamam atenção na vitrine e no seu status.",
       "Combina com tênis, sandália ou papete — serve pra tudo.",
       "Visual arrumado sem esforço nenhum.",
-      "Tem cara de peça cara, mas com preço de atacado."
+      "Tem cara de peça cara, mas com preço de atacado.",
+      "Aquele visual que a cliente vê no feed e já quer pro guarda-roupa."
     ],
     "qualidade_kits": [
       "Suplex vip, zero transparência.",
@@ -564,7 +565,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-22",
-    "n": 1,
+    "n": 2,
     "feed": 1
   },
   "novidades_feed": [
