@@ -1,15 +1,15 @@
 {
-  "loja": "avulso",
-  "produto_id": "327770",
-  "produto_nome": "LEGGING 3D REF 067",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1674758287_8ffa9879cb93f1b2289c.jpeg",
+  "loja": "kits",
+  "produto_id": "384565",
+  "produto_nome": "PACOTE COM 5 CONJUNTOS DE CALÇA VIÉS O3 PLUS SI",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1679942133_8128122f005306533fb4.jpeg",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "💫 Malha premium com toque macio e caimento bonito.\n\nVendida avulsa, sem precisar levar kit fechado.\n\nVê as cores e monta seu pedido pelo link da bio 🔗\n\n#modafitness #modafitnessevangelica",
-  "formato_feed": null,
+  "legenda_feed": "💗 Peça que você posta no status e já aparece gente perguntando o preço.\n\n5 Conjuntos - só R$ 280,90.\n\nÉ kit fechado com 5 peças, em suplex vip.\n\nLink na bio 🔗\n\n#salvador #modafitness",
+  "formato_feed": "produto",
   "carrossel": null,
-  "legenda_reserva": "💫 Malha premium com toque macio e caimento bonito.\n\nVendida avulsa, sem precisar levar kit fechado.\n\nVê as cores e monta seu pedido pelo link da bio 🔗\n\n#modafitness #modafitnessevangelica",
-  "pilar": "qualidade",
+  "legenda_reserva": "💗 Peça que você posta no status e já aparece gente perguntando o preço.\n\n5 Conjuntos - só R$ 280,90.\n\nÉ kit fechado com 5 peças, em suplex vip.\n\nLink na bio 🔗\n\n#salvador #modafitness",
+  "pilar": "renda_extra",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 6
+  "publicar_feed": true,
+  "rodada_do_dia": 1
 }
