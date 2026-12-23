@@ -1,15 +1,15 @@
 {
-  "loja": "kits",
-  "produto_id": "384565",
-  "produto_nome": "PACOTE COM 5 CONJUNTOS DE CALÇA VIÉS O3 PLUS SI",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1679942133_8128122f005306533fb4.jpeg",
+  "loja": "avulso",
+  "produto_id": "3480266",
+  "produto_nome": "MACACÃO LONGO CANELADO",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1793819382_b46d22f59efd5e799dc6.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "💗 Peça que você posta no status e já aparece gente perguntando o preço.\n\n5 Conjuntos - só R$ 280,90.\n\nÉ kit fechado com 5 peças, em suplex vip.\n\nLink na bio 🔗\n\n#salvador #modafitness",
-  "formato_feed": "produto",
+  "legenda_feed": "🔥 Modelagem pensada pra valorizar o corpo sem apertar.\n\nPeça avulsa, malha premium.\n\nCatálogo inteiro tá no link da bio 👆\n\n#modafitnesssalvador #modafitnessevangelica #modafitness",
+  "formato_feed": null,
   "carrossel": null,
-  "legenda_reserva": "💗 Peça que você posta no status e já aparece gente perguntando o preço.\n\n5 Conjuntos - só R$ 280,90.\n\nÉ kit fechado com 5 peças, em suplex vip.\n\nLink na bio 🔗\n\n#salvador #modafitness",
-  "pilar": "renda_extra",
+  "legenda_reserva": "🔥 Modelagem pensada pra valorizar o corpo sem apertar.\n\nPeça avulsa, malha premium.\n\nCatálogo inteiro tá no link da bio 👆\n\n#modafitnesssalvador #modafitnessevangelica #modafitness",
+  "pilar": "cliente_ama",
   "eh_lancamento": false,
-  "publicar_feed": true,
-  "rodada_do_dia": 1
+  "publicar_feed": false,
+  "rodada_do_dia": 2
 }
