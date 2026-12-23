@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "2632922",
@@ -100,7 +100,8 @@
       "4430502",
       "2049307",
       "384568",
-      "384565"
+      "384565",
+      "3745068"
     ],
     "avulso": [
       "328359",
@@ -150,11 +151,11 @@
     ]
   },
   "ultimos_pilares": [
-    "conforto",
     "estilo",
     "qualidade",
     "renda_extra",
-    "cliente_ama"
+    "cliente_ama",
+    "lucratividade"
   ],
   "conhecidos": {
     "kits": [
@@ -453,22 +454,22 @@
       "Você está entre as primeiras a ver essa peça."
     ],
     "frete_kits": [
-      "Frete grátis pra Salvador e qualquer canto do Brasil, a partir de 6 kits no pedido 📦",
       "E tem mais: frete grátis pra Salvador e o Brasil inteiro em pedidos a partir de 6 kits 🚚",
-      "E o frete? Sai grátis pra Salvador e o Brasil inteiro fechando 6 kits ou mais 🚛"
+      "E o frete? Sai grátis pra Salvador e o Brasil inteiro fechando 6 kits ou mais 🚛",
+      "Fechando 6 kits, o frete sai grátis pra todo o Brasil 🚚"
     ],
     "tag_kits": [
-      "Kit com cores variadas.",
       "Kit fechado — ótimo pra começar a revender.",
       "Vem em kit fechado de 5, tecido suplex vip.",
-      "É kit fechado com 5 peças, em suplex vip."
+      "É kit fechado com 5 peças, em suplex vip.",
+      "Vendido em kit fechado, cores sortidas."
     ],
     "cta_bio": [
-      "Os outros modelos estão no link da bio 👆",
       "Pedido pelo site, link na bio 🛍️",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Link na bio 🔗",
-      "Catálogo inteiro tá no link da bio 👆"
+      "Catálogo inteiro tá no link da bio 👆",
+      "Link da bio te leva direto pro catálogo 📲"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -497,10 +498,10 @@
       "Pedido de peça avulsa com frete grátis (Vip) 📦"
     ],
     "preco_kits": [
-      "Kit com {quantidade} por {preco}.",
       "{preco} no kit com {quantidade}.",
       "{quantidade}: {preco}.",
-      "{quantidade} - só {preco}."
+      "{quantidade} - só {preco}.",
+      "{quantidade} por {preco} — já pode revender no seu preço."
     ],
     "cta_alt": [
       "Me chama no direct que te passo os detalhes 💬",
@@ -555,12 +556,12 @@
       "Poucas peças disponíveis por enquanto."
     ],
     "lucratividade": [
-      "Preço de atacado de verdade, sem intermediário no meio.",
       "Preço de fábrica pra você vender com uma margem boa de verdade.",
       "Custo baixo por peça é o que faz a revenda valer a pena.",
       "Atacado com preço pensado pra quem revende.",
       "Você define seu preço de venda — a margem fica com você.",
-      "Custo por peça de atacado, pra você montar sua margem."
+      "Custo por peça de atacado, pra você montar sua margem.",
+      "Faz a conta: divide o valor do kit por 5 e veja quanto sai cada peça."
     ],
     "cliente_ama": [
       "Cores variadas no kit: cada cliente acha a cor que gosta.",
@@ -571,7 +572,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-23",
-    "n": 2,
+    "n": 3,
     "feed": 1
   },
   "novidades_feed": [
