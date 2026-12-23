@@ -1,13 +1,5 @@
 {
  "ids": [
-  "3874845",
-  "2049282",
-  "477732",
-  "3703559",
-  "3769137",
-  "906628",
-  "2049307",
-  "3555110",
   "2107380",
   "1139922",
   "2816699",
@@ -299,10 +291,17 @@
   "2816743",
   "1366405",
   "947443",
-  "3378713"
+  "3378713",
+  "4430512",
+  "2049299",
+  "684180",
+  "3874845",
+  "2049282",
+  "477732",
+  "3703559",
+  "3769137"
  ],
  "ganchos": [
-  "Dá pra *começar pequena* na revenda?",
   "Procurando modelo novo pra revender no atacado?",
   "Quer vender kit fitness que não fica transparente no movimento?",
   "Roupa boa *muda o treino* da sua cliente",
@@ -361,11 +360,11 @@
   "O catálogo da Lulu mudou esta semana?",
   "Sua vitrine fitness está desatualizada?",
   "Cansada de pagar *frete caro* no atacado?",
-  "Roupa boa *muda o treino* da sua cliente"
+  "Roupa boa *muda o treino* da sua cliente",
+  "Mora em *Salvador* e revende moda fitness?"
  ],
- "ultimo_post": "2026-12-22",
+ "ultimo_post": "2026-12-23",
  "angulos": [
-  "nordeste",
   "treino",
   "novidade",
   "atendimento",
@@ -394,10 +393,10 @@
   "novidade",
   "tendencia",
   "frete",
-  "treino"
+  "treino",
+  "salvador"
  ],
  "formatos": [
-  "vitrine",
   "classico",
   "rapido",
   "vitrine",
@@ -426,10 +425,10 @@
   "rapido",
   "pergunta",
   "vitrine",
-  "classico"
+  "classico",
+  "pergunta"
  ],
  "musicas": [
-  "phonk-brasileiro.mp3",
   "phonk-instrumental.mp3",
   "upbeat-alex.mp3",
   "upbeat-corporate.mp3",
@@ -458,7 +457,8 @@
   "phonk-subclair.mp3",
   "upbeat-alex.mp3",
   "phonk-brasileiro.mp3",
-  "phonk-hard.mp3"
+  "phonk-hard.mp3",
+  "phonk-subclair.mp3"
  ],
  "ultimo_post_meio": "2026-12-23",
  "contagem_meio": 47
