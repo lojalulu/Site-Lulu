@@ -1,8 +1,9 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
-      "3249117"
+      "3249117",
+      "4364027"
     ],
     "avulso": [
       "328359",
@@ -54,11 +55,11 @@
     ]
   },
   "ultimos_pilares": [
-    "lucratividade",
     "renda_extra",
     "estilo",
     "conforto",
-    "qualidade"
+    "qualidade",
+    "cliente_ama"
   ],
   "conhecidos": {
     "kits": [
@@ -362,17 +363,17 @@
       "A partir de 6 kits você não paga frete, pra Salvador e pro Brasil todo 📦"
     ],
     "tag_kits": [
-      "É kit fechado com 5 peças, em suplex vip.",
       "Vendido em kit fechado, cores sortidas.",
       "Kit fechado, 5 peças, suplex vip.",
-      "Kit com cores variadas."
+      "Kit com cores variadas.",
+      "Kit fechado — ótimo pra começar a revender."
     ],
     "cta_bio": [
-      "Link da bio te leva direto pro catálogo 📲",
       "Catálogo completo — link na bio ✨",
       "Pedido pelo site, link na bio 🛍️",
       "Dá uma espiada no link da bio 💗",
-      "Link na bio 🔗"
+      "Link na bio 🔗",
+      "Vê as cores e monta seu pedido pelo link da bio 🔗"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -467,15 +468,15 @@
       "Faz a conta: divide o valor do kit por 5 e veja quanto sai cada peça."
     ],
     "cliente_ama": [
-      "Cores variadas no kit: cada cliente acha a cor que gosta.",
       "Cliente gosta de peça que dá pra usar muito — essa é assim.",
       "Modelo versátil, que combina com vários estilos.",
-      "Modelagem pensada pra valorizar o corpo sem apertar."
+      "Modelagem pensada pra valorizar o corpo sem apertar.",
+      "Caimento bonito na foto e no corpo — ajuda a vender."
     ]
   },
   "contagem_dia": {
     "data": "2026-12-24",
-    "n": 2,
+    "n": 3,
     "feed": 1
   },
   "novidades_feed": [
