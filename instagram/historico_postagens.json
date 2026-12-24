@@ -1,108 +1,8 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
-      "2632922",
-      "2049287",
-      "906628",
-      "1026249",
-      "684180",
-      "3703559",
-      "2816726",
-      "1366446",
-      "3555110",
-      "3249117",
-      "853848",
-      "3555118",
-      "2049299",
-      "3221685",
-      "3769158",
-      "3745064",
-      "2049282",
-      "318146",
-      "684193",
-      "4431155",
-      "318117",
-      "2049286",
-      "3311193",
-      "4485653",
-      "4514241",
-      "3703564",
-      "3552957",
-      "3950022",
-      "2816699",
-      "2632822",
-      "318143",
-      "402270",
-      "3249070",
-      "3221639",
-      "3950068",
-      "477655",
-      "3874845",
-      "318110",
-      "3221669",
-      "3865600",
-      "4430530",
-      "3703562",
-      "2967282",
-      "3378707",
-      "4430515",
-      "3347534",
-      "477630",
-      "2773815",
-      "4210537",
-      "4019589",
-      "2049293",
-      "318133",
-      "477632",
-      "1366405",
-      "3769137",
-      "449557",
-      "318126",
-      "947443",
-      "1139922",
-      "684175",
-      "684191",
-      "4364027",
-      "4485658",
-      "3378713",
-      "2816743",
-      "3347522",
-      "318129",
-      "318144",
-      "318145",
-      "2049296",
-      "4430522",
-      "3221653",
-      "4613760",
-      "570213",
-      "4430512",
-      "684178",
-      "384571",
-      "3405523",
-      "2816717",
-      "402269",
-      "317284",
-      "3347483",
-      "4598001",
-      "477732",
-      "3405521",
-      "3950065",
-      "317277",
-      "947432",
-      "2107380",
-      "449556",
-      "3361887",
-      "4116139",
-      "3388638",
-      "3709232",
-      "3724372",
-      "4430502",
-      "2049307",
-      "384568",
-      "384565",
-      "3745068",
-      "3249092"
+      "3249117"
     ],
     "avulso": [
       "328359",
@@ -153,11 +53,11 @@
     ]
   },
   "ultimos_pilares": [
-    "renda_extra",
     "cliente_ama",
     "lucratividade",
     "renda_extra",
-    "estilo"
+    "estilo",
+    "conforto"
   ],
   "conhecidos": {
     "kits": [
@@ -456,22 +356,22 @@
       "Você está entre as primeiras a ver essa peça."
     ],
     "frete_kits": [
-      "E o frete? Sai grátis pra Salvador e o Brasil inteiro fechando 6 kits ou mais 🚛",
       "Fechando 6 kits, o frete sai grátis pra todo o Brasil 🚚",
-      "Frete grátis pra Salvador e qualquer canto do Brasil, a partir de 6 kits no pedido 📦"
+      "Frete grátis pra Salvador e qualquer canto do Brasil, a partir de 6 kits no pedido 📦",
+      "A partir de 6 kits você não paga frete, pra Salvador e pro Brasil todo 📦"
     ],
     "tag_kits": [
-      "Vem em kit fechado de 5, tecido suplex vip.",
       "É kit fechado com 5 peças, em suplex vip.",
       "Vendido em kit fechado, cores sortidas.",
-      "Kit fechado, 5 peças, suplex vip."
+      "Kit fechado, 5 peças, suplex vip.",
+      "Kit com cores variadas."
     ],
     "cta_bio": [
-      "Link na bio 🔗",
       "Catálogo inteiro tá no link da bio 👆",
       "Link da bio te leva direto pro catálogo 📲",
       "Catálogo completo — link na bio ✨",
-      "Pedido pelo site, link na bio 🛍️"
+      "Pedido pelo site, link na bio 🛍️",
+      "Dá uma espiada no link da bio 💗"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -500,24 +400,24 @@
       "Pedido de peça avulsa com frete grátis (Vip) 📦"
     ],
     "preco_kits": [
-      "{preco} no kit com {quantidade}.",
       "{quantidade}: {preco}.",
       "{quantidade} - só {preco}.",
-      "{quantidade} por {preco} — já pode revender no seu preço."
+      "{quantidade} por {preco} — já pode revender no seu preço.",
+      "Kit com {quantidade} por {preco}."
     ],
     "cta_alt": [
       "Me chama no direct que te passo os detalhes 💬",
       "Ficou com dúvida? Chama no direct 💬"
     ],
     "conforto": [
-      "Tecido macio, que não pinica nem esquenta demais.",
       "Cós que não enrola e não aperta a barriga.",
       "Dá pra agachar, correr e alongar sem ficar ajeitando a roupa.",
       "Elástico que não marca, tecido que respira. Conforto de verdade.",
       "Costura bem feita, que não incomoda na pele.",
       "Conforto é o que faz a cliente usar toda semana — e indicar.",
       "Feita pra treinar, trabalhar ou só ficar em casa — confortável do mesmo jeito.",
-      "Peça leve, que não pesa nem nos dias mais quentes."
+      "Peça leve, que não pesa nem nos dias mais quentes.",
+      "Modelagem que dá liberdade pra se mexer."
     ],
     "renda_extra": [
       "Boa pra quem vende pra academia, vizinhança ou grupo de amigas.",
@@ -573,9 +473,9 @@
     ]
   },
   "contagem_dia": {
-    "data": "2026-12-23",
-    "n": 5,
-    "feed": 2
+    "data": "2026-12-24",
+    "n": 1,
+    "feed": 1
   },
   "novidades_feed": [
     "3378707",
@@ -587,7 +487,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "produto",
     "vitrine",
     "info",
     "produto",
@@ -606,7 +505,8 @@
     "produto",
     "carrossel_produto",
     "produto",
-    "carrossel_produto"
+    "carrossel_produto",
+    "produto"
   ],
   "temas_info": [
     "tecido",

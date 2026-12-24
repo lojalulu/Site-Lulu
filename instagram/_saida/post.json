@@ -1,15 +1,15 @@
 {
-  "loja": "avulso",
-  "produto_id": "4371813",
-  "produto_nome": "REGATA MACHÃO",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1793134890_35169b4bc1010ff8e60c.webp",
+  "loja": "kits",
+  "produto_id": "3249117",
+  "produto_nome": "Pacote com 5 Conjuntos de Calça Bolso Suplex Ref 06",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1754399708_ab1b80ec416b30ae970d.jpeg.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "🌸 Peça que fica linda na foto — ajuda muito na hora de divulgar.\n\nPeça avulsa premium — você monta o pedido do seu jeito.\n\nPedido pelo site, link na bio 🛍️",
-  "formato_feed": null,
+  "legenda_feed": "👗 Modelagem que dá liberdade pra se mexer.\n\nKit com 5 Conjuntos por R$ 184,90.\n\nA partir de 6 kits você não paga frete, pra Salvador e pro Brasil todo 📦\n\nKit com cores variadas.\n\nDá uma espiada no link da bio 💗",
+  "formato_feed": "produto",
   "carrossel": null,
-  "legenda_reserva": "🌸 Peça que fica linda na foto — ajuda muito na hora de divulgar.\n\nPeça avulsa premium — você monta o pedido do seu jeito.\n\nPedido pelo site, link na bio 🛍️",
-  "pilar": "estilo",
+  "legenda_reserva": "👗 Modelagem que dá liberdade pra se mexer.\n\nKit com 5 Conjuntos por R$ 184,90.\n\nA partir de 6 kits você não paga frete, pra Salvador e pro Brasil todo 📦\n\nKit com cores variadas.\n\nDá uma espiada no link da bio 💗",
+  "pilar": "conforto",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 5
+  "publicar_feed": true,
+  "rodada_do_dia": 1
 }
