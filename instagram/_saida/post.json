@@ -1,15 +1,15 @@
 {
-  "loja": "kits",
-  "produto_id": "3249117",
-  "produto_nome": "Pacote com 5 Conjuntos de Calça Bolso Suplex Ref 06",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1754399708_ab1b80ec416b30ae970d.jpeg.webp",
+  "loja": "avulso",
+  "produto_id": "333290",
+  "produto_nome": "TOP POLIAMIDA DE ALÇA REF 352",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1777385334_7d462f232324cf307131.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "👗 Modelagem que dá liberdade pra se mexer.\n\nKit com 5 Conjuntos por R$ 184,90.\n\nA partir de 6 kits você não paga frete, pra Salvador e pro Brasil todo 📦\n\nKit com cores variadas.\n\nDá uma espiada no link da bio 💗",
-  "formato_feed": "produto",
+  "legenda_feed": "💫 Acabamento caprichado, costura reforçada, peça que dura.\n\nÉ peça avulsa, na malha premium.\n\nLink na bio 🔗\n\n#salvador #modafitnesssalvador",
+  "formato_feed": null,
   "carrossel": null,
-  "legenda_reserva": "👗 Modelagem que dá liberdade pra se mexer.\n\nKit com 5 Conjuntos por R$ 184,90.\n\nA partir de 6 kits você não paga frete, pra Salvador e pro Brasil todo 📦\n\nKit com cores variadas.\n\nDá uma espiada no link da bio 💗",
-  "pilar": "conforto",
+  "legenda_reserva": "💫 Acabamento caprichado, costura reforçada, peça que dura.\n\nÉ peça avulsa, na malha premium.\n\nLink na bio 🔗\n\n#salvador #modafitnesssalvador",
+  "pilar": "qualidade",
   "eh_lancamento": false,
-  "publicar_feed": true,
-  "rodada_do_dia": 1
+  "publicar_feed": false,
+  "rodada_do_dia": 2
 }

@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "3249117"
@@ -49,15 +49,16 @@
       "4414230",
       "327770",
       "3480266",
-      "4371813"
+      "4371813",
+      "333290"
     ]
   },
   "ultimos_pilares": [
-    "cliente_ama",
     "lucratividade",
     "renda_extra",
     "estilo",
-    "conforto"
+    "conforto",
+    "qualidade"
   ],
   "conhecidos": {
     "kits": [
@@ -367,11 +368,11 @@
       "Kit com cores variadas."
     ],
     "cta_bio": [
-      "Catálogo inteiro tá no link da bio 👆",
       "Link da bio te leva direto pro catálogo 📲",
       "Catálogo completo — link na bio ✨",
       "Pedido pelo site, link na bio 🛍️",
-      "Dá uma espiada no link da bio 💗"
+      "Dá uma espiada no link da bio 💗",
+      "Link na bio 🔗"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -380,19 +381,19 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "Você escolhe peça por peça (mínimo de 10 no pedido).",
       "Vendida avulsa, sem precisar levar kit fechado.",
       "Peça avulsa, malha premium.",
-      "Peça avulsa premium — você monta o pedido do seu jeito."
+      "Peça avulsa premium — você monta o pedido do seu jeito.",
+      "É peça avulsa, na malha premium."
     ],
     "qualidade_avulso": [
-      "Malha de qualidade superior, que não perde a forma.",
       "Qualidade que a cliente percebe logo no primeiro uso.",
       "Malha premium, qualidade superior — você sente a diferença assim que veste.",
       "Peça avulsa com malha premium: acabamento caprichado, preço de atacado.",
       "Qualidade superior peça por peça, sem precisar levar kit fechado.",
       "Peça selecionada uma a uma, com padrão premium.",
-      "Malha premium com toque macio e caimento bonito."
+      "Malha premium com toque macio e caimento bonito.",
+      "Acabamento caprichado, costura reforçada, peça que dura."
     ],
     "frete_avulso": [
       "Dá pra aproveitar o frete grátis (Vip) nesse pedido 🚛",
@@ -474,7 +475,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-24",
-    "n": 1,
+    "n": 2,
     "feed": 1
   },
   "novidades_feed": [
