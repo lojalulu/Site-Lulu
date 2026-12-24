@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "2632922",
@@ -148,15 +148,16 @@
       "3184620",
       "4414230",
       "327770",
-      "3480266"
+      "3480266",
+      "4371813"
     ]
   },
   "ultimos_pilares": [
-    "qualidade",
     "renda_extra",
     "cliente_ama",
     "lucratividade",
-    "renda_extra"
+    "renda_extra",
+    "estilo"
   ],
   "conhecidos": {
     "kits": [
@@ -466,11 +467,11 @@
       "Kit fechado, 5 peças, suplex vip."
     ],
     "cta_bio": [
-      "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Link na bio 🔗",
       "Catálogo inteiro tá no link da bio 👆",
       "Link da bio te leva direto pro catálogo 📲",
-      "Catálogo completo — link na bio ✨"
+      "Catálogo completo — link na bio ✨",
+      "Pedido pelo site, link na bio 🛍️"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -479,10 +480,10 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "É peça avulsa, na malha premium.",
       "Você escolhe peça por peça (mínimo de 10 no pedido).",
       "Vendida avulsa, sem precisar levar kit fechado.",
-      "Peça avulsa, malha premium."
+      "Peça avulsa, malha premium.",
+      "Peça avulsa premium — você monta o pedido do seu jeito."
     ],
     "qualidade_avulso": [
       "Malha de qualidade superior, que não perde a forma.",
@@ -529,14 +530,14 @@
       "Quer começar a revender? Esse é o tipo de peça que facilita."
     ],
     "estilo": [
-      "Detalhes que fazem diferença e deixam o conjunto mais bonito.",
       "Modelo que não sai de moda de uma estação pra outra.",
       "Cores que chamam atenção na vitrine e no seu status.",
       "Combina com tênis, sandália ou papete — serve pra tudo.",
       "Visual arrumado sem esforço nenhum.",
       "Tem cara de peça cara, mas com preço de atacado.",
       "Aquele visual que a cliente vê no feed e já quer pro guarda-roupa.",
-      "Modelagem atual, cores que estão em alta — moda fitness que também é moda de rua."
+      "Modelagem atual, cores que estão em alta — moda fitness que também é moda de rua.",
+      "Peça que fica linda na foto — ajuda muito na hora de divulgar."
     ],
     "qualidade_kits": [
       "Suplex vip, zero transparência.",
@@ -573,7 +574,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-23",
-    "n": 4,
+    "n": 5,
     "feed": 2
   },
   "novidades_feed": [
