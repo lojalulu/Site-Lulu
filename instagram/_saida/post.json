@@ -1,15 +1,15 @@
 {
-  "loja": "avulso",
-  "produto_id": "3145402",
-  "produto_nome": "BLUSA DE TULE",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1793133398_9a7d123abed144bf0325.webp",
+  "loja": "kits",
+  "produto_id": "2816717",
+  "produto_nome": "Pacote com 5 Conjuntos de Calça Bolso 03 Plus",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1740420335_6efa9dd78e8c18b33d50.jpeg.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "⭐ Preço de atacado de verdade, sem intermediário no meio.\n\nAproveite a opção de frete grátis (Vip) pra Salvador e o Brasil 🚚\n\nAtacado de peça avulsa, a partir de 10 peças.\n\nCatálogo completo — link na bio ✨\n\n#modafitness",
-  "formato_feed": null,
+  "legenda_feed": "✨ Bonita no treino e bonita na rua também.\n\nR$ 264,90 no kit com 5 Conjuntos.\n\nVendido em kit fechado, cores sortidas.\n\nOs outros modelos estão no link da bio 👆",
+  "formato_feed": "produto",
   "carrossel": null,
-  "legenda_reserva": "⭐ Preço de atacado de verdade, sem intermediário no meio.\n\nAproveite a opção de frete grátis (Vip) pra Salvador e o Brasil 🚚\n\nAtacado de peça avulsa, a partir de 10 peças.\n\nCatálogo completo — link na bio ✨\n\n#modafitness",
-  "pilar": "lucratividade",
+  "legenda_reserva": "✨ Bonita no treino e bonita na rua também.\n\nR$ 264,90 no kit com 5 Conjuntos.\n\nVendido em kit fechado, cores sortidas.\n\nOs outros modelos estão no link da bio 👆",
+  "pilar": "estilo",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 5
+  "publicar_feed": true,
+  "rodada_do_dia": 1
 }

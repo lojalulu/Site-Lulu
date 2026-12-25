@@ -1,10 +1,11 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "3249117",
       "4364027",
-      "1366405"
+      "1366405",
+      "2816717"
     ],
     "avulso": [
       "328359",
@@ -57,11 +58,11 @@
     ]
   },
   "ultimos_pilares": [
-    "conforto",
     "qualidade",
     "cliente_ama",
     "conforto",
-    "lucratividade"
+    "lucratividade",
+    "estilo"
   ],
   "conhecidos": {
     "kits": [
@@ -365,17 +366,17 @@
       "E o frete? Sai grátis pra Salvador e o Brasil inteiro fechando 6 kits ou mais 🚛"
     ],
     "tag_kits": [
-      "Kit fechado, 5 peças, suplex vip.",
       "Kit com cores variadas.",
       "Kit fechado — ótimo pra começar a revender.",
-      "Vem em kit fechado de 5, tecido suplex vip."
+      "Vem em kit fechado de 5, tecido suplex vip.",
+      "Vendido em kit fechado, cores sortidas."
     ],
     "cta_bio": [
-      "Dá uma espiada no link da bio 💗",
       "Link na bio 🔗",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Link da bio te leva direto pro catálogo 📲",
-      "Catálogo completo — link na bio ✨"
+      "Catálogo completo — link na bio ✨",
+      "Os outros modelos estão no link da bio 👆"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -404,10 +405,10 @@
       "Aproveite a opção de frete grátis (Vip) pra Salvador e o Brasil 🚚"
     ],
     "preco_kits": [
-      "{quantidade} - só {preco}.",
       "{quantidade} por {preco} — já pode revender no seu preço.",
       "Kit com {quantidade} por {preco}.",
-      "São {quantidade} por {preco}. Faz a conta de quanto sai cada peça."
+      "São {quantidade} por {preco}. Faz a conta de quanto sai cada peça.",
+      "{preco} no kit com {quantidade}."
     ],
     "cta_alt": [
       "Me chama no direct que te passo os detalhes 💬",
@@ -434,14 +435,14 @@
       "Quer começar a revender? Esse é o tipo de peça que facilita."
     ],
     "estilo": [
-      "Modelo que não sai de moda de uma estação pra outra.",
       "Cores que chamam atenção na vitrine e no seu status.",
       "Combina com tênis, sandália ou papete — serve pra tudo.",
       "Visual arrumado sem esforço nenhum.",
       "Tem cara de peça cara, mas com preço de atacado.",
       "Aquele visual que a cliente vê no feed e já quer pro guarda-roupa.",
       "Modelagem atual, cores que estão em alta — moda fitness que também é moda de rua.",
-      "Peça que fica linda na foto — ajuda muito na hora de divulgar."
+      "Peça que fica linda na foto — ajuda muito na hora de divulgar.",
+      "Bonita no treino e bonita na rua também."
     ],
     "qualidade_kits": [
       "Suplex vip, zero transparência.",
@@ -477,9 +478,9 @@
     ]
   },
   "contagem_dia": {
-    "data": "2026-12-24",
-    "n": 5,
-    "feed": 2
+    "data": "2026-12-25",
+    "n": 1,
+    "feed": 1
   },
   "novidades_feed": [
     "3378707",
@@ -491,7 +492,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "info",
     "produto",
     "info",
     "carrossel_produto",
@@ -510,7 +510,8 @@
     "produto",
     "carrossel_produto",
     "produto",
-    "carrossel_produto"
+    "carrossel_produto",
+    "produto"
   ],
   "temas_info": [
     "tecido",
