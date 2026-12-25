@@ -1,11 +1,12 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "3249117",
       "4364027",
       "1366405",
-      "2816717"
+      "2816717",
+      "4485653"
     ],
     "avulso": [
       "328359",
@@ -59,11 +60,11 @@
     ]
   },
   "ultimos_pilares": [
-    "cliente_ama",
     "conforto",
     "lucratividade",
     "estilo",
-    "cliente_ama"
+    "cliente_ama",
+    "lucratividade"
   ],
   "conhecidos": {
     "kits": [
@@ -362,22 +363,22 @@
       "Você está entre as primeiras a ver essa peça."
     ],
     "frete_kits": [
-      "Frete grátis pra Salvador e qualquer canto do Brasil, a partir de 6 kits no pedido 📦",
       "A partir de 6 kits você não paga frete, pra Salvador e pro Brasil todo 📦",
-      "E o frete? Sai grátis pra Salvador e o Brasil inteiro fechando 6 kits ou mais 🚛"
+      "E o frete? Sai grátis pra Salvador e o Brasil inteiro fechando 6 kits ou mais 🚛",
+      "Fechando 6 kits, o frete sai grátis pra todo o Brasil 🚚"
     ],
     "tag_kits": [
-      "Kit com cores variadas.",
       "Kit fechado — ótimo pra começar a revender.",
       "Vem em kit fechado de 5, tecido suplex vip.",
-      "Vendido em kit fechado, cores sortidas."
+      "Vendido em kit fechado, cores sortidas.",
+      "É kit fechado com 5 peças, em suplex vip."
     ],
     "cta_bio": [
-      "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Link da bio te leva direto pro catálogo 📲",
       "Catálogo completo — link na bio ✨",
       "Os outros modelos estão no link da bio 👆",
-      "Dá uma espiada no link da bio 💗"
+      "Dá uma espiada no link da bio 💗",
+      "Catálogo inteiro tá no link da bio 👆"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -464,12 +465,12 @@
       "Poucas peças disponíveis por enquanto."
     ],
     "lucratividade": [
-      "Custo baixo por peça é o que faz a revenda valer a pena.",
       "Atacado com preço pensado pra quem revende.",
       "Você define seu preço de venda — a margem fica com você.",
       "Custo por peça de atacado, pra você montar sua margem.",
       "Faz a conta: divide o valor do kit por 5 e veja quanto sai cada peça.",
-      "Preço de atacado de verdade, sem intermediário no meio."
+      "Preço de atacado de verdade, sem intermediário no meio.",
+      "Preço de fábrica pra você vender com uma margem boa de verdade."
     ],
     "cliente_ama": [
       "Modelo versátil, que combina com vários estilos.",
@@ -480,7 +481,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-25",
-    "n": 2,
+    "n": 3,
     "feed": 1
   },
   "novidades_feed": [
