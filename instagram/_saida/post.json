@@ -1,20 +1,15 @@
 {
-  "loja": "kits",
-  "produto_id": "1366405",
-  "produto_nome": "Pacote com 5 Conjuntos De Calça de Viés 08",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1710179081_0bea3efb1a2e3cc178c5.jpeg.webp",
+  "loja": "avulso",
+  "produto_id": "3145402",
+  "produto_nome": "BLUSA DE TULE",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1793133398_9a7d123abed144bf0325.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "Arrasta pra ver esse kit de todos os ângulos 👉\n\nConjuntos De Calça de Viés 08\n\n5 Conjuntos por R$ 192,90. Cores variadas em cada kit.\n\nA partir de 6 kits, o frete Vip é grátis.\n\nMonte seu pedido em luluextra.com (link na bio) 🛍️\n\n#modafitnessevangelica #modafitness",
-  "formato_feed": "carrossel_produto",
-  "carrossel": [
-    "instagram/_saida/carrossel_1.jpg",
-    "instagram/_saida/carrossel_2.jpg",
-    "instagram/_saida/carrossel_3.jpg",
-    "instagram/_saida/carrossel_4.jpg"
-  ],
-  "legenda_reserva": "💗 Firme sem ser apertada. É isso que a cliente procura.\n\nSão 5 Conjuntos por R$ 192,90. Faz a conta de quanto sai cada peça.\n\nE o frete? Sai grátis pra Salvador e o Brasil inteiro fechando 6 kits ou mais 🚛\n\nVem em kit fechado de 5, tecido suplex vip.\n\nLink da bio te leva direto pro catálogo 📲\n\n#modafitnessevangelica",
-  "pilar": "conforto",
+  "legenda_feed": "⭐ Preço de atacado de verdade, sem intermediário no meio.\n\nAproveite a opção de frete grátis (Vip) pra Salvador e o Brasil 🚚\n\nAtacado de peça avulsa, a partir de 10 peças.\n\nCatálogo completo — link na bio ✨\n\n#modafitness",
+  "formato_feed": null,
+  "carrossel": null,
+  "legenda_reserva": "⭐ Preço de atacado de verdade, sem intermediário no meio.\n\nAproveite a opção de frete grátis (Vip) pra Salvador e o Brasil 🚚\n\nAtacado de peça avulsa, a partir de 10 peças.\n\nCatálogo completo — link na bio ✨\n\n#modafitness",
+  "pilar": "lucratividade",
   "eh_lancamento": false,
-  "publicar_feed": true,
-  "rodada_do_dia": 4
+  "publicar_feed": false,
+  "rodada_do_dia": 5
 }
