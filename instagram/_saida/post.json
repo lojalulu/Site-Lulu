@@ -1,15 +1,15 @@
 {
-  "loja": "kits",
-  "produto_id": "2816717",
-  "produto_nome": "Pacote com 5 Conjuntos de Calça Bolso 03 Plus",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1740420335_6efa9dd78e8c18b33d50.jpeg.webp",
+  "loja": "avulso",
+  "produto_id": "3118772",
+  "produto_nome": "SHORT DE BOLSO GG REF 360",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1750292453_77bf43261812495efc8f.jpg.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "✨ Bonita no treino e bonita na rua também.\n\nR$ 264,90 no kit com 5 Conjuntos.\n\nVendido em kit fechado, cores sortidas.\n\nOs outros modelos estão no link da bio 👆",
-  "formato_feed": "produto",
+  "legenda_feed": "✨ Cores variadas no kit: cada cliente acha a cor que gosta.\n\nVendida avulsa, sem precisar levar kit fechado.\n\nDá uma espiada no link da bio 💗",
+  "formato_feed": null,
   "carrossel": null,
-  "legenda_reserva": "✨ Bonita no treino e bonita na rua também.\n\nR$ 264,90 no kit com 5 Conjuntos.\n\nVendido em kit fechado, cores sortidas.\n\nOs outros modelos estão no link da bio 👆",
-  "pilar": "estilo",
+  "legenda_reserva": "✨ Cores variadas no kit: cada cliente acha a cor que gosta.\n\nVendida avulsa, sem precisar levar kit fechado.\n\nDá uma espiada no link da bio 💗",
+  "pilar": "cliente_ama",
   "eh_lancamento": false,
-  "publicar_feed": true,
-  "rodada_do_dia": 1
+  "publicar_feed": false,
+  "rodada_do_dia": 2
 }
