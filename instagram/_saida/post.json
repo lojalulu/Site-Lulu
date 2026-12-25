@@ -1,15 +1,18 @@
 {
   "loja": "kits",
-  "produto_id": "4485653",
-  "produto_nome": "Pacote com 5 Macaquinhos De Poliamida Canelado Ref 07",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1789921035_90996fb897b06d189cd0.webp",
+  "produto_id": "3405521",
+  "produto_nome": "Pacote com 10 Cropped de Tule",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1758651651_10ed6c434ba2281fb103.jpeg.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "👗 Preço de fábrica pra você vender com uma margem boa de verdade.\n\nFechando 6 kits, o frete sai grátis pra todo o Brasil 🚚\n\nÉ kit fechado com 5 peças, em suplex vip.\n\nCatálogo inteiro tá no link da bio 👆\n\n#salvador #rendaextra",
-  "formato_feed": null,
-  "carrossel": null,
-  "legenda_reserva": "👗 Preço de fábrica pra você vender com uma margem boa de verdade.\n\nFechando 6 kits, o frete sai grátis pra todo o Brasil 🚚\n\nÉ kit fechado com 5 peças, em suplex vip.\n\nCatálogo inteiro tá no link da bio 👆\n\n#salvador #rendaextra",
-  "pilar": "lucratividade",
+  "legenda_feed": "Arrasta pra ver esse kit de todos os ângulos 👉\n\nCropped de Tule\n\n10 Cropped por R$ 264,90. Cores variadas em cada kit.\n\nA partir de 6 kits, o frete Vip é grátis.\n\nManda esse post pra quem vai revender com você 💌\n\nMonte seu pedido em luluextra.com (link na bio) 🛍️\n\n#modafitnessevangelica #salvador #modafitnesssalvador",
+  "formato_feed": "carrossel_produto",
+  "carrossel": [
+    "instagram/_saida/carrossel_1.jpg",
+    "instagram/_saida/carrossel_2.jpg"
+  ],
+  "legenda_reserva": "💫 Tecido suplex vip, grosso e sem transparência nem agachando.\n\nKit com cores variadas.\n\nPedido pelo site, link na bio 🛍️\n\n#salvador #rendaextra #modafitness",
+  "pilar": "qualidade",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 3
+  "publicar_feed": true,
+  "rodada_do_dia": 4
 }
