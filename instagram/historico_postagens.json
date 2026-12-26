@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "3249117",
@@ -66,15 +66,16 @@
       "333290",
       "3145402",
       "3118772",
-      "4477094"
+      "4477094",
+      "3118777"
     ]
   },
   "ultimos_pilares": [
-    "cliente_ama",
     "lucratividade",
     "qualidade",
     "estilo",
-    "renda_extra"
+    "renda_extra",
+    "qualidade"
   ],
   "conhecidos": {
     "kits": [
@@ -384,11 +385,11 @@
       "Kit fechado — ótimo pra começar a revender."
     ],
     "cta_bio": [
-      "Catálogo completo — link na bio ✨",
       "Os outros modelos estão no link da bio 👆",
       "Dá uma espiada no link da bio 💗",
       "Catálogo inteiro tá no link da bio 👆",
-      "Pedido pelo site, link na bio 🛍️"
+      "Pedido pelo site, link na bio 🛍️",
+      "Vê as cores e monta seu pedido pelo link da bio 🔗"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -397,24 +398,24 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "É peça avulsa, na malha premium.",
       "Atacado de peça avulsa, a partir de 10 peças.",
       "Vendida avulsa, sem precisar levar kit fechado.",
-      "Peça avulsa, malha premium."
+      "Peça avulsa, malha premium.",
+      "Você escolhe peça por peça (mínimo de 10 no pedido)."
     ],
     "qualidade_avulso": [
-      "Qualidade que a cliente percebe logo no primeiro uso.",
       "Malha premium, qualidade superior — você sente a diferença assim que veste.",
       "Peça avulsa com malha premium: acabamento caprichado, preço de atacado.",
       "Qualidade superior peça por peça, sem precisar levar kit fechado.",
       "Peça selecionada uma a uma, com padrão premium.",
       "Malha premium com toque macio e caimento bonito.",
-      "Acabamento caprichado, costura reforçada, peça que dura."
+      "Acabamento caprichado, costura reforçada, peça que dura.",
+      "Malha de qualidade superior, que não perde a forma."
     ],
     "frete_avulso": [
-      "Tem opção de frete grátis (Vip), de 4 a 7 dias úteis 📦",
       "Pedido de peça avulsa com frete grátis (Vip) 📦",
-      "Aproveite a opção de frete grátis (Vip) pra Salvador e o Brasil 🚚"
+      "Aproveite a opção de frete grátis (Vip) pra Salvador e o Brasil 🚚",
+      "Dá pra aproveitar o frete grátis (Vip) nesse pedido 🚛"
     ],
     "preco_kits": [
       "{quantidade} por {preco} — já pode revender no seu preço.",
@@ -491,7 +492,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-26",
-    "n": 1,
+    "n": 2,
     "feed": 1
   },
   "novidades_feed": [
