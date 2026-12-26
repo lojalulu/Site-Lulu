@@ -1,13 +1,5 @@
 {
  "ids": [
-  "3347483",
-  "3347522",
-  "318133",
-  "2816717",
-  "318117",
-  "2049296",
-  "4514241",
-  "4430515",
   "4598001",
   "947432",
   "318144",
@@ -299,10 +291,17 @@
   "1366446",
   "3745068",
   "2816726",
-  "318129"
+  "318129",
+  "3347483",
+  "3347522",
+  "318133",
+  "2816717",
+  "318117",
+  "2049296",
+  "4514241",
+  "4430515"
  ],
  "ganchos": [
-  "Pagando no *Pix*, seu kit sai 10% mais barato",
   "Temos fábrica própria em *Recife* desde 2013",
   "Sua cliente faz o teste do *agachamento*?",
   "Sua cliente tem dúvida de *tamanho*? Faça assim",
@@ -361,11 +360,11 @@
   "Sua cliente faz o teste do *agachamento*?",
   "Sua legging fitness está durando pouco? Veja 2 cuidados simples",
   "Dá para pagar menos no kit de atacado?",
-  "Dá pra montar sua loja online sem ter CNPJ?"
+  "Dá pra montar sua loja online sem ter CNPJ?",
+  "Quanto custa um *kit* de moda fitness da Lulu?"
  ],
- "ultimo_post": "2026-12-25",
+ "ultimo_post": "2026-12-26",
  "angulos": [
-  "pix",
   "tendencia",
   "tecido",
   "dica_tecido",
@@ -394,10 +393,10 @@
   "tecido",
   "dica_tecido",
   "pix",
-  "fq_comeco"
+  "fq_comeco",
+  "preco"
  ],
  "formatos": [
-  "vitrine",
   "classico",
   "pergunta",
   "vitrine",
@@ -426,10 +425,10 @@
   "rapido",
   "pergunta",
   "vitrine",
-  "rapido"
+  "rapido",
+  "pergunta"
  ],
  "musicas": [
-  "phonk-mountain2.mp3",
   "upbeat-alex.mp3",
   "phonk-hard.mp3",
   "lofi-reel.mp3",
@@ -458,7 +457,8 @@
   "upbeat-alex.mp3",
   "phonk-brasileiro.mp3",
   "phonk-mountain2.mp3",
-  "lofi-reel.mp3"
+  "lofi-reel.mp3",
+  "phonk-hard.mp3"
  ],
  "ultimo_post_meio": "2026-12-26",
  "contagem_meio": 50
