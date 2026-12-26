@@ -16,7 +16,13 @@
       "4431155",
       "4613760",
       "3769137",
-      "384565"
+      "384565",
+      "2967282",
+      "3865600",
+      "3378713",
+      "2816726",
+      "402269",
+      "477732"
     ],
     "avulso": [
       "328359",
@@ -72,11 +78,11 @@
     ]
   },
   "ultimos_pilares": [
-    "qualidade",
     "estilo",
     "renda_extra",
     "qualidade",
-    "estilo"
+    "estilo",
+    "lucratividade"
   ],
   "conhecidos": {
     "kits": [
@@ -380,17 +386,17 @@
       "Fechando 6 kits, o frete sai grátis pra todo o Brasil 🚚"
     ],
     "tag_kits": [
-      "É kit fechado com 5 peças, em suplex vip.",
       "Kit com cores variadas.",
       "Kit fechado — ótimo pra começar a revender.",
-      "Kit fechado, 5 peças, suplex vip."
+      "Kit fechado, 5 peças, suplex vip.",
+      "Vendido em kit fechado, cores sortidas."
     ],
     "cta_bio": [
-      "Dá uma espiada no link da bio 💗",
       "Catálogo inteiro tá no link da bio 👆",
       "Pedido pelo site, link na bio 🛍️",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
-      "Catálogo completo — link na bio ✨"
+      "Catálogo completo — link na bio ✨",
+      "Link na bio 🔗"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -419,10 +425,10 @@
       "Dá pra aproveitar o frete grátis (Vip) nesse pedido 🚛"
     ],
     "preco_kits": [
-      "{quantidade} por {preco} — já pode revender no seu preço.",
       "Kit com {quantidade} por {preco}.",
       "São {quantidade} por {preco}. Faz a conta de quanto sai cada peça.",
-      "{preco} no kit com {quantidade}."
+      "{preco} no kit com {quantidade}.",
+      "{quantidade}: {preco}."
     ],
     "cta_alt": [
       "Chama no direct que a gente te ajuda 💬",
@@ -477,12 +483,12 @@
       "Poucas peças disponíveis por enquanto."
     ],
     "lucratividade": [
-      "Atacado com preço pensado pra quem revende.",
       "Você define seu preço de venda — a margem fica com você.",
       "Custo por peça de atacado, pra você montar sua margem.",
       "Faz a conta: divide o valor do kit por 5 e veja quanto sai cada peça.",
       "Preço de atacado de verdade, sem intermediário no meio.",
-      "Preço de fábrica pra você vender com uma margem boa de verdade."
+      "Preço de fábrica pra você vender com uma margem boa de verdade.",
+      "Custo baixo por peça é o que faz a revenda valer a pena."
     ],
     "cliente_ama": [
       "Modelo versátil, que combina com vários estilos.",
@@ -493,8 +499,8 @@
   },
   "contagem_dia": {
     "data": "2026-12-26",
-    "n": 3,
-    "feed": 1
+    "n": 4,
+    "feed": 2
   },
   "novidades_feed": [
     "3378707",
@@ -506,7 +512,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "carrossel_produto",
     "vitrine",
     "info",
     "carrossel_produto",
@@ -525,7 +530,8 @@
     "carrossel_produto",
     "produto",
     "carrossel_produto",
-    "info"
+    "info",
+    "vitrine"
   ],
   "temas_info": [
     "frete",
