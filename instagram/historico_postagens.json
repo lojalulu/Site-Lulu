@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "3249117",
@@ -57,15 +57,16 @@
       "4371813",
       "333290",
       "3145402",
-      "3118772"
+      "3118772",
+      "4477094"
     ]
   },
   "ultimos_pilares": [
-    "lucratividade",
     "estilo",
     "cliente_ama",
     "lucratividade",
-    "qualidade"
+    "qualidade",
+    "estilo"
   ],
   "conhecidos": {
     "kits": [
@@ -388,10 +389,10 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "Peça avulsa premium — você monta o pedido do seu jeito.",
       "É peça avulsa, na malha premium.",
       "Atacado de peça avulsa, a partir de 10 peças.",
-      "Vendida avulsa, sem precisar levar kit fechado."
+      "Vendida avulsa, sem precisar levar kit fechado.",
+      "Peça avulsa, malha premium."
     ],
     "qualidade_avulso": [
       "Qualidade que a cliente percebe logo no primeiro uso.",
@@ -414,8 +415,8 @@
       "{preco} no kit com {quantidade}."
     ],
     "cta_alt": [
-      "Me chama no direct que te passo os detalhes 💬",
-      "Ficou com dúvida? Chama no direct 💬"
+      "Ficou com dúvida? Chama no direct 💬",
+      "Chama no direct que a gente te ajuda 💬"
     ],
     "conforto": [
       "Dá pra agachar, correr e alongar sem ficar ajeitando a roupa.",
@@ -438,14 +439,14 @@
       "Quer começar a revender? Esse é o tipo de peça que facilita."
     ],
     "estilo": [
-      "Cores que chamam atenção na vitrine e no seu status.",
       "Combina com tênis, sandália ou papete — serve pra tudo.",
       "Visual arrumado sem esforço nenhum.",
       "Tem cara de peça cara, mas com preço de atacado.",
       "Aquele visual que a cliente vê no feed e já quer pro guarda-roupa.",
       "Modelagem atual, cores que estão em alta — moda fitness que também é moda de rua.",
       "Peça que fica linda na foto — ajuda muito na hora de divulgar.",
-      "Bonita no treino e bonita na rua também."
+      "Bonita no treino e bonita na rua também.",
+      "Detalhes que fazem diferença e deixam o conjunto mais bonito."
     ],
     "qualidade_kits": [
       "Suplex vip que segura bem e não deixa marquinha.",
@@ -482,7 +483,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-25",
-    "n": 4,
+    "n": 5,
     "feed": 2
   },
   "novidades_feed": [
