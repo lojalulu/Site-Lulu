@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "3249117",
@@ -7,7 +7,15 @@
       "1366405",
       "2816717",
       "4485653",
-      "3405521"
+      "3405521",
+      "3552957",
+      "684175",
+      "3745068",
+      "4598001",
+      "2049282",
+      "4431155",
+      "4613760",
+      "3769137"
     ],
     "avulso": [
       "328359",
@@ -62,11 +70,11 @@
     ]
   },
   "ultimos_pilares": [
-    "estilo",
     "cliente_ama",
     "lucratividade",
     "qualidade",
-    "estilo"
+    "estilo",
+    "renda_extra"
   ],
   "conhecidos": {
     "kits": [
@@ -370,10 +378,10 @@
       "Fechando 6 kits, o frete sai grátis pra todo o Brasil 🚚"
     ],
     "tag_kits": [
-      "Vem em kit fechado de 5, tecido suplex vip.",
       "Vendido em kit fechado, cores sortidas.",
       "É kit fechado com 5 peças, em suplex vip.",
-      "Kit com cores variadas."
+      "Kit com cores variadas.",
+      "Kit fechado — ótimo pra começar a revender."
     ],
     "cta_bio": [
       "Catálogo completo — link na bio ✨",
@@ -415,8 +423,8 @@
       "{preco} no kit com {quantidade}."
     ],
     "cta_alt": [
-      "Ficou com dúvida? Chama no direct 💬",
-      "Chama no direct que a gente te ajuda 💬"
+      "Chama no direct que a gente te ajuda 💬",
+      "Me chama no direct que te passo os detalhes 💬"
     ],
     "conforto": [
       "Dá pra agachar, correr e alongar sem ficar ajeitando a roupa.",
@@ -429,14 +437,14 @@
       "Firme sem ser apertada. É isso que a cliente procura."
     ],
     "renda_extra": [
-      "Boa pra quem vende pra academia, vizinhança ou grupo de amigas.",
       "Se você revende moda fitness, vale ter esse modelo na vitrine.",
       "Se o objetivo é aumentar a renda, começa pelo que vende fácil.",
       "Dá pra começar com o pedido mínimo de 4 kits e ir crescendo.",
       "Modelo fácil de mostrar no status e no Instagram.",
       "Pra quem vende no WhatsApp ou no Instagram, essa peça ajuda a fechar pedido.",
       "Peça que você posta no status e já aparece gente perguntando o preço.",
-      "Quer começar a revender? Esse é o tipo de peça que facilita."
+      "Quer começar a revender? Esse é o tipo de peça que facilita.",
+      "Dá pra começar pequeno e ir crescendo — peça que gira bem ajuda muito."
     ],
     "estilo": [
       "Combina com tênis, sandália ou papete — serve pra tudo.",
@@ -482,9 +490,9 @@
     ]
   },
   "contagem_dia": {
-    "data": "2026-12-25",
-    "n": 5,
-    "feed": 2
+    "data": "2026-12-26",
+    "n": 1,
+    "feed": 1
   },
   "novidades_feed": [
     "3378707",
@@ -496,7 +504,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "info",
     "carrossel_produto",
     "vitrine",
     "info",
@@ -515,10 +522,10 @@
     "produto",
     "carrossel_produto",
     "produto",
-    "carrossel_produto"
+    "carrossel_produto",
+    "info"
   ],
   "temas_info": [
-    "tecido",
     "frete",
     "como_comprar",
     "tamanhos",
@@ -529,6 +536,7 @@
     "frete",
     "como_comprar",
     "tamanhos",
-    "lulu"
+    "lulu",
+    "dicas_venda"
   ]
 }

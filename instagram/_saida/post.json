@@ -1,15 +1,21 @@
 {
-  "loja": "avulso",
-  "produto_id": "4477094",
-  "produto_nome": "CONJ DE SHORT SAIA PREMIUM",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1793735640_6e8fee701bc70ba2d2d7.webp",
+  "loja": "kits",
+  "produto_id": "3769137",
+  "produto_nome": "Conjunto Bicolor Plus Size – Suplex (Pacote com 5 peças) REF 07",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1770213874_e222cfcb22eb6d60078e.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "🌸 Detalhes que fazem diferença e deixam o conjunto mais bonito.\n\nPeça avulsa, malha premium.\n\nChama no direct que a gente te ajuda 💬\n\n#salvador",
-  "formato_feed": null,
-  "carrossel": null,
-  "legenda_reserva": "🌸 Detalhes que fazem diferença e deixam o conjunto mais bonito.\n\nPeça avulsa, malha premium.\n\nChama no direct que a gente te ajuda 💬\n\n#salvador",
-  "pilar": "estilo",
+  "legenda_feed": "3 dicas simples pra vender mais moda fitness 💡\n\nSalva pra consultar depois.\n\nPrecisando de peça pra revender? Os kits estão em luluextra.com.\n\nCatálogo completo no link da bio 🔗\n\n#modafitnesssalvador #salvador",
+  "formato_feed": "info",
+  "carrossel": [
+    "instagram/_saida/carrossel_1.jpg",
+    "instagram/_saida/carrossel_2.jpg",
+    "instagram/_saida/carrossel_3.jpg",
+    "instagram/_saida/carrossel_4.jpg",
+    "instagram/_saida/carrossel_5.jpg"
+  ],
+  "legenda_reserva": "🏋️‍♀️ Dá pra começar pequeno e ir crescendo — peça que gira bem ajuda muito.\n\nKit fechado — ótimo pra começar a revender.\n\nMe chama no direct que te passo os detalhes 💬",
+  "pilar": "renda_extra",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 5
+  "publicar_feed": true,
+  "rodada_do_dia": 1
 }
