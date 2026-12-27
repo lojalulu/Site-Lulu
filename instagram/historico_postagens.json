@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "3249117",
@@ -24,7 +24,8 @@
       "402269",
       "477732",
       "3950022",
-      "684193"
+      "684193",
+      "402270"
     ],
     "avulso": [
       "328359",
@@ -82,11 +83,11 @@
     ]
   },
   "ultimos_pilares": [
-    "lucratividade",
     "cliente_ama",
     "qualidade",
     "estilo",
-    "lucratividade"
+    "lucratividade",
+    "conforto"
   ],
   "conhecidos": {
     "kits": [
@@ -390,17 +391,17 @@
       "Fechando 6 kits, o frete sai grátis pra todo o Brasil 🚚"
     ],
     "tag_kits": [
-      "Kit fechado, 5 peças, suplex vip.",
       "Vendido em kit fechado, cores sortidas.",
       "É kit fechado com 5 peças, em suplex vip.",
-      "Vem em kit fechado de 5, tecido suplex vip."
+      "Vem em kit fechado de 5, tecido suplex vip.",
+      "Kit com cores variadas."
     ],
     "cta_bio": [
-      "Catálogo completo — link na bio ✨",
       "Link na bio 🔗",
       "Dá uma espiada no link da bio 💗",
       "Catálogo inteiro tá no link da bio 👆",
-      "Pedido pelo site, link na bio 🛍️"
+      "Pedido pelo site, link na bio 🛍️",
+      "Link da bio te leva direto pro catálogo 📲"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -439,14 +440,14 @@
       "Ficou com dúvida? Chama no direct 💬"
     ],
     "conforto": [
-      "Dá pra agachar, correr e alongar sem ficar ajeitando a roupa.",
       "Elástico que não marca, tecido que respira. Conforto de verdade.",
       "Costura bem feita, que não incomoda na pele.",
       "Conforto é o que faz a cliente usar toda semana — e indicar.",
       "Feita pra treinar, trabalhar ou só ficar em casa — confortável do mesmo jeito.",
       "Peça leve, que não pesa nem nos dias mais quentes.",
       "Modelagem que dá liberdade pra se mexer.",
-      "Firme sem ser apertada. É isso que a cliente procura."
+      "Firme sem ser apertada. É isso que a cliente procura.",
+      "Tecido macio, que não pinica nem esquenta demais."
     ],
     "renda_extra": [
       "Se você revende moda fitness, vale ter esse modelo na vitrine.",
@@ -503,7 +504,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-27",
-    "n": 2,
+    "n": 3,
     "feed": 1
   },
   "novidades_feed": [
