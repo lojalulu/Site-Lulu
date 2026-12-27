@@ -1,19 +1,15 @@
 {
-  "loja": "kits",
-  "produto_id": "684193",
-  "produto_nome": "PACOTE COM 5 MACACÃO LONGO REF 07",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1695079326_0ad8dd68c905b190e143.jpg",
+  "loja": "avulso",
+  "produto_id": "875537",
+  "produto_nome": "SHORT SEM COSTURA REF 376",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1699731315_b6b436d4d2ba99043c70.jpg",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "Mais fotos desse kit, pra você ver o caimento 👉\n\nMacacão Longo Ref 07\n\n5 Macacão por R$ 160,90. Cores variadas em cada kit.\n\nA partir de 6 kits, o frete Vip é grátis.\n\nEnvia pra sua sócia de revenda ver também 💌\n\nVê todos os modelos e cores no link da bio 👆\n\n#salvador",
-  "formato_feed": "carrossel_produto",
-  "carrossel": [
-    "instagram/_saida/carrossel_1.jpg",
-    "instagram/_saida/carrossel_2.jpg",
-    "instagram/_saida/carrossel_3.jpg"
-  ],
-  "legenda_reserva": "💫 Sai da academia e já segue o dia sem trocar de roupa.\n\nVem em kit fechado de 5, tecido suplex vip.\n\nCatálogo inteiro tá no link da bio 👆\n\n#salvador",
-  "pilar": "estilo",
+  "legenda_feed": "🔥 Compra no kit e o valor por peça fica mais em conta.\n\nTem opção de frete grátis (Vip), de 4 a 7 dias úteis 📦\n\nAtacado de peça avulsa, a partir de 10 peças.\n\nPedido pelo site, link na bio 🛍️",
+  "formato_feed": null,
+  "carrossel": null,
+  "legenda_reserva": "🔥 Compra no kit e o valor por peça fica mais em conta.\n\nTem opção de frete grátis (Vip), de 4 a 7 dias úteis 📦\n\nAtacado de peça avulsa, a partir de 10 peças.\n\nPedido pelo site, link na bio 🛍️",
+  "pilar": "lucratividade",
   "eh_lancamento": false,
-  "publicar_feed": true,
-  "rodada_do_dia": 1
+  "publicar_feed": false,
+  "rodada_do_dia": 2
 }
