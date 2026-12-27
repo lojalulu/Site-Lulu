@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "3249117",
@@ -74,15 +74,16 @@
       "3145402",
       "3118772",
       "4477094",
-      "3118777"
+      "3118777",
+      "4615013"
     ]
   },
   "ultimos_pilares": [
-    "estilo",
     "renda_extra",
     "qualidade",
     "estilo",
-    "lucratividade"
+    "lucratividade",
+    "cliente_ama"
   ],
   "conhecidos": {
     "kits": [
@@ -392,11 +393,11 @@
       "Vendido em kit fechado, cores sortidas."
     ],
     "cta_bio": [
-      "Catálogo inteiro tá no link da bio 👆",
       "Pedido pelo site, link na bio 🛍️",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Catálogo completo — link na bio ✨",
-      "Link na bio 🔗"
+      "Link na bio 🔗",
+      "Dá uma espiada no link da bio 💗"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -405,10 +406,10 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "Atacado de peça avulsa, a partir de 10 peças.",
       "Vendida avulsa, sem precisar levar kit fechado.",
       "Peça avulsa, malha premium.",
-      "Você escolhe peça por peça (mínimo de 10 no pedido)."
+      "Você escolhe peça por peça (mínimo de 10 no pedido).",
+      "Peça avulsa premium — você monta o pedido do seu jeito."
     ],
     "qualidade_avulso": [
       "Malha premium, qualidade superior — você sente a diferença assim que veste.",
@@ -491,15 +492,15 @@
       "Custo baixo por peça é o que faz a revenda valer a pena."
     ],
     "cliente_ama": [
-      "Modelo versátil, que combina com vários estilos.",
       "Modelagem pensada pra valorizar o corpo sem apertar.",
       "Caimento bonito na foto e no corpo — ajuda a vender.",
-      "Cores variadas no kit: cada cliente acha a cor que gosta."
+      "Cores variadas no kit: cada cliente acha a cor que gosta.",
+      "Peça que a cliente usa no treino e no dia a dia."
     ]
   },
   "contagem_dia": {
     "data": "2026-12-26",
-    "n": 4,
+    "n": 5,
     "feed": 2
   },
   "novidades_feed": [

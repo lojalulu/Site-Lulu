@@ -1,23 +1,15 @@
 {
-  "loja": "kits",
-  "produto_id": "477732",
-  "produto_nome": "Pacote com 5 Conjuntos Short Plus Size Faixa 02",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1687132359_c494d9b4dfde43a52db4.jpeg",
+  "loja": "avulso",
+  "produto_id": "4615013",
+  "produto_nome": "BABY LOOK LISA",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1793885509_c44268a74581a589cda7.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "Separei 5 kits pra você conferir 👇\n\n• 5 Conjuntos por R$ 264,90 — Conjuntos de Short Saia Plus Bicolor\n• 10 Blusa por R$ 248,90 — Blusa Uv Unisexx\n• 5 Conjuntos por R$ 280,90 — Conjuntos de Calça Plus Bolso 04 Suplex\n• 5 Conjuntos por R$ 224,90 — Conjuntos de Short Bolso 03 Plus\n• 5 Conjuntos por R$ 280,90 — Conjuntos De Calça Midi Size De Vies\n\nPedido mínimo de 4 kits • frete Vip grátis a partir de 6 • Pix com 10% de desconto nas peças.\n\nMonte seu pedido em luluextra.com (link na bio) 🛍️",
-  "formato_feed": "vitrine",
-  "carrossel": [
-    "instagram/_saida/carrossel_1.jpg",
-    "instagram/_saida/carrossel_2.jpg",
-    "instagram/_saida/carrossel_3.jpg",
-    "instagram/_saida/carrossel_4.jpg",
-    "instagram/_saida/carrossel_5.jpg",
-    "instagram/_saida/carrossel_6.jpg",
-    "instagram/_saida/carrossel_7.jpg"
-  ],
-  "legenda_reserva": "🛍️ Custo baixo por peça é o que faz a revenda valer a pena.\n\n5 Conjuntos: R$ 200,90.\n\nVendido em kit fechado, cores sortidas.\n\nLink na bio 🔗",
-  "pilar": "lucratividade",
+  "legenda_feed": "💫 Peça que a cliente usa no treino e no dia a dia.\n\nPeça avulsa premium — você monta o pedido do seu jeito.\n\nDá uma espiada no link da bio 💗\n\n#modafitnesssalvador",
+  "formato_feed": null,
+  "carrossel": null,
+  "legenda_reserva": "💫 Peça que a cliente usa no treino e no dia a dia.\n\nPeça avulsa premium — você monta o pedido do seu jeito.\n\nDá uma espiada no link da bio 💗\n\n#modafitnesssalvador",
+  "pilar": "cliente_ama",
   "eh_lancamento": false,
-  "publicar_feed": true,
-  "rodada_do_dia": 4
+  "publicar_feed": false,
+  "rodada_do_dia": 5
 }
