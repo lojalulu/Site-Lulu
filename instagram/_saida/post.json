@@ -1,15 +1,19 @@
 {
   "loja": "kits",
-  "produto_id": "3950022",
-  "produto_nome": "Pacote com 5 Conjuntos Short Viés 04",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1775600043_9a042d71a3c752ef104a.webp",
+  "produto_id": "684193",
+  "produto_nome": "PACOTE COM 5 MACACÃO LONGO REF 07",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1695079326_0ad8dd68c905b190e143.jpg",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "⭐ Qualidade de confecção própria, em kit fechado.\n\nÉ kit fechado com 5 peças, em suplex vip.\n\nFicou com dúvida? Chama no direct 💬\n\n#modafitness #rendaextra",
-  "formato_feed": null,
-  "carrossel": null,
-  "legenda_reserva": "⭐ Qualidade de confecção própria, em kit fechado.\n\nÉ kit fechado com 5 peças, em suplex vip.\n\nFicou com dúvida? Chama no direct 💬\n\n#modafitness #rendaextra",
-  "pilar": "qualidade",
+  "legenda_feed": "Mais fotos desse kit, pra você ver o caimento 👉\n\nMacacão Longo Ref 07\n\n5 Macacão por R$ 160,90. Cores variadas em cada kit.\n\nA partir de 6 kits, o frete Vip é grátis.\n\nEnvia pra sua sócia de revenda ver também 💌\n\nVê todos os modelos e cores no link da bio 👆\n\n#salvador",
+  "formato_feed": "carrossel_produto",
+  "carrossel": [
+    "instagram/_saida/carrossel_1.jpg",
+    "instagram/_saida/carrossel_2.jpg",
+    "instagram/_saida/carrossel_3.jpg"
+  ],
+  "legenda_reserva": "💫 Sai da academia e já segue o dia sem trocar de roupa.\n\nVem em kit fechado de 5, tecido suplex vip.\n\nCatálogo inteiro tá no link da bio 👆\n\n#salvador",
+  "pilar": "estilo",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 6
+  "publicar_feed": true,
+  "rodada_do_dia": 1
 }

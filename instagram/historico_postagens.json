@@ -23,7 +23,8 @@
       "2816726",
       "402269",
       "477732",
-      "3950022"
+      "3950022",
+      "684193"
     ],
     "avulso": [
       "328359",
@@ -80,11 +81,11 @@
     ]
   },
   "ultimos_pilares": [
-    "qualidade",
     "estilo",
     "lucratividade",
     "cliente_ama",
-    "qualidade"
+    "qualidade",
+    "estilo"
   ],
   "conhecidos": {
     "kits": [
@@ -388,17 +389,17 @@
       "Fechando 6 kits, o frete sai grátis pra todo o Brasil 🚚"
     ],
     "tag_kits": [
-      "Kit fechado — ótimo pra começar a revender.",
       "Kit fechado, 5 peças, suplex vip.",
       "Vendido em kit fechado, cores sortidas.",
-      "É kit fechado com 5 peças, em suplex vip."
+      "É kit fechado com 5 peças, em suplex vip.",
+      "Vem em kit fechado de 5, tecido suplex vip."
     ],
     "cta_bio": [
-      "Pedido pelo site, link na bio 🛍️",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Catálogo completo — link na bio ✨",
       "Link na bio 🔗",
-      "Dá uma espiada no link da bio 💗"
+      "Dá uma espiada no link da bio 💗",
+      "Catálogo inteiro tá no link da bio 👆"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -457,14 +458,14 @@
       "Dá pra começar pequeno e ir crescendo — peça que gira bem ajuda muito."
     ],
     "estilo": [
-      "Visual arrumado sem esforço nenhum.",
       "Tem cara de peça cara, mas com preço de atacado.",
       "Aquele visual que a cliente vê no feed e já quer pro guarda-roupa.",
       "Modelagem atual, cores que estão em alta — moda fitness que também é moda de rua.",
       "Peça que fica linda na foto — ajuda muito na hora de divulgar.",
       "Bonita no treino e bonita na rua também.",
       "Detalhes que fazem diferença e deixam o conjunto mais bonito.",
-      "Modelo que não sai de moda de uma estação pra outra."
+      "Modelo que não sai de moda de uma estação pra outra.",
+      "Sai da academia e já segue o dia sem trocar de roupa."
     ],
     "qualidade_kits": [
       "Tecido firme, que não perde a forma depois de lavar.",
@@ -500,9 +501,9 @@
     ]
   },
   "contagem_dia": {
-    "data": "2026-12-26",
-    "n": 6,
-    "feed": 2
+    "data": "2026-12-27",
+    "n": 1,
+    "feed": 1
   },
   "novidades_feed": [
     "3378707",
@@ -514,7 +515,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "vitrine",
     "info",
     "carrossel_produto",
     "info",
@@ -533,7 +533,8 @@
     "produto",
     "carrossel_produto",
     "info",
-    "vitrine"
+    "vitrine",
+    "carrossel_produto"
   ],
   "temas_info": [
     "frete",
