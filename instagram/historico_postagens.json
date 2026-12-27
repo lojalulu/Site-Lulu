@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "3249117",
@@ -22,7 +22,8 @@
       "3378713",
       "2816726",
       "402269",
-      "477732"
+      "477732",
+      "3950022"
     ],
     "avulso": [
       "328359",
@@ -79,11 +80,11 @@
     ]
   },
   "ultimos_pilares": [
-    "renda_extra",
     "qualidade",
     "estilo",
     "lucratividade",
-    "cliente_ama"
+    "cliente_ama",
+    "qualidade"
   ],
   "conhecidos": {
     "kits": [
@@ -387,10 +388,10 @@
       "Fechando 6 kits, o frete sai grátis pra todo o Brasil 🚚"
     ],
     "tag_kits": [
-      "Kit com cores variadas.",
       "Kit fechado — ótimo pra começar a revender.",
       "Kit fechado, 5 peças, suplex vip.",
-      "Vendido em kit fechado, cores sortidas."
+      "Vendido em kit fechado, cores sortidas.",
+      "É kit fechado com 5 peças, em suplex vip."
     ],
     "cta_bio": [
       "Pedido pelo site, link na bio 🛍️",
@@ -432,8 +433,8 @@
       "{quantidade}: {preco}."
     ],
     "cta_alt": [
-      "Chama no direct que a gente te ajuda 💬",
-      "Me chama no direct que te passo os detalhes 💬"
+      "Me chama no direct que te passo os detalhes 💬",
+      "Ficou com dúvida? Chama no direct 💬"
     ],
     "conforto": [
       "Dá pra agachar, correr e alongar sem ficar ajeitando a roupa.",
@@ -466,13 +467,13 @@
       "Modelo que não sai de moda de uma estação pra outra."
     ],
     "qualidade_kits": [
-      "Suplex vip que segura bem e não deixa marquinha.",
       "Tecido firme, que não perde a forma depois de lavar.",
       "Todas as peças do kit no mesmo padrão de qualidade.",
       "Suplex encorpado, que não fica transparente no agachamento.",
       "Zero transparência de verdade — o padrão do suplex vip da Lulu.",
       "Pode fazer o teste do agachamento: zero transparência.",
-      "Tecido suplex vip, grosso e sem transparência nem agachando."
+      "Tecido suplex vip, grosso e sem transparência nem agachando.",
+      "Qualidade de confecção própria, em kit fechado."
     ],
     "disponibilidade": [
       "Esse aqui já está saindo bastante essa semana.",
@@ -500,7 +501,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-26",
-    "n": 5,
+    "n": 6,
     "feed": 2
   },
   "novidades_feed": [
