@@ -32,7 +32,13 @@
       "3347534",
       "3703559",
       "906628",
-      "3221669"
+      "3221669",
+      "4430502",
+      "318146",
+      "318129",
+      "2773815",
+      "2049293",
+      "853848"
     ],
     "avulso": [
       "328359",
@@ -91,11 +97,11 @@
     ]
   },
   "ultimos_pilares": [
-    "lucratividade",
     "conforto",
     "renda_extra",
     "cliente_ama",
-    "lucratividade"
+    "lucratividade",
+    "estilo"
   ],
   "conhecidos": {
     "kits": [
@@ -399,10 +405,10 @@
       "Fechando 6 kits, o frete sai grátis pra todo o Brasil 🚚"
     ],
     "tag_kits": [
-      "Vem em kit fechado de 5, tecido suplex vip.",
       "Kit com cores variadas.",
       "Kit fechado, 5 peças, suplex vip.",
-      "Vendido em kit fechado, cores sortidas."
+      "Vendido em kit fechado, cores sortidas.",
+      "Kit fechado — ótimo pra começar a revender."
     ],
     "cta_bio": [
       "Catálogo inteiro tá no link da bio 👆",
@@ -444,8 +450,8 @@
       "{quantidade} por {preco} — já pode revender no seu preço."
     ],
     "cta_alt": [
-      "Ficou com dúvida? Chama no direct 💬",
-      "Chama no direct que a gente te ajuda 💬"
+      "Chama no direct que a gente te ajuda 💬",
+      "Me chama no direct que te passo os detalhes 💬"
     ],
     "conforto": [
       "Elástico que não marca, tecido que respira. Conforto de verdade.",
@@ -468,14 +474,14 @@
       "Quem revende sabe: peça boa e com preço de atacado faz diferença no fim do mês."
     ],
     "estilo": [
-      "Tem cara de peça cara, mas com preço de atacado.",
       "Aquele visual que a cliente vê no feed e já quer pro guarda-roupa.",
       "Modelagem atual, cores que estão em alta — moda fitness que também é moda de rua.",
       "Peça que fica linda na foto — ajuda muito na hora de divulgar.",
       "Bonita no treino e bonita na rua também.",
       "Detalhes que fazem diferença e deixam o conjunto mais bonito.",
       "Modelo que não sai de moda de uma estação pra outra.",
-      "Sai da academia e já segue o dia sem trocar de roupa."
+      "Sai da academia e já segue o dia sem trocar de roupa.",
+      "Visual arrumado sem esforço nenhum."
     ],
     "qualidade_kits": [
       "Tecido firme, que não perde a forma depois de lavar.",
@@ -512,8 +518,8 @@
   },
   "contagem_dia": {
     "data": "2026-12-28",
-    "n": 1,
-    "feed": 1
+    "n": 2,
+    "feed": 2
   },
   "novidades_feed": [
     "3378707",
@@ -525,7 +531,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "info",
     "vitrine",
     "produto",
     "info",
@@ -544,7 +549,8 @@
     "vitrine",
     "carrossel_produto",
     "vitrine",
-    "carrossel_produto"
+    "carrossel_produto",
+    "vitrine"
   ],
   "temas_info": [
     "frete",
