@@ -1,23 +1,15 @@
 {
-  "loja": "kits",
-  "produto_id": "853848",
-  "produto_nome": "Pacote com 5 conjuntos de calça plus Bolso 02",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1699298922_7fa03c2442b78d48a75f.jpeg",
+  "loja": "avulso",
+  "produto_id": "4376846",
+  "produto_nome": "CONJ GG DE CALÇA CANELADA",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1787014363_74e25371160075acad40.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "Separei 5 kits pra você conferir 👇\n\n• 5 Conjuntos por R$ 440,90 — Conjuntos Short Duplo Ref 09 Em Poliamida\n• 5 Conjuntos por R$ 264,90 — Conjuntos Calça Midi Viés 02\n• 5 Conjuntos por R$ 200,90 — Conjuntos Short Plus Size Faixa Cós\n• 5 Conjuntos por R$ 320,90 — Conjuntos De Short 01 Poliamida Gmrt 320\n• 5 Conjuntos por R$ 224,90 — Conjuntos Plus Estampado Short Bolso\n\nPedido mínimo de 4 kits • frete Vip grátis a partir de 6 • Pix com 10% de desconto nas peças.\n\nEnvia pra sua sócia de revenda ver também 💌\n\nMonte seu pedido em luluextra.com (link na bio) 🛍️\n\n#rendaextra #modafitness #modafitnessevangelica",
-  "formato_feed": "vitrine",
-  "carrossel": [
-    "instagram/_saida/carrossel_1.jpg",
-    "instagram/_saida/carrossel_2.jpg",
-    "instagram/_saida/carrossel_3.jpg",
-    "instagram/_saida/carrossel_4.jpg",
-    "instagram/_saida/carrossel_5.jpg",
-    "instagram/_saida/carrossel_6.jpg",
-    "instagram/_saida/carrossel_7.jpg"
-  ],
-  "legenda_reserva": "🏋️‍♀️ Visual arrumado sem esforço nenhum.\n\nKit fechado — ótimo pra começar a revender.\n\nMe chama no direct que te passo os detalhes 💬\n\n#salvador #modafitness",
-  "pilar": "estilo",
+  "legenda_feed": "💗 Dá pra agachar, correr e alongar sem ficar ajeitando a roupa.\n\nFrete grátis (Vip) pra Salvador e todo o Brasil 🚚\n\nVendida avulsa, sem precisar levar kit fechado.\n\nDá uma espiada no link da bio 💗",
+  "formato_feed": null,
+  "carrossel": null,
+  "legenda_reserva": "💗 Dá pra agachar, correr e alongar sem ficar ajeitando a roupa.\n\nFrete grátis (Vip) pra Salvador e todo o Brasil 🚚\n\nVendida avulsa, sem precisar levar kit fechado.\n\nDá uma espiada no link da bio 💗",
+  "pilar": "conforto",
   "eh_lancamento": false,
-  "publicar_feed": true,
-  "rodada_do_dia": 2
+  "publicar_feed": false,
+  "rodada_do_dia": 3
 }
