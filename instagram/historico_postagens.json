@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "3249117",
@@ -31,7 +31,8 @@
       "2049307",
       "3347534",
       "3703559",
-      "906628"
+      "906628",
+      "3221669"
     ],
     "avulso": [
       "328359",
@@ -90,11 +91,11 @@
     ]
   },
   "ultimos_pilares": [
-    "estilo",
     "lucratividade",
     "conforto",
     "renda_extra",
-    "cliente_ama"
+    "cliente_ama",
+    "lucratividade"
   ],
   "conhecidos": {
     "kits": [
@@ -398,10 +399,10 @@
       "Fechando 6 kits, o frete sai grátis pra todo o Brasil 🚚"
     ],
     "tag_kits": [
-      "É kit fechado com 5 peças, em suplex vip.",
       "Vem em kit fechado de 5, tecido suplex vip.",
       "Kit com cores variadas.",
-      "Kit fechado, 5 peças, suplex vip."
+      "Kit fechado, 5 peças, suplex vip.",
+      "Vendido em kit fechado, cores sortidas."
     ],
     "cta_bio": [
       "Catálogo inteiro tá no link da bio 👆",
@@ -443,8 +444,8 @@
       "{quantidade} por {preco} — já pode revender no seu preço."
     ],
     "cta_alt": [
-      "Me chama no direct que te passo os detalhes 💬",
-      "Ficou com dúvida? Chama no direct 💬"
+      "Ficou com dúvida? Chama no direct 💬",
+      "Chama no direct que a gente te ajuda 💬"
     ],
     "conforto": [
       "Elástico que não marca, tecido que respira. Conforto de verdade.",
@@ -495,12 +496,12 @@
       "Poucas peças disponíveis por enquanto."
     ],
     "lucratividade": [
-      "Custo por peça de atacado, pra você montar sua margem.",
       "Faz a conta: divide o valor do kit por 5 e veja quanto sai cada peça.",
       "Preço de atacado de verdade, sem intermediário no meio.",
       "Preço de fábrica pra você vender com uma margem boa de verdade.",
       "Custo baixo por peça é o que faz a revenda valer a pena.",
-      "Compra no kit e o valor por peça fica mais em conta."
+      "Compra no kit e o valor por peça fica mais em conta.",
+      "Atacado com preço pensado pra quem revende."
     ],
     "cliente_ama": [
       "Caimento bonito na foto e no corpo — ajuda a vender.",
@@ -510,9 +511,9 @@
     ]
   },
   "contagem_dia": {
-    "data": "2026-12-27",
-    "n": 5,
-    "feed": 2
+    "data": "2026-12-28",
+    "n": 1,
+    "feed": 1
   },
   "novidades_feed": [
     "3378707",
@@ -524,7 +525,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "carrossel_produto",
     "info",
     "vitrine",
     "produto",
@@ -543,7 +543,8 @@
     "info",
     "vitrine",
     "carrossel_produto",
-    "vitrine"
+    "vitrine",
+    "carrossel_produto"
   ],
   "temas_info": [
     "frete",

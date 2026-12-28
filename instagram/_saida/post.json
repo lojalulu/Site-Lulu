@@ -1,15 +1,19 @@
 {
-  "loja": "avulso",
-  "produto_id": "875534",
-  "produto_nome": "SHORT CURTO POLIAMIDA REF 366",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1793823670_f7e7ec329b8139d407e8.webp",
+  "loja": "kits",
+  "produto_id": "3221669",
+  "produto_nome": "Pacote com 5 Conjuntos de Calça Ref 69 Suplex",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1753795040_f874926f48a3915acadb.jpeg.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "🌸 Cliente gosta de peça que dá pra usar muito — essa é assim.\n\nÉ peça avulsa, na malha premium.\n\nVê as cores e monta seu pedido pelo link da bio 🔗\n\n#salvador #modafitnesssalvador",
-  "formato_feed": null,
-  "carrossel": null,
-  "legenda_reserva": "🌸 Cliente gosta de peça que dá pra usar muito — essa é assim.\n\nÉ peça avulsa, na malha premium.\n\nVê as cores e monta seu pedido pelo link da bio 🔗\n\n#salvador #modafitnesssalvador",
-  "pilar": "cliente_ama",
+  "legenda_feed": "Mais fotos desse kit, pra você ver o caimento 👉\n\nConjuntos de Calça Ref 69 Suplex\n\n5 Conjuntos por R$ 192,90. Cores variadas em cada kit.\n\nPix com 10% de desconto nas peças.\n\nVê todos os modelos e cores no link da bio 👆\n\n#rendaextra",
+  "formato_feed": "carrossel_produto",
+  "carrossel": [
+    "instagram/_saida/carrossel_1.jpg",
+    "instagram/_saida/carrossel_2.jpg",
+    "instagram/_saida/carrossel_3.jpg"
+  ],
+  "legenda_reserva": "💫 Atacado com preço pensado pra quem revende.\n\nVendido em kit fechado, cores sortidas.\n\nChama no direct que a gente te ajuda 💬",
+  "pilar": "lucratividade",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 5
+  "publicar_feed": true,
+  "rodada_do_dia": 1
 }
