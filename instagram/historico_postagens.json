@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "3249117",
@@ -85,15 +85,16 @@
       "4477094",
       "3118777",
       "4615013",
-      "875537"
+      "875537",
+      "875534"
     ]
   },
   "ultimos_pilares": [
-    "qualidade",
     "estilo",
     "lucratividade",
     "conforto",
-    "renda_extra"
+    "renda_extra",
+    "cliente_ama"
   ],
   "conhecidos": {
     "kits": [
@@ -403,11 +404,11 @@
       "Kit fechado, 5 peças, suplex vip."
     ],
     "cta_bio": [
-      "Dá uma espiada no link da bio 💗",
       "Catálogo inteiro tá no link da bio 👆",
       "Pedido pelo site, link na bio 🛍️",
       "Link da bio te leva direto pro catálogo 📲",
-      "Os outros modelos estão no link da bio 👆"
+      "Os outros modelos estão no link da bio 👆",
+      "Vê as cores e monta seu pedido pelo link da bio 🔗"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -416,10 +417,10 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "Peça avulsa, malha premium.",
       "Você escolhe peça por peça (mínimo de 10 no pedido).",
       "Peça avulsa premium — você monta o pedido do seu jeito.",
-      "Atacado de peça avulsa, a partir de 10 peças."
+      "Atacado de peça avulsa, a partir de 10 peças.",
+      "É peça avulsa, na malha premium."
     ],
     "qualidade_avulso": [
       "Malha premium, qualidade superior — você sente a diferença assim que veste.",
@@ -502,15 +503,15 @@
       "Compra no kit e o valor por peça fica mais em conta."
     ],
     "cliente_ama": [
-      "Modelagem pensada pra valorizar o corpo sem apertar.",
       "Caimento bonito na foto e no corpo — ajuda a vender.",
       "Cores variadas no kit: cada cliente acha a cor que gosta.",
-      "Peça que a cliente usa no treino e no dia a dia."
+      "Peça que a cliente usa no treino e no dia a dia.",
+      "Cliente gosta de peça que dá pra usar muito — essa é assim."
     ]
   },
   "contagem_dia": {
     "data": "2026-12-27",
-    "n": 4,
+    "n": 5,
     "feed": 2
   },
   "novidades_feed": [
