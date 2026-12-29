@@ -1,13 +1,5 @@
 {
  "ids": [
-  "2773815",
-  "3950068",
-  "3361887",
-  "3249070",
-  "684193",
-  "384565",
-  "477632",
-  "2632922",
   "2816743",
   "1366405",
   "947443",
@@ -299,10 +291,17 @@
   "4430530",
   "317284",
   "3555118",
-  "2773815"
+  "2773815",
+  "3950068",
+  "3361887",
+  "3249070",
+  "684193",
+  "384565",
+  "477632",
+  "2632922",
+  "2816743"
  ],
  "ganchos": [
-  "Sua vitrine de roupa fitness está organizada assim?",
   "Acha que pra começar a revender precisa comprar muitas peças?",
   "Dá pra *começar pequena* na revenda?",
   "Tem kit plus size no catálogo, sim",
@@ -361,11 +360,11 @@
   "Você lava a *legging* do jeito certo?",
   "Cansada de pagar *frete caro* no atacado?",
   "Temos fábrica própria em *Recife* desde 2013",
-  "A Lulu tem fábrica *nordestina* desde 2013"
+  "A Lulu tem fábrica *nordestina* desde 2013",
+  "Roupa boa *muda o treino* da sua cliente"
  ],
  "ultimo_post": "2026-12-28",
  "angulos": [
-  "atendimento",
   "preco",
   "bastidores",
   "plus",
@@ -394,10 +393,10 @@
   "dica_tecido",
   "frete",
   "bastidores",
-  "nordeste"
+  "nordeste",
+  "treino"
  ],
  "formatos": [
-  "pergunta",
   "vitrine",
   "classico",
   "pergunta",
@@ -426,10 +425,10 @@
   "vitrine",
   "rapido",
   "classico",
-  "pergunta"
+  "pergunta",
+  "rapido"
  ],
  "musicas": [
-  "phonk-solarflex.mp3",
   "upbeat-rock.mp3",
   "phonk-mountain2.mp3",
   "phonk-hard.mp3",
@@ -458,8 +457,9 @@
   "upbeat-alex.mp3",
   "phonk-mountain.mp3",
   "phonk-instrumental.mp3",
-  "phonk-brasileiro.mp3"
+  "phonk-brasileiro.mp3",
+  "phonk-mountain2.mp3"
  ],
- "ultimo_post_meio": "2026-12-28",
- "contagem_meio": 52
+ "ultimo_post_meio": "2026-12-29",
+ "contagem_meio": 53
 }
