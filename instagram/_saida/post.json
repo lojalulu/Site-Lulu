@@ -1,15 +1,15 @@
 {
-  "loja": "avulso",
-  "produto_id": "3553045",
-  "produto_nome": "SHORT CICLISTA 3D GG",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1777385892_4299b75524a898d46e79.webp",
+  "loja": "kits",
+  "produto_id": "4430515",
+  "produto_nome": "Pacote com 5 Conjuntos Corta Vento+Short Duplo de Tactel Ref 03",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1788226825_0c94985bb3de0fd01273.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "🏋️‍♀️ Toque macio, tecido encorpado, acabamento de loja boa.\n\nPedido de peça avulsa com frete grátis (Vip) 📦\n\nVocê escolhe peça por peça (mínimo de 10 no pedido).\n\nCatálogo inteiro tá no link da bio 👆",
-  "formato_feed": null,
+  "legenda_feed": "🏋️‍♀️ Elástico que não marca, tecido que respira. Conforto de verdade.\n\nVem em kit fechado de 5, tecido suplex vip.\n\nPedido pelo site, link na bio 🛍️",
+  "formato_feed": "produto",
   "carrossel": null,
-  "legenda_reserva": "🏋️‍♀️ Toque macio, tecido encorpado, acabamento de loja boa.\n\nPedido de peça avulsa com frete grátis (Vip) 📦\n\nVocê escolhe peça por peça (mínimo de 10 no pedido).\n\nCatálogo inteiro tá no link da bio 👆",
-  "pilar": "qualidade",
+  "legenda_reserva": "🏋️‍♀️ Elástico que não marca, tecido que respira. Conforto de verdade.\n\nVem em kit fechado de 5, tecido suplex vip.\n\nPedido pelo site, link na bio 🛍️",
+  "pilar": "conforto",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 5
+  "publicar_feed": true,
+  "rodada_do_dia": 1
 }
