@@ -1,15 +1,19 @@
 {
   "loja": "kits",
-  "produto_id": "684191",
-  "produto_nome": "PACOTE COM 5 MACAQUINHOS CURTO REF 06",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1695079278_3e1e4484e5f105324157.jpg",
+  "produto_id": "3405523",
+  "produto_nome": "Pacote com 10 Blusa de Tule em Poliamida",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1758651718_fe7124a1b6b6feafce56.jpeg.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "💗 Combina com tênis, sandália ou papete — serve pra tudo.\n\nKit com cores variadas.\n\nLink da bio te leva direto pro catálogo 📲",
-  "formato_feed": null,
-  "carrossel": null,
-  "legenda_reserva": "💗 Combina com tênis, sandália ou papete — serve pra tudo.\n\nKit com cores variadas.\n\nLink da bio te leva direto pro catálogo 📲",
-  "pilar": "estilo",
+  "legenda_feed": "Mais fotos desse kit, pra você ver o caimento 👉\n\nBlusa de Tule em Poliamida\n\n10 Blusa por R$ 264,90. Cores variadas em cada kit.\n\nPix com 10% de desconto nas peças.\n\nMonte seu pedido em luluextra.com (link na bio) 🛍️",
+  "formato_feed": "carrossel_produto",
+  "carrossel": [
+    "instagram/_saida/carrossel_1.jpg",
+    "instagram/_saida/carrossel_2.jpg",
+    "instagram/_saida/carrossel_3.jpg"
+  ],
+  "legenda_reserva": "🌸 Boa pra quem vende pra academia, vizinhança ou grupo de amigas.\n\nE tem mais: frete grátis pra Salvador e o Brasil inteiro em pedidos a partir de 6 kits 🚚\n\nKit fechado, 5 peças, suplex vip.\n\nVê as cores e monta seu pedido pelo link da bio 🔗\n\n#modafitness",
+  "pilar": "renda_extra",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 3
+  "publicar_feed": true,
+  "rodada_do_dia": 4
 }
