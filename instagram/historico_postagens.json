@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "3249117",
@@ -40,7 +40,8 @@
       "2049293",
       "853848",
       "318145",
-      "4430515"
+      "4430515",
+      "684191"
     ],
     "avulso": [
       "328359",
@@ -102,11 +103,11 @@
     ]
   },
   "ultimos_pilares": [
-    "conforto",
     "lucratividade",
     "qualidade",
     "conforto",
-    "lucratividade"
+    "lucratividade",
+    "estilo"
   ],
   "conhecidos": {
     "kits": [
@@ -410,17 +411,17 @@
       "Frete grátis pra Salvador e qualquer canto do Brasil, a partir de 6 kits no pedido 📦"
     ],
     "tag_kits": [
-      "Vendido em kit fechado, cores sortidas.",
       "Kit fechado — ótimo pra começar a revender.",
       "É kit fechado com 5 peças, em suplex vip.",
-      "Vem em kit fechado de 5, tecido suplex vip."
+      "Vem em kit fechado de 5, tecido suplex vip.",
+      "Kit com cores variadas."
     ],
     "cta_bio": [
-      "Dá uma espiada no link da bio 💗",
       "Link na bio 🔗",
       "Catálogo inteiro tá no link da bio 👆",
       "Pedido pelo site, link na bio 🛍️",
-      "Catálogo completo — link na bio ✨"
+      "Catálogo completo — link na bio ✨",
+      "Link da bio te leva direto pro catálogo 📲"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -479,14 +480,14 @@
       "Quem revende sabe: peça boa e com preço de atacado faz diferença no fim do mês."
     ],
     "estilo": [
-      "Aquele visual que a cliente vê no feed e já quer pro guarda-roupa.",
       "Modelagem atual, cores que estão em alta — moda fitness que também é moda de rua.",
       "Peça que fica linda na foto — ajuda muito na hora de divulgar.",
       "Bonita no treino e bonita na rua também.",
       "Detalhes que fazem diferença e deixam o conjunto mais bonito.",
       "Modelo que não sai de moda de uma estação pra outra.",
       "Sai da academia e já segue o dia sem trocar de roupa.",
-      "Visual arrumado sem esforço nenhum."
+      "Visual arrumado sem esforço nenhum.",
+      "Combina com tênis, sandália ou papete — serve pra tudo."
     ],
     "qualidade_kits": [
       "Tecido firme, que não perde a forma depois de lavar.",
@@ -523,7 +524,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-29",
-    "n": 2,
+    "n": 3,
     "feed": 1
   },
   "novidades_feed": [
