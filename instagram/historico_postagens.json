@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "3249117",
@@ -44,7 +44,8 @@
       "684191",
       "3405523",
       "2049287",
-      "318143"
+      "318143",
+      "3703564"
     ],
     "avulso": [
       "328359",
@@ -108,11 +109,11 @@
     ]
   },
   "ultimos_pilares": [
-    "renda_extra",
     "qualidade",
     "cliente_ama",
     "renda_extra",
-    "lucratividade"
+    "lucratividade",
+    "estilo"
   ],
   "conhecidos": {
     "kits": [
@@ -416,17 +417,17 @@
       "E tem mais: frete grátis pra Salvador e o Brasil inteiro em pedidos a partir de 6 kits 🚚"
     ],
     "tag_kits": [
-      "Kit com cores variadas.",
       "Kit fechado, 5 peças, suplex vip.",
       "Vendido em kit fechado, cores sortidas.",
-      "É kit fechado com 5 peças, em suplex vip."
+      "É kit fechado com 5 peças, em suplex vip.",
+      "Kit fechado — ótimo pra começar a revender."
     ],
     "cta_bio": [
-      "Link da bio te leva direto pro catálogo 📲",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Dá uma espiada no link da bio 💗",
       "Os outros modelos estão no link da bio 👆",
-      "Link na bio 🔗"
+      "Link na bio 🔗",
+      "Pedido pelo site, link na bio 🛍️"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -485,14 +486,14 @@
       "Se o objetivo é aumentar a renda, começa pelo que vende fácil."
     ],
     "estilo": [
-      "Modelagem atual, cores que estão em alta — moda fitness que também é moda de rua.",
       "Peça que fica linda na foto — ajuda muito na hora de divulgar.",
       "Bonita no treino e bonita na rua também.",
       "Detalhes que fazem diferença e deixam o conjunto mais bonito.",
       "Modelo que não sai de moda de uma estação pra outra.",
       "Sai da academia e já segue o dia sem trocar de roupa.",
       "Visual arrumado sem esforço nenhum.",
-      "Combina com tênis, sandália ou papete — serve pra tudo."
+      "Combina com tênis, sandália ou papete — serve pra tudo.",
+      "Aquele visual que a cliente vê no feed e já quer pro guarda-roupa."
     ],
     "qualidade_kits": [
       "Tecido firme, que não perde a forma depois de lavar.",
@@ -529,7 +530,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-30",
-    "n": 2,
+    "n": 3,
     "feed": 1
   },
   "novidades_feed": [
