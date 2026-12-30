@@ -1,13 +1,5 @@
 {
  "ids": [
-  "2049282",
-  "477732",
-  "3703559",
-  "3769137",
-  "906628",
-  "2049307",
-  "3555110",
-  "2107380",
   "1139922",
   "2816699",
   "4430522",
@@ -299,10 +291,17 @@
   "2049299",
   "684180",
   "3874845",
-  "2049282"
+  "2049282",
+  "477732",
+  "3703559",
+  "3769137",
+  "906628",
+  "2049307",
+  "3555110",
+  "2107380",
+  "1139922"
  ],
  "ganchos": [
-  "Dá pra *começar pequena* na revenda?",
   "Tem kit plus size no catálogo, sim",
   "Na sua loja, quem *define o preço* é você",
   "Chegaram modelos *novos* no catálogo",
@@ -361,11 +360,11 @@
   "Temos fábrica própria em *Recife* desde 2013",
   "A Lulu tem fábrica *nordestina* desde 2013",
   "Roupa boa *muda o treino* da sua cliente",
-  "Cansada de pagar *frete caro* no atacado?"
+  "Cansada de pagar *frete caro* no atacado?",
+  "Conjunto *coordenado* nunca sai de moda"
  ],
  "ultimo_post": "2026-12-29",
  "angulos": [
-  "bastidores",
   "plus",
   "fq_loja",
   "salvador",
@@ -394,10 +393,10 @@
   "bastidores",
   "nordeste",
   "treino",
-  "frete"
+  "frete",
+  "tendencia"
  ],
  "formatos": [
-  "classico",
   "pergunta",
   "rapido",
   "classico",
@@ -426,10 +425,10 @@
   "classico",
   "pergunta",
   "rapido",
-  "vitrine"
+  "vitrine",
+  "classico"
  ],
  "musicas": [
-  "phonk-mountain2.mp3",
   "phonk-hard.mp3",
   "phonk-brasileiro.mp3",
   "upbeat-atlas.mp3",
@@ -458,8 +457,9 @@
   "phonk-instrumental.mp3",
   "phonk-brasileiro.mp3",
   "phonk-mountain2.mp3",
-  "phonk-solarflex.mp3"
+  "phonk-solarflex.mp3",
+  "upbeat-atlas.mp3"
  ],
- "ultimo_post_meio": "2026-12-29",
- "contagem_meio": 53
+ "ultimo_post_meio": "2026-12-30",
+ "contagem_meio": 54
 }
