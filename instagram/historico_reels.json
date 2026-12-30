@@ -1,13 +1,5 @@
 {
  "ids": [
-  "1139922",
-  "2816699",
-  "4430522",
-  "4485658",
-  "4613760",
-  "2049287",
-  "3709232",
-  "3221685",
   "3703562",
   "3950065",
   "3950022",
@@ -299,10 +291,17 @@
   "2049307",
   "3555110",
   "2107380",
-  "1139922"
+  "1139922",
+  "4430522",
+  "4485658",
+  "4613760",
+  "2049287",
+  "3709232",
+  "3221685",
+  "3703562",
+  "3950065"
  ],
  "ganchos": [
-  "Tem kit plus size no catálogo, sim",
   "Na sua loja, quem *define o preço* é você",
   "Chegaram modelos *novos* no catálogo",
   "Sua legging fitness desbota rápido? Veja dois cuidados simples",
@@ -361,11 +360,11 @@
   "A Lulu tem fábrica *nordestina* desde 2013",
   "Roupa boa *muda o treino* da sua cliente",
   "Cansada de pagar *frete caro* no atacado?",
-  "Conjunto *coordenado* nunca sai de moda"
+  "Conjunto *coordenado* nunca sai de moda",
+  "Pagando no *Pix*, seu kit sai 10% mais barato"
  ],
- "ultimo_post": "2026-12-29",
+ "ultimo_post": "2026-12-30",
  "angulos": [
-  "plus",
   "fq_loja",
   "salvador",
   "bastidores",
@@ -394,10 +393,10 @@
   "nordeste",
   "treino",
   "frete",
-  "tendencia"
+  "tendencia",
+  "pix"
  ],
  "formatos": [
-  "pergunta",
   "rapido",
   "classico",
   "vitrine",
@@ -426,10 +425,10 @@
   "pergunta",
   "rapido",
   "vitrine",
-  "classico"
+  "classico",
+  "pergunta"
  ],
  "musicas": [
-  "phonk-hard.mp3",
   "phonk-brasileiro.mp3",
   "upbeat-atlas.mp3",
   "phonk-mountain.mp3",
@@ -458,7 +457,8 @@
   "phonk-brasileiro.mp3",
   "phonk-mountain2.mp3",
   "phonk-solarflex.mp3",
-  "upbeat-atlas.mp3"
+  "upbeat-atlas.mp3",
+  "upbeat-rock.mp3"
  ],
  "ultimo_post_meio": "2026-12-30",
  "contagem_meio": 54
