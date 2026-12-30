@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "3249117",
@@ -103,15 +103,16 @@
       "4376846",
       "3553045",
       "334077",
-      "3133821"
+      "3133821",
+      "875515"
     ]
   },
   "ultimos_pilares": [
-    "estilo",
     "renda_extra",
     "qualidade",
     "cliente_ama",
-    "renda_extra"
+    "renda_extra",
+    "lucratividade"
   ],
   "conhecidos": {
     "kits": [
@@ -434,10 +435,10 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "Vendida avulsa, sem precisar levar kit fechado.",
       "Você escolhe peça por peça (mínimo de 10 no pedido).",
       "Peça avulsa premium — você monta o pedido do seu jeito.",
-      "Atacado de peça avulsa, a partir de 10 peças."
+      "Atacado de peça avulsa, a partir de 10 peças.",
+      "Peça avulsa, malha premium."
     ],
     "qualidade_avulso": [
       "Qualidade superior peça por peça, sem precisar levar kit fechado.",
@@ -460,8 +461,8 @@
       "Hoje, {quantidade} saem por {preco}."
     ],
     "cta_alt": [
-      "Chama no direct que a gente te ajuda 💬",
-      "Me chama no direct que te passo os detalhes 💬"
+      "Me chama no direct que te passo os detalhes 💬",
+      "Ficou com dúvida? Chama no direct 💬"
     ],
     "conforto": [
       "Conforto é o que faz a cliente usar toda semana — e indicar.",
@@ -512,12 +513,12 @@
       "Poucas peças disponíveis por enquanto."
     ],
     "lucratividade": [
-      "Preço de fábrica pra você vender com uma margem boa de verdade.",
       "Custo baixo por peça é o que faz a revenda valer a pena.",
       "Compra no kit e o valor por peça fica mais em conta.",
       "Atacado com preço pensado pra quem revende.",
       "Custo por peça de atacado, pra você montar sua margem.",
-      "Comprando direto da fábrica, sem intermediário."
+      "Comprando direto da fábrica, sem intermediário.",
+      "Faz a conta: divide o valor do kit por 5 e veja quanto sai cada peça."
     ],
     "cliente_ama": [
       "Cores variadas no kit: cada cliente acha a cor que gosta.",
@@ -528,7 +529,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-30",
-    "n": 1,
+    "n": 2,
     "feed": 1
   },
   "novidades_feed": [

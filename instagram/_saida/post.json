@@ -1,15 +1,15 @@
 {
-  "loja": "kits",
-  "produto_id": "318143",
-  "produto_nome": "Pacote Com 5 Conjuntos Calça Midi Faixa Cós",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1674044208_b2a9620e080b009d4406.png",
+  "loja": "avulso",
+  "produto_id": "875515",
+  "produto_nome": "LEGGING EMPINA BUMBUM POLIAMIDA REF 370",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1730139915_95b2658093d89c7d5ab6.jpg.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "🌸 Se o objetivo é aumentar a renda, começa pelo que vende fácil.\n\nHoje, 5 Conjuntos saem por R$ 224,90.\n\nÉ kit fechado com 5 peças, em suplex vip.\n\nLink na bio 🔗\n\n#rendaextra",
-  "formato_feed": "produto",
+  "legenda_feed": "🛍️ Faz a conta: divide o valor do kit por 5 e veja quanto sai cada peça.\n\nPeça avulsa, malha premium.\n\nFicou com dúvida? Chama no direct 💬",
+  "formato_feed": null,
   "carrossel": null,
-  "legenda_reserva": "🌸 Se o objetivo é aumentar a renda, começa pelo que vende fácil.\n\nHoje, 5 Conjuntos saem por R$ 224,90.\n\nÉ kit fechado com 5 peças, em suplex vip.\n\nLink na bio 🔗\n\n#rendaextra",
-  "pilar": "renda_extra",
+  "legenda_reserva": "🛍️ Faz a conta: divide o valor do kit por 5 e veja quanto sai cada peça.\n\nPeça avulsa, malha premium.\n\nFicou com dúvida? Chama no direct 💬",
+  "pilar": "lucratividade",
   "eh_lancamento": false,
-  "publicar_feed": true,
-  "rodada_do_dia": 1
+  "publicar_feed": false,
+  "rodada_do_dia": 2
 }
