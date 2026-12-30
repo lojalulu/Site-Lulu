@@ -45,7 +45,13 @@
       "3405523",
       "2049287",
       "318143",
-      "3703564"
+      "3703564",
+      "684178",
+      "1026249",
+      "1139922",
+      "317277",
+      "684180",
+      "318133"
     ],
     "avulso": [
       "328359",
@@ -109,11 +115,11 @@
     ]
   },
   "ultimos_pilares": [
-    "qualidade",
     "cliente_ama",
     "renda_extra",
     "lucratividade",
-    "estilo"
+    "estilo",
+    "cliente_ama"
   ],
   "conhecidos": {
     "kits": [
@@ -417,17 +423,17 @@
       "E tem mais: frete grátis pra Salvador e o Brasil inteiro em pedidos a partir de 6 kits 🚚"
     ],
     "tag_kits": [
-      "Kit fechado, 5 peças, suplex vip.",
       "Vendido em kit fechado, cores sortidas.",
       "É kit fechado com 5 peças, em suplex vip.",
-      "Kit fechado — ótimo pra começar a revender."
+      "Kit fechado — ótimo pra começar a revender.",
+      "Kit com cores variadas."
     ],
     "cta_bio": [
-      "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Dá uma espiada no link da bio 💗",
       "Os outros modelos estão no link da bio 👆",
       "Link na bio 🔗",
-      "Pedido pelo site, link na bio 🛍️"
+      "Pedido pelo site, link na bio 🛍️",
+      "Link da bio te leva direto pro catálogo 📲"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -456,10 +462,10 @@
       "Aproveite a opção de frete grátis (Vip) pra Salvador e o Brasil 🚚"
     ],
     "preco_kits": [
-      "{preco} no kit com {quantidade}.",
       "{quantidade}: {preco}.",
       "{quantidade} por {preco} — já pode revender no seu preço.",
-      "Hoje, {quantidade} saem por {preco}."
+      "Hoje, {quantidade} saem por {preco}.",
+      "Kit com {quantidade} por {preco}."
     ],
     "cta_alt": [
       "Me chama no direct que te passo os detalhes 💬",
@@ -522,16 +528,16 @@
       "Faz a conta: divide o valor do kit por 5 e veja quanto sai cada peça."
     ],
     "cliente_ama": [
-      "Cores variadas no kit: cada cliente acha a cor que gosta.",
       "Peça que a cliente usa no treino e no dia a dia.",
       "Cliente gosta de peça que dá pra usar muito — essa é assim.",
-      "Modelagem pensada pra valorizar o corpo sem apertar."
+      "Modelagem pensada pra valorizar o corpo sem apertar.",
+      "Modelo versátil, que combina com vários estilos."
     ]
   },
   "contagem_dia": {
     "data": "2026-12-30",
-    "n": 3,
-    "feed": 1
+    "n": 4,
+    "feed": 2
   },
   "novidades_feed": [
     "3378707",
@@ -543,7 +549,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "produto",
     "vitrine",
     "info",
     "produto",
@@ -562,7 +567,8 @@
     "vitrine",
     "produto",
     "carrossel_produto",
-    "produto"
+    "produto",
+    "vitrine"
   ],
   "temas_info": [
     "frete",

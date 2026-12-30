@@ -1,15 +1,23 @@
 {
   "loja": "kits",
-  "produto_id": "3703564",
-  "produto_nome": "Kit com 5 Conjuntos Fitness em Suplex – Linha Slim (Ref.) 26",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1768184567_0909681e4c190dba1cf2.webp",
+  "produto_id": "318133",
+  "produto_nome": "Pacote Com 5 Conjuntos Plus Size Viés 02",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1674043997_e056926556cf494f2fb6.jpeg",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "💗 Aquele visual que a cliente vê no feed e já quer pro guarda-roupa.\n\nKit fechado — ótimo pra começar a revender.\n\nPedido pelo site, link na bio 🛍️",
-  "formato_feed": null,
-  "carrossel": null,
-  "legenda_reserva": "💗 Aquele visual que a cliente vê no feed e já quer pro guarda-roupa.\n\nKit fechado — ótimo pra começar a revender.\n\nPedido pelo site, link na bio 🛍️",
-  "pilar": "estilo",
+  "legenda_feed": "Qual desses entra no seu pedido? 👇\n\n• 5 Macacão por R$ 240,90 — Macacão Plus 01\n• 5 Conjuntos por R$ 232,90 — Conjuntos De Short Plus Vies 05\n• 5 Conjuntos por R$ 261,90 — Conjuntos De Calça Plus Viés 03 Estampado\n• 5 Conjuntos por R$ 192,90 — Conjuntos Calça Viés 03\n• 5 Conjuntos por R$ 280,90 — Conjuntos De Calça Plus Viés 05\n\nPedido mínimo de 4 kits • frete Vip grátis a partir de 6 • Pix com 10% de desconto nas peças.\n\nCatálogo completo no link da bio 🔗\n\n#salvador",
+  "formato_feed": "vitrine",
+  "carrossel": [
+    "instagram/_saida/carrossel_1.jpg",
+    "instagram/_saida/carrossel_2.jpg",
+    "instagram/_saida/carrossel_3.jpg",
+    "instagram/_saida/carrossel_4.jpg",
+    "instagram/_saida/carrossel_5.jpg",
+    "instagram/_saida/carrossel_6.jpg",
+    "instagram/_saida/carrossel_7.jpg"
+  ],
+  "legenda_reserva": "💗 Modelo versátil, que combina com vários estilos.\n\nKit com 5 Conjuntos por R$ 228,90.\n\nKit com cores variadas.\n\nLink da bio te leva direto pro catálogo 📲",
+  "pilar": "cliente_ama",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 3
+  "publicar_feed": true,
+  "rodada_do_dia": 4
 }
