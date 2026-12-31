@@ -1,13 +1,5 @@
 {
  "ids": [
-  "3703562",
-  "3950065",
-  "3950022",
-  "684175",
-  "449556",
-  "4019589",
-  "3388638",
-  "3347534",
   "3221639",
   "318145",
   "684191",
@@ -299,10 +291,17 @@
   "3709232",
   "3221685",
   "3703562",
-  "3950065"
+  "3950065",
+  "3950022",
+  "684175",
+  "449556",
+  "4019589",
+  "3388638",
+  "3347534",
+  "3221639",
+  "318145"
  ],
  "ganchos": [
-  "Na sua loja, quem *define o preço* é você",
   "Chegaram modelos *novos* no catálogo",
   "Sua legging fitness desbota rápido? Veja dois cuidados simples",
   "Sua foto de *conjunto fitness* pode vender mais",
@@ -361,11 +360,11 @@
   "Roupa boa *muda o treino* da sua cliente",
   "Cansada de pagar *frete caro* no atacado?",
   "Conjunto *coordenado* nunca sai de moda",
-  "Pagando no *Pix*, seu kit sai 10% mais barato"
+  "Pagando no *Pix*, seu kit sai 10% mais barato",
+  "Na sua loja, quem *define o preço* é você"
  ],
  "ultimo_post": "2026-12-30",
  "angulos": [
-  "fq_loja",
   "salvador",
   "bastidores",
   "comecar",
@@ -394,10 +393,10 @@
   "treino",
   "frete",
   "tendencia",
-  "pix"
+  "pix",
+  "fq_margem"
  ],
  "formatos": [
-  "rapido",
   "classico",
   "vitrine",
   "rapido",
@@ -426,10 +425,10 @@
   "rapido",
   "vitrine",
   "classico",
-  "pergunta"
+  "pergunta",
+  "rapido"
  ],
  "musicas": [
-  "phonk-brasileiro.mp3",
   "upbeat-atlas.mp3",
   "phonk-mountain.mp3",
   "upbeat-rock.mp3",
@@ -458,8 +457,9 @@
   "phonk-mountain2.mp3",
   "phonk-solarflex.mp3",
   "upbeat-atlas.mp3",
-  "upbeat-rock.mp3"
+  "upbeat-rock.mp3",
+  "phonk-brasileiro.mp3"
  ],
- "ultimo_post_meio": "2026-12-30",
- "contagem_meio": 54
+ "ultimo_post_meio": "2026-12-31",
+ "contagem_meio": 55
 }
