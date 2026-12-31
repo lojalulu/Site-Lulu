@@ -1,21 +1,15 @@
 {
-  "loja": "kits",
-  "produto_id": "947443",
-  "produto_nome": "Pacote com 5 Conjuntos De Short Saia 01",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1701111066_770f165638da099e332c.jpeg",
+  "loja": "avulso",
+  "produto_id": "2488494",
+  "produto_nome": "LEGGING DE BOLSO POLIAMIDA REF 373",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1793821976_90592f6f0b587d4326b8.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "Olha esse kit por todos os lados 👉\n\nConjuntos De Short Saia 01\n\n5 Conjuntos por R$ 160,90. Cores variadas em cada kit.\n\nPix com 10% de desconto nas peças.\n\nMarca aquela amiga que quer começar a revender 💌\n\nCatálogo completo no link da bio 🔗\n\n#salvador #modafitness",
-  "formato_feed": "carrossel_produto",
-  "carrossel": [
-    "instagram/_saida/carrossel_1.jpg",
-    "instagram/_saida/carrossel_2.jpg",
-    "instagram/_saida/carrossel_3.jpg",
-    "instagram/_saida/carrossel_4.jpg",
-    "instagram/_saida/carrossel_5.jpg"
-  ],
-  "legenda_reserva": "💪 Modelo fácil de mostrar no status e no Instagram.\n\nKit fechado — ótimo pra começar a revender.\n\nVê as cores e monta seu pedido pelo link da bio 🔗\n\n#salvador #modafitnesssalvador",
-  "pilar": "renda_extra",
+  "legenda_feed": "💗 Cores variadas no kit: cada cliente acha a cor que gosta.\n\nPeça avulsa premium — você monta o pedido do seu jeito.\n\nLink na bio 🔗\n\n#rendaextra #modafitnesssalvador #modafitness",
+  "formato_feed": null,
+  "carrossel": null,
+  "legenda_reserva": "💗 Cores variadas no kit: cada cliente acha a cor que gosta.\n\nPeça avulsa premium — você monta o pedido do seu jeito.\n\nLink na bio 🔗\n\n#rendaextra #modafitnesssalvador #modafitness",
+  "pilar": "cliente_ama",
   "eh_lancamento": false,
-  "publicar_feed": true,
-  "rodada_do_dia": 4
+  "publicar_feed": false,
+  "rodada_do_dia": 5
 }

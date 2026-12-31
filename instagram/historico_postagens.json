@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "avulso",
+  "proxima_loja": "kits",
   "postados": {
     "kits": [
       "3249117",
@@ -124,15 +124,16 @@
       "3133821",
       "875515",
       "3338686",
-      "332873"
+      "332873",
+      "2488494"
     ]
   },
   "ultimos_pilares": [
-    "lucratividade",
     "renda_extra",
     "estilo",
     "lucratividade",
-    "renda_extra"
+    "renda_extra",
+    "cliente_ama"
   ],
   "conhecidos": {
     "kits": [
@@ -442,11 +443,11 @@
       "Kit fechado — ótimo pra começar a revender."
     ],
     "cta_bio": [
-      "Link da bio te leva direto pro catálogo 📲",
       "Catálogo completo — link na bio ✨",
       "Catálogo inteiro tá no link da bio 👆",
       "Os outros modelos estão no link da bio 👆",
-      "Vê as cores e monta seu pedido pelo link da bio 🔗"
+      "Vê as cores e monta seu pedido pelo link da bio 🔗",
+      "Link na bio 🔗"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -455,10 +456,10 @@
       "{nome_curto}: {preco}."
     ],
     "tag_avulso": [
-      "Atacado de peça avulsa, a partir de 10 peças.",
       "Peça avulsa, malha premium.",
       "Vendida avulsa, sem precisar levar kit fechado.",
-      "É peça avulsa, na malha premium."
+      "É peça avulsa, na malha premium.",
+      "Peça avulsa premium — você monta o pedido do seu jeito."
     ],
     "qualidade_avulso": [
       "Peça selecionada uma a uma, com padrão premium.",
@@ -541,15 +542,15 @@
       "Preço de atacado de verdade, sem intermediário no meio."
     ],
     "cliente_ama": [
-      "Peça que a cliente usa no treino e no dia a dia.",
       "Cliente gosta de peça que dá pra usar muito — essa é assim.",
       "Modelagem pensada pra valorizar o corpo sem apertar.",
-      "Modelo versátil, que combina com vários estilos."
+      "Modelo versátil, que combina com vários estilos.",
+      "Cores variadas no kit: cada cliente acha a cor que gosta."
     ]
   },
   "contagem_dia": {
     "data": "2026-12-31",
-    "n": 4,
+    "n": 5,
     "feed": 2
   },
   "novidades_feed": [
