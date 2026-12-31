@@ -1,15 +1,21 @@
 {
   "loja": "kits",
-  "produto_id": "4210537",
-  "produto_nome": "Colete tactel pacote com 5",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1791515294_b1a7e3e7c8ea17c8a9dc.webp",
+  "produto_id": "947443",
+  "produto_nome": "Pacote com 5 Conjuntos De Short Saia 01",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1701111066_770f165638da099e332c.jpeg",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "🛍️ Preço de atacado de verdade, sem intermediário no meio.\n\nVendido em kit fechado, cores sortidas.\n\nManda mensagem que a gente te ajuda a montar o pedido 💬\n\n#modafitnessevangelica #rendaextra #modafitness",
-  "formato_feed": null,
-  "carrossel": null,
-  "legenda_reserva": "🛍️ Preço de atacado de verdade, sem intermediário no meio.\n\nVendido em kit fechado, cores sortidas.\n\nManda mensagem que a gente te ajuda a montar o pedido 💬\n\n#modafitnessevangelica #rendaextra #modafitness",
-  "pilar": "lucratividade",
+  "legenda_feed": "Olha esse kit por todos os lados 👉\n\nConjuntos De Short Saia 01\n\n5 Conjuntos por R$ 160,90. Cores variadas em cada kit.\n\nPix com 10% de desconto nas peças.\n\nMarca aquela amiga que quer começar a revender 💌\n\nCatálogo completo no link da bio 🔗\n\n#salvador #modafitness",
+  "formato_feed": "carrossel_produto",
+  "carrossel": [
+    "instagram/_saida/carrossel_1.jpg",
+    "instagram/_saida/carrossel_2.jpg",
+    "instagram/_saida/carrossel_3.jpg",
+    "instagram/_saida/carrossel_4.jpg",
+    "instagram/_saida/carrossel_5.jpg"
+  ],
+  "legenda_reserva": "💪 Modelo fácil de mostrar no status e no Instagram.\n\nKit fechado — ótimo pra começar a revender.\n\nVê as cores e monta seu pedido pelo link da bio 🔗\n\n#salvador #modafitnesssalvador",
+  "pilar": "renda_extra",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 3
+  "publicar_feed": true,
+  "rodada_do_dia": 4
 }
