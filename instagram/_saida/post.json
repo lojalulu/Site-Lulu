@@ -1,21 +1,15 @@
 {
-  "loja": "kits",
-  "produto_id": "3361887",
-  "produto_nome": "Pacote com 5 Conjuntos de Short Suplex Ref 12",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1757438871_7e912723d679c7e0d884.jpeg.webp",
+  "loja": "avulso",
+  "produto_id": "332873",
+  "produto_nome": "MACAQUITO LISO POLIAMIDA REF 314",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1793820245_c7a6ff1ecccd366502fe.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "Quanto custa o frete dos kits? 🚚\n\nEconômico R$ 39,90 (até 9 dias úteis) ou Vip R$ 90 (até 7 dias úteis).\n\nFechando 6 kits ou mais, o Vip sai grátis pra Salvador e pro Brasil todo.\n\nManda esse post pra quem vai revender com você 💌\n\nCatálogo completo no link da bio 🔗\n\n#modafitness",
-  "formato_feed": "info",
-  "carrossel": [
-    "instagram/_saida/carrossel_1.jpg",
-    "instagram/_saida/carrossel_2.jpg",
-    "instagram/_saida/carrossel_3.jpg",
-    "instagram/_saida/carrossel_4.jpg",
-    "instagram/_saida/carrossel_5.jpg"
-  ],
-  "legenda_reserva": "✨ Revender moda fitness é bom porque a cliente sempre volta pra comprar mais.\n\nSão 5 Conjuntos por R$ 208,90. Faz a conta de quanto sai cada peça.\n\nE o frete? Sai grátis pra Salvador e o Brasil inteiro fechando 6 kits ou mais 🚛\n\nKit fechado, 5 peças, suplex vip.\n\nChama no direct que a gente te ajuda 💬\n\n#modafitnesssalvador #salvador",
-  "pilar": "renda_extra",
+  "legenda_feed": "🌸 Cores que chamam atenção na vitrine e no seu status.\n\nTem opção de frete grátis (Vip), de 4 a 7 dias úteis 📦\n\nÉ peça avulsa, na malha premium.\n\nOs outros modelos estão no link da bio 👆\n\n#salvador #rendaextra #modafitnessevangelica",
+  "formato_feed": null,
+  "carrossel": null,
+  "legenda_reserva": "🌸 Cores que chamam atenção na vitrine e no seu status.\n\nTem opção de frete grátis (Vip), de 4 a 7 dias úteis 📦\n\nÉ peça avulsa, na malha premium.\n\nOs outros modelos estão no link da bio 👆\n\n#salvador #rendaextra #modafitnessevangelica",
+  "pilar": "estilo",
   "eh_lancamento": false,
-  "publicar_feed": true,
-  "rodada_do_dia": 1
+  "publicar_feed": false,
+  "rodada_do_dia": 2
 }
