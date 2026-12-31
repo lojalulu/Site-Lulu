@@ -52,7 +52,15 @@
       "317277",
       "684180",
       "318133",
-      "477655"
+      "477655",
+      "318144",
+      "3221685",
+      "570213",
+      "318117",
+      "1366446",
+      "3709232",
+      "3950068",
+      "3361887"
     ],
     "avulso": [
       "328359",
@@ -117,11 +125,11 @@
     ]
   },
   "ultimos_pilares": [
-    "lucratividade",
     "estilo",
     "cliente_ama",
     "qualidade",
-    "lucratividade"
+    "lucratividade",
+    "renda_extra"
   ],
   "conhecidos": {
     "kits": [
@@ -420,15 +428,15 @@
       "Você está entre as primeiras a ver essa peça."
     ],
     "frete_kits": [
-      "Fechando 6 kits, o frete sai grátis pra todo o Brasil 🚚",
       "Frete grátis pra Salvador e qualquer canto do Brasil, a partir de 6 kits no pedido 📦",
-      "E tem mais: frete grátis pra Salvador e o Brasil inteiro em pedidos a partir de 6 kits 🚚"
+      "E tem mais: frete grátis pra Salvador e o Brasil inteiro em pedidos a partir de 6 kits 🚚",
+      "E o frete? Sai grátis pra Salvador e o Brasil inteiro fechando 6 kits ou mais 🚛"
     ],
     "tag_kits": [
-      "É kit fechado com 5 peças, em suplex vip.",
       "Kit fechado — ótimo pra começar a revender.",
       "Kit com cores variadas.",
-      "Vem em kit fechado de 5, tecido suplex vip."
+      "Vem em kit fechado de 5, tecido suplex vip.",
+      "Kit fechado, 5 peças, suplex vip."
     ],
     "cta_bio": [
       "Link na bio 🔗",
@@ -464,14 +472,14 @@
       "Aproveite a opção de frete grátis (Vip) pra Salvador e o Brasil 🚚"
     ],
     "preco_kits": [
-      "{quantidade}: {preco}.",
       "{quantidade} por {preco} — já pode revender no seu preço.",
       "Hoje, {quantidade} saem por {preco}.",
-      "Kit com {quantidade} por {preco}."
+      "Kit com {quantidade} por {preco}.",
+      "São {quantidade} por {preco}. Faz a conta de quanto sai cada peça."
     ],
     "cta_alt": [
-      "Me chama no direct que te passo os detalhes 💬",
-      "Ficou com dúvida? Chama no direct 💬"
+      "Ficou com dúvida? Chama no direct 💬",
+      "Chama no direct que a gente te ajuda 💬"
     ],
     "conforto": [
       "Conforto é o que faz a cliente usar toda semana — e indicar.",
@@ -484,14 +492,14 @@
       "Elástico que não marca, tecido que respira. Conforto de verdade."
     ],
     "renda_extra": [
-      "Modelo fácil de mostrar no status e no Instagram.",
       "Pra quem vende no WhatsApp ou no Instagram, essa peça ajuda a fechar pedido.",
       "Peça que você posta no status e já aparece gente perguntando o preço.",
       "Quer começar a revender? Esse é o tipo de peça que facilita.",
       "Dá pra começar pequeno e ir crescendo — peça que gira bem ajuda muito.",
       "Quem revende sabe: peça boa e com preço de atacado faz diferença no fim do mês.",
       "Boa pra quem vende pra academia, vizinhança ou grupo de amigas.",
-      "Se o objetivo é aumentar a renda, começa pelo que vende fácil."
+      "Se o objetivo é aumentar a renda, começa pelo que vende fácil.",
+      "Revender moda fitness é bom porque a cliente sempre volta pra comprar mais."
     ],
     "estilo": [
       "Peça que fica linda na foto — ajuda muito na hora de divulgar.",
@@ -537,9 +545,9 @@
     ]
   },
   "contagem_dia": {
-    "data": "2026-12-30",
-    "n": 6,
-    "feed": 2
+    "data": "2026-12-31",
+    "n": 1,
+    "feed": 1
   },
   "novidades_feed": [
     "3378707",
@@ -551,7 +559,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "vitrine",
     "info",
     "produto",
     "carrossel_produto",
@@ -570,10 +577,10 @@
     "produto",
     "carrossel_produto",
     "produto",
-    "vitrine"
+    "vitrine",
+    "info"
   ],
   "temas_info": [
-    "frete",
     "como_comprar",
     "tamanhos",
     "lulu",
@@ -584,6 +591,7 @@
     "como_comprar",
     "tamanhos",
     "lulu",
-    "dicas_venda"
+    "dicas_venda",
+    "frete"
   ]
 }

@@ -1,15 +1,21 @@
 {
   "loja": "kits",
-  "produto_id": "477655",
-  "produto_nome": "Pacote com 5 Conjuntos De Calça Faixa 02",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1687127360_2e6b48f891e5ad682a8f.jpeg",
+  "produto_id": "3361887",
+  "produto_nome": "Pacote com 5 Conjuntos de Short Suplex Ref 12",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1757438871_7e912723d679c7e0d884.jpeg.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "⭐ Você define seu preço de venda — a margem fica com você.\n\nVem em kit fechado de 5, tecido suplex vip.\n\nCatálogo inteiro tá no link da bio 👆\n\n#modafitnesssalvador #modafitnessevangelica",
-  "formato_feed": null,
-  "carrossel": null,
-  "legenda_reserva": "⭐ Você define seu preço de venda — a margem fica com você.\n\nVem em kit fechado de 5, tecido suplex vip.\n\nCatálogo inteiro tá no link da bio 👆\n\n#modafitnesssalvador #modafitnessevangelica",
-  "pilar": "lucratividade",
+  "legenda_feed": "Quanto custa o frete dos kits? 🚚\n\nEconômico R$ 39,90 (até 9 dias úteis) ou Vip R$ 90 (até 7 dias úteis).\n\nFechando 6 kits ou mais, o Vip sai grátis pra Salvador e pro Brasil todo.\n\nManda esse post pra quem vai revender com você 💌\n\nCatálogo completo no link da bio 🔗\n\n#modafitness",
+  "formato_feed": "info",
+  "carrossel": [
+    "instagram/_saida/carrossel_1.jpg",
+    "instagram/_saida/carrossel_2.jpg",
+    "instagram/_saida/carrossel_3.jpg",
+    "instagram/_saida/carrossel_4.jpg",
+    "instagram/_saida/carrossel_5.jpg"
+  ],
+  "legenda_reserva": "✨ Revender moda fitness é bom porque a cliente sempre volta pra comprar mais.\n\nSão 5 Conjuntos por R$ 208,90. Faz a conta de quanto sai cada peça.\n\nE o frete? Sai grátis pra Salvador e o Brasil inteiro fechando 6 kits ou mais 🚛\n\nKit fechado, 5 peças, suplex vip.\n\nChama no direct que a gente te ajuda 💬\n\n#modafitnesssalvador #salvador",
+  "pilar": "renda_extra",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 6
+  "publicar_feed": true,
+  "rodada_do_dia": 1
 }
