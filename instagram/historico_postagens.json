@@ -1,5 +1,5 @@
 {
-  "proxima_loja": "kits",
+  "proxima_loja": "avulso",
   "postados": {
     "kits": [
       "3249117",
@@ -60,7 +60,8 @@
       "1366446",
       "3709232",
       "3950068",
-      "3361887"
+      "3361887",
+      "4210537"
     ],
     "avulso": [
       "328359",
@@ -126,11 +127,11 @@
     ]
   },
   "ultimos_pilares": [
-    "cliente_ama",
     "qualidade",
     "lucratividade",
     "renda_extra",
-    "estilo"
+    "estilo",
+    "lucratividade"
   ],
   "conhecidos": {
     "kits": [
@@ -434,10 +435,10 @@
       "E o frete? Sai grátis pra Salvador e o Brasil inteiro fechando 6 kits ou mais 🚛"
     ],
     "tag_kits": [
-      "Kit fechado — ótimo pra começar a revender.",
       "Kit com cores variadas.",
       "Vem em kit fechado de 5, tecido suplex vip.",
-      "Kit fechado, 5 peças, suplex vip."
+      "Kit fechado, 5 peças, suplex vip.",
+      "Vendido em kit fechado, cores sortidas."
     ],
     "cta_bio": [
       "Pedido pelo site, link na bio 🛍️",
@@ -479,8 +480,8 @@
       "São {quantidade} por {preco}. Faz a conta de quanto sai cada peça."
     ],
     "cta_alt": [
-      "Ficou com dúvida? Chama no direct 💬",
-      "Chama no direct que a gente te ajuda 💬"
+      "Chama no direct que a gente te ajuda 💬",
+      "Manda mensagem que a gente te ajuda a montar o pedido 💬"
     ],
     "conforto": [
       "Conforto é o que faz a cliente usar toda semana — e indicar.",
@@ -531,12 +532,12 @@
       "Poucas peças disponíveis por enquanto."
     ],
     "lucratividade": [
-      "Compra no kit e o valor por peça fica mais em conta.",
       "Atacado com preço pensado pra quem revende.",
       "Custo por peça de atacado, pra você montar sua margem.",
       "Comprando direto da fábrica, sem intermediário.",
       "Faz a conta: divide o valor do kit por 5 e veja quanto sai cada peça.",
-      "Você define seu preço de venda — a margem fica com você."
+      "Você define seu preço de venda — a margem fica com você.",
+      "Preço de atacado de verdade, sem intermediário no meio."
     ],
     "cliente_ama": [
       "Peça que a cliente usa no treino e no dia a dia.",
@@ -547,7 +548,7 @@
   },
   "contagem_dia": {
     "data": "2026-12-31",
-    "n": 2,
+    "n": 3,
     "feed": 1
   },
   "novidades_feed": [
