@@ -1,21 +1,15 @@
 {
-  "loja": "kits",
-  "produto_id": "2049296",
-  "produto_nome": "Pacote com 5 Conjuntos de Short Plus Viés 07",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1721257949_8b54b991a5d36fa57543.jpeg.webp",
+  "loja": "avulso",
+  "produto_id": "327794",
+  "produto_nome": "BLUSA DE NÓ POLIAMIDA REF 328",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1674759478_f2fef323fceea3cc7e62.jpeg",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "O teste do agachamento que toda cliente faz ✅\n\nNossas malhas são zero transparência: Suplex Vip, Poliamida Premium e Poliamida Canelado.\n\nDica extra: lave do avesso, sem amaciante, e seque à sombra.\n\nMarca aquela amiga que quer começar a revender 💌\n\nCatálogo completo no link da bio 🔗\n\n#rendaextra",
-  "formato_feed": "info",
-  "carrossel": [
-    "instagram/_saida/carrossel_1.jpg",
-    "instagram/_saida/carrossel_2.jpg",
-    "instagram/_saida/carrossel_3.jpg",
-    "instagram/_saida/carrossel_4.jpg",
-    "instagram/_saida/carrossel_5.jpg"
-  ],
-  "legenda_reserva": "✨ Preço de fábrica pra você vender com uma margem boa de verdade.\n\nVem em kit fechado de 5, tecido suplex vip.\n\nCatálogo completo — link na bio ✨\n\n#modafitnessevangelica",
-  "pilar": "lucratividade",
+  "legenda_feed": "🌸 Se você revende moda fitness, vale ter esse modelo na vitrine.\n\nAtacado de peça avulsa, a partir de 10 peças.\n\nCatálogo inteiro tá no link da bio 👆",
+  "formato_feed": null,
+  "carrossel": null,
+  "legenda_reserva": "🌸 Se você revende moda fitness, vale ter esse modelo na vitrine.\n\nAtacado de peça avulsa, a partir de 10 peças.\n\nCatálogo inteiro tá no link da bio 👆",
+  "pilar": "renda_extra",
   "eh_lancamento": false,
-  "publicar_feed": true,
-  "rodada_do_dia": 1
+  "publicar_feed": false,
+  "rodada_do_dia": 2
 }
