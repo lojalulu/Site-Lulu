@@ -63,7 +63,15 @@
       "3361887",
       "4210537",
       "947443",
-      "2632922"
+      "2632922",
+      "477630",
+      "2816743",
+      "317284",
+      "3724372",
+      "4430530",
+      "477632",
+      "4485658",
+      "2049296"
     ],
     "avulso": [
       "328359",
@@ -130,11 +138,11 @@
     ]
   },
   "ultimos_pilares": [
-    "estilo",
     "lucratividade",
     "renda_extra",
     "cliente_ama",
-    "qualidade"
+    "qualidade",
+    "lucratividade"
   ],
   "conhecidos": {
     "kits": [
@@ -438,17 +446,17 @@
       "E o frete? Sai grátis pra Salvador e o Brasil inteiro fechando 6 kits ou mais 🚛"
     ],
     "tag_kits": [
-      "Kit fechado, 5 peças, suplex vip.",
       "Vendido em kit fechado, cores sortidas.",
       "Kit fechado — ótimo pra começar a revender.",
-      "É kit fechado com 5 peças, em suplex vip."
+      "É kit fechado com 5 peças, em suplex vip.",
+      "Vem em kit fechado de 5, tecido suplex vip."
     ],
     "cta_bio": [
-      "Catálogo inteiro tá no link da bio 👆",
       "Os outros modelos estão no link da bio 👆",
       "Vê as cores e monta seu pedido pelo link da bio 🔗",
       "Link na bio 🔗",
-      "Dá uma espiada no link da bio 💗"
+      "Dá uma espiada no link da bio 💗",
+      "Catálogo completo — link na bio ✨"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -535,12 +543,12 @@
       "Poucas peças disponíveis por enquanto."
     ],
     "lucratividade": [
-      "Atacado com preço pensado pra quem revende.",
       "Custo por peça de atacado, pra você montar sua margem.",
       "Comprando direto da fábrica, sem intermediário.",
       "Faz a conta: divide o valor do kit por 5 e veja quanto sai cada peça.",
       "Você define seu preço de venda — a margem fica com você.",
-      "Preço de atacado de verdade, sem intermediário no meio."
+      "Preço de atacado de verdade, sem intermediário no meio.",
+      "Preço de fábrica pra você vender com uma margem boa de verdade."
     ],
     "cliente_ama": [
       "Cliente gosta de peça que dá pra usar muito — essa é assim.",
@@ -550,9 +558,9 @@
     ]
   },
   "contagem_dia": {
-    "data": "2026-12-31",
-    "n": 6,
-    "feed": 2
+    "data": "2027-01-01",
+    "n": 1,
+    "feed": 1
   },
   "novidades_feed": [
     "3378707",
@@ -564,7 +572,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "produto",
     "carrossel_produto",
     "produto",
     "carrossel_produto",
@@ -583,10 +590,10 @@
     "produto",
     "vitrine",
     "info",
-    "carrossel_produto"
+    "carrossel_produto",
+    "info"
   ],
   "temas_info": [
-    "como_comprar",
     "tamanhos",
     "lulu",
     "tecido",
@@ -597,6 +604,7 @@
     "tamanhos",
     "lulu",
     "dicas_venda",
-    "frete"
+    "frete",
+    "tecido"
   ]
 }
