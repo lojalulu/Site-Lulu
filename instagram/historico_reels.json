@@ -1,13 +1,5 @@
 {
  "ids": [
-  "318110",
-  "1366446",
-  "3745068",
-  "2816726",
-  "318129",
-  "3347483",
-  "3347522",
-  "318133",
   "2816717",
   "318117",
   "2049296",
@@ -299,10 +291,17 @@
   "384568",
   "4210537",
   "318110",
-  "1366446"
+  "1366446",
+  "3745068",
+  "2816726",
+  "318129",
+  "3347483",
+  "3347522",
+  "318133",
+  "2816717",
+  "318117"
  ],
  "ganchos": [
-  "Quanto custa 1 kit com 5 peças?",
   "Sua cliente treina melhor quando a roupa fitness veste bem?",
   "O tecido do kit fitness segura mesmo no agachamento?",
   "Você sabia que a Lulu tem fábrica própria no Nordeste?",
@@ -361,11 +360,11 @@
   "Na sua loja, quem *define o preço* é você",
   "Quer começar a revender moda fitness com só 4 kits?",
   "Chegaram modelos *novos* no catálogo",
-  "Sua legging está desbotando? Veja 3 cuidados simples"
+  "Sua legging está desbotando? Veja 3 cuidados simples",
+  "Você revende moda fitness e quer pagar menos no Pix?"
  ],
- "ultimo_post": "2026-12-31",
+ "ultimo_post": "2027-01-01",
  "angulos": [
-  "comecar",
   "mito",
   "pix",
   "bastidores",
@@ -394,10 +393,10 @@
   "pix",
   "fq_margem",
   "comecar",
-  "dica_tecido"
+  "dica_tecido",
+  "pix"
  ],
  "formatos": [
-  "rapido",
   "classico",
   "pergunta",
   "vitrine",
@@ -426,10 +425,10 @@
   "pergunta",
   "rapido",
   "classico",
-  "vitrine"
+  "vitrine",
+  "rapido"
  ],
  "musicas": [
-  "upbeat-rock.mp3",
   "upbeat-corporate.mp3",
   "upbeat-alex.mp3",
   "phonk-instrumental.mp3",
@@ -458,7 +457,8 @@
   "upbeat-rock.mp3",
   "phonk-brasileiro.mp3",
   "upbeat-alex.mp3",
-  "phonk-mountain2.mp3"
+  "phonk-mountain2.mp3",
+  "phonk-solarflex.mp3"
  ],
  "ultimo_post_meio": "2027-01-01",
  "contagem_meio": 56,
@@ -486,6 +486,18 @@
    "narrado": true,
    "segundos": 16.8,
    "media_id": "18005281581101604"
+  },
+  {
+   "data": "2027-01-01",
+   "slot": "noite",
+   "modo": "venda",
+   "angulo": "pix",
+   "formato": "rapido",
+   "musica": "phonk-solarflex.mp3",
+   "duracao": "curto",
+   "narrado": true,
+   "segundos": 13.0,
+   "media_id": "17928444423530890"
   }
  ]
 }
