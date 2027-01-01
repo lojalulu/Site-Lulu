@@ -1,15 +1,19 @@
 {
   "loja": "kits",
-  "produto_id": "4430512",
-  "produto_nome": "Pacote com 5 Conjuntos Ref 02 De Short Duplo+ Blusa Tactel Com Elastano",
-  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1788226768_21ed027c60d58d28a930.webp",
+  "produto_id": "3555118",
+  "produto_nome": "Pacote com 5 Conjuntos de Calça Suplex Bicolor 05",
+  "foto_feed_url": "https://arquivos.facilzap.app.br/produtos/1762954381_8710d9cfd999abd59b26.webp",
   "feed_img_repo_path": "instagram/_saida/feed.jpg",
-  "legenda_feed": "🔥 Peça que a cliente usa no treino e no dia a dia.\n\nFechando 6 kits, o frete sai grátis pra todo o Brasil 🚚\n\nKit com cores variadas.\n\nLink da bio te leva direto pro catálogo 📲\n\n#salvador #modafitnesssalvador #rendaextra",
-  "formato_feed": null,
-  "carrossel": null,
-  "legenda_reserva": "🔥 Peça que a cliente usa no treino e no dia a dia.\n\nFechando 6 kits, o frete sai grátis pra todo o Brasil 🚚\n\nKit com cores variadas.\n\nLink da bio te leva direto pro catálogo 📲\n\n#salvador #modafitnesssalvador #rendaextra",
-  "pilar": "cliente_ama",
+  "legenda_feed": "Mais fotos desse kit, pra você ver o caimento 👉\n\nConjuntos de Calça Suplex Bicolor 05\n\n5 Conjuntos por R$ 280,90. Cores variadas em cada kit.\n\nPix com 10% de desconto nas peças.\n\nCatálogo completo no link da bio 🔗\n\n#modafitnessevangelica",
+  "formato_feed": "carrossel_produto",
+  "carrossel": [
+    "instagram/_saida/carrossel_1.jpg",
+    "instagram/_saida/carrossel_2.jpg",
+    "instagram/_saida/carrossel_3.jpg"
+  ],
+  "legenda_reserva": "🏋️‍♀️ Suplex vip que segura bem e não deixa marquinha.\n\nVendido em kit fechado, cores sortidas.\n\nPedido pelo site, link na bio 🛍️\n\n#salvador #rendaextra #modafitness",
+  "pilar": "qualidade",
   "eh_lancamento": false,
-  "publicar_feed": false,
-  "rodada_do_dia": 3
+  "publicar_feed": true,
+  "rodada_do_dia": 4
 }

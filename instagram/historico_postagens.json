@@ -72,7 +72,8 @@
       "477632",
       "4485658",
       "2049296",
-      "4430512"
+      "4430512",
+      "3555118"
     ],
     "avulso": [
       "328359",
@@ -140,11 +141,11 @@
     ]
   },
   "ultimos_pilares": [
-    "cliente_ama",
     "qualidade",
     "lucratividade",
     "renda_extra",
-    "cliente_ama"
+    "cliente_ama",
+    "qualidade"
   ],
   "conhecidos": {
     "kits": [
@@ -448,17 +449,17 @@
       "Fechando 6 kits, o frete sai grátis pra todo o Brasil 🚚"
     ],
     "tag_kits": [
-      "Kit fechado — ótimo pra começar a revender.",
       "É kit fechado com 5 peças, em suplex vip.",
       "Vem em kit fechado de 5, tecido suplex vip.",
-      "Kit com cores variadas."
+      "Kit com cores variadas.",
+      "Vendido em kit fechado, cores sortidas."
     ],
     "cta_bio": [
-      "Link na bio 🔗",
       "Dá uma espiada no link da bio 💗",
       "Catálogo completo — link na bio ✨",
       "Catálogo inteiro tá no link da bio 👆",
-      "Link da bio te leva direto pro catálogo 📲"
+      "Link da bio te leva direto pro catálogo 📲",
+      "Pedido pelo site, link na bio 🛍️"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -527,13 +528,13 @@
       "Cores que chamam atenção na vitrine e no seu status."
     ],
     "qualidade_kits": [
-      "Todas as peças do kit no mesmo padrão de qualidade.",
       "Suplex encorpado, que não fica transparente no agachamento.",
       "Zero transparência de verdade — o padrão do suplex vip da Lulu.",
       "Pode fazer o teste do agachamento: zero transparência.",
       "Tecido suplex vip, grosso e sem transparência nem agachando.",
       "Qualidade de confecção própria, em kit fechado.",
-      "Não desbota fácil e não faz bolinha — qualidade que dura."
+      "Não desbota fácil e não faz bolinha — qualidade que dura.",
+      "Suplex vip que segura bem e não deixa marquinha."
     ],
     "disponibilidade": [
       "Esse aqui já está saindo bastante essa semana.",
@@ -561,8 +562,8 @@
   },
   "contagem_dia": {
     "data": "2027-01-01",
-    "n": 3,
-    "feed": 1
+    "n": 4,
+    "feed": 2
   },
   "novidades_feed": [
     "3378707",
@@ -574,7 +575,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "carrossel_produto",
     "produto",
     "carrossel_produto",
     "produto",
@@ -593,7 +593,8 @@
     "vitrine",
     "info",
     "carrossel_produto",
-    "info"
+    "info",
+    "carrossel_produto"
   ],
   "temas_info": [
     "tamanhos",
