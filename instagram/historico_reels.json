@@ -1,13 +1,5 @@
 {
  "ids": [
-  "3378707",
-  "384571",
-  "3311193",
-  "449557",
-  "4431155",
-  "2967282",
-  "384568",
-  "4210537",
   "318110",
   "1366446",
   "3745068",
@@ -299,10 +291,17 @@
   "318126",
   "3221669",
   "3378707",
-  "384571"
+  "384571",
+  "3311193",
+  "449557",
+  "4431155",
+  "2967282",
+  "384568",
+  "4210537",
+  "318110",
+  "1366446"
  ],
  "ganchos": [
-  "Sua legging fitness desbota rápido? Veja dois cuidados simples",
   "Sua foto de *conjunto fitness* pode vender mais",
   "Quanto custa 1 kit com 5 peças?",
   "Sua cliente treina melhor quando a roupa fitness veste bem?",
@@ -361,11 +360,11 @@
   "Conjunto *coordenado* nunca sai de moda",
   "Pagando no *Pix*, seu kit sai 10% mais barato",
   "Na sua loja, quem *define o preço* é você",
-  "Quer começar a revender moda fitness com só 4 kits?"
+  "Quer começar a revender moda fitness com só 4 kits?",
+  "Chegaram modelos *novos* no catálogo"
  ],
- "ultimo_post": "2026-12-31",
+ "ultimo_post": "2027-01-01",
  "angulos": [
-  "bastidores",
   "comecar",
   "mito",
   "pix",
@@ -394,10 +393,10 @@
   "tendencia",
   "pix",
   "fq_margem",
-  "comecar"
+  "comecar",
+  "novidade"
  ],
  "formatos": [
-  "vitrine",
   "rapido",
   "classico",
   "pergunta",
@@ -426,10 +425,10 @@
   "classico",
   "pergunta",
   "rapido",
-  "classico"
+  "classico",
+  "vitrine"
  ],
  "musicas": [
-  "phonk-mountain.mp3",
   "upbeat-rock.mp3",
   "upbeat-corporate.mp3",
   "upbeat-alex.mp3",
@@ -458,8 +457,23 @@
   "upbeat-atlas.mp3",
   "upbeat-rock.mp3",
   "phonk-brasileiro.mp3",
-  "upbeat-alex.mp3"
+  "upbeat-alex.mp3",
+  "phonk-mountain2.mp3"
  ],
  "ultimo_post_meio": "2026-12-31",
- "contagem_meio": 55
+ "contagem_meio": 55,
+ "log": [
+  {
+   "data": "2027-01-01",
+   "slot": "noite",
+   "modo": "venda",
+   "angulo": "novidade",
+   "formato": "vitrine",
+   "musica": "phonk-mountain2.mp3",
+   "duracao": "curto",
+   "narrado": false,
+   "segundos": 11.5,
+   "media_id": "17919974070590264"
+  }
+ ]
 }
