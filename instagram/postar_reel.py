@@ -722,10 +722,59 @@ def escolher_formato(recentes):
     return random.choice(livres or FORMATOS)
 
 
+# 01/01/2027 (auditoria de dezembro, 61 Reels): músicas "upbeat-*" tiveram alcance mediano 61–90
+# contra 102–158 das phonk/lofi → continuam no rodízio, mas saem bem menos (peso 0,3)
+PESO_UPBEAT = 0.3
+
+
 def escolher_musica(recentes):
     todas = sorted(m for m in os.listdir(MUSICAS) if m.lower().endswith(".mp3"))
-    livres = [m for m in todas if m not in list(recentes)[-3:]]
-    return random.choice(livres or todas)
+    livres = [m for m in todas if m not in list(recentes)[-3:]] or todas
+    pesos = [PESO_UPBEAT if m.startswith("upbeat-") else 1.0 for m in livres]
+    return random.choices(livres, weights=pesos, k=1)[0]
+
+
+# 01/01/2027: TESTE A/B de duração. Tempo médio assistido está parado em ~2,6 s com Reels de ~20–29 s.
+# Metade dos Reels sai "curto" (gancho + preço/valor + chamada final, ~11–14 s); a outra metade, normal.
+# Cada Reel fica registrado em historico_reels.json → "log" (com media_id) para a auditoria comparar.
+MAX_CURTO = 14.0
+CHANCE_CURTO = 0.5
+
+
+def escolher_duracao():
+    env = (os.environ.get("REEL_DURACAO") or "").strip().lower()
+    if env in ("curto", "normal"):
+        return env
+    return "curto" if random.random() < CHANCE_CURTO else "normal"
+
+
+def encurtar(quadros, limite=MAX_CURTO):
+    """Versão curta: mantém o gancho (1º), a chamada final (último), o 1º quadro com preço
+    e quadros de texto enquanto couber no limite. Fotos sem texto saem. Mantém a ordem."""
+    if len(quadros) <= 3:
+        return quadros
+    primeiro, meio, ultimo = quadros[0], quadros[1:-1], quadros[-1]
+    escolhidos = []
+    preco = next((q for q in meio if getattr(q, "etiqueta", None) is not None), None)
+    if preco is not None:
+        escolhidos.append(preco)
+    for q in meio:
+        if getattr(q, "bloco", None) is not None and q not in escolhidos:
+            teste = [primeiro] + sorted(escolhidos + [q], key=meio.index) + [ultimo]
+            if duracao_total(teste) <= limite or not escolhidos:
+                escolhidos.append(q)
+    if not escolhidos:
+        escolhidos = meio[:1]
+    return [primeiro] + sorted(escolhidos, key=meio.index) + [ultimo]
+
+
+CAMPOS_LOG = ("data", "slot", "modo", "angulo", "formato", "musica", "duracao", "narrado", "segundos", "media_id")
+
+
+def registrar_reel(hist, info):
+    """Registro por Reel (sem dado pessoal) para medir o que funciona: últimos 120."""
+    linha = {k: info.get(k) for k in CAMPOS_LOG}
+    hist["log"] = (hist.get("log", []) + [linha])[-120:]
 
 
 # ================================================================ roteiro do vídeo
@@ -926,8 +975,14 @@ def preparar_narracao(quadros):
     return falas
 
 
-def gerar_video(itens, briefing, saida, formato="classico", musica_nome=None, narrar=False, compartilhar=None, modo="venda"):
+ULTIMO_VIDEO = {}  # narrado? quantos segundos? (vai pro registro do Reel)
+
+
+def gerar_video(itens, briefing, saida, formato="classico", musica_nome=None, narrar=False, compartilhar=None, modo="venda",
+                duracao="normal"):
     quadros = montar_quadros(itens, briefing, formato, modo)
+    if duracao == "curto":
+        quadros = encurtar(quadros)
     adicionar_retencao(quadros, compartilhar)
     os.makedirs(PASTA_SAIDA, exist_ok=True)
     falas = {}
@@ -950,7 +1005,8 @@ def gerar_video(itens, briefing, saida, formato="classico", musica_nome=None, na
         t += q.dur - FADE
     total = t + FADE
     musica = os.path.join(MUSICAS, musica_nome or random.choice(sorted(os.listdir(MUSICAS))))
-    print(f"Formato: {formato} | Música: {musica} | {len(quadros)} quadros | {total:.1f}s | narrado: {bool(falas)} | transições: {trans}")
+    print(f"Formato: {formato} | Duração: {duracao} | Música: {musica} | {len(quadros)} quadros | {total:.1f}s | narrado: {bool(falas)} | transições: {trans}")
+    ULTIMO_VIDEO.update(narrado=bool(falas), segundos=round(total, 1))
 
     os.makedirs(os.path.dirname(saida), exist_ok=True)
     entradas = ["-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{L}x{A}", "-r", str(FPS), "-i", "-",
@@ -1124,7 +1180,9 @@ def main():
         with open(f"{PASTA_SAIDA}/briefing.json", "w", encoding="utf-8") as f:
             json.dump(briefing, f, ensure_ascii=False, indent=1)
     print(f"Narração: {narrar} | compartilhar: {compartilhar[0] if compartilhar else '-'}")
-    gerar_video(itens, briefing, SAIDA, formato, musica_nome, narrar, compartilhar, modo)
+    duracao = escolher_duracao()
+    print(f"Teste A/B de duração: {duracao}")
+    gerar_video(itens, briefing, SAIDA, formato, musica_nome, narrar, compartilhar, modo, duracao)
     if os.environ.get("GITHUB_TOKEN") and os.environ.get("GITHUB_REPOSITORY"):
         url = hospedar([SAIDA, PREVIA, f"{PASTA_SAIDA}/briefing.json"])
         print("PRÉVIA DO VÍDEO:", url)
@@ -1145,6 +1203,10 @@ def main():
     hist["formatos"] = (hist["formatos"] + [formato])[-30:]
     hist["musicas"] = (hist["musicas"] + [musica_nome])[-30:]
     hist[chave_trava] = hoje
+    registrar_reel(hist, {"data": hoje, "slot": slot, "modo": modo, "angulo": briefing.get("angulo", ""),
+                          "formato": formato, "musica": musica_nome, "duracao": duracao,
+                          "narrado": ULTIMO_VIDEO.get("narrado"), "segundos": ULTIMO_VIDEO.get("segundos"),
+                          "media_id": str(media_id)})
     if slot == "meio":
         hist["contagem_meio"] = hist.get("contagem_meio", 0) + 1
     with open(HIST, "w", encoding="utf-8") as f:

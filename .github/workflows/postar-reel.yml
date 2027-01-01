@@ -30,6 +30,9 @@ on:
       narrar:
         description: "Só pra teste: 1 = com narração, 0 = sem. Vazio = automático (~35% dos Reels)"
         default: ""
+      duracao:
+        description: "Só pra teste: curto ou normal. Vazio = automático (teste A/B meio a meio)"
+        default: ""
       encadear:
         description: "true = depois do Reel, dispara uma rodada de feed/story (cron-job.org). A reserva do post manda false"
         default: "true"
@@ -96,6 +99,7 @@ jobs:
           SLOT: ${{ github.event.inputs.slot }}
           REEL_MODO: ${{ github.event.inputs.modo }}
           REEL_NARRAR: ${{ github.event.inputs.narrar }}
+          REEL_DURACAO: ${{ github.event.inputs.duracao }}
           CRON_TESTE: ${{ github.event.schedule == '48 22 28 10 *' && '1' || '0' }}
         run: |
           ARGS=""
