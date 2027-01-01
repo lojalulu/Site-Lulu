@@ -302,7 +302,6 @@
   "384571"
  ],
  "ganchos": [
-  "Sua legging fitness desbota rápido? Veja dois cuidados simples",
   "Sua foto de *conjunto fitness* pode vender mais",
   "Quanto custa 1 kit com 5 peças?",
   "Sua cliente treina melhor quando a roupa fitness veste bem?",
@@ -361,7 +360,8 @@
   "Conjunto *coordenado* nunca sai de moda",
   "Pagando no *Pix*, seu kit sai 10% mais barato",
   "Na sua loja, quem *define o preço* é você",
-  "Quer começar a revender moda fitness com só 4 kits?"
+  "Quer começar a revender moda fitness com só 4 kits?",
+  "Chegaram modelos *novos* no catálogo"
  ],
  "ultimo_post": "2026-12-31",
  "angulos": [
@@ -461,5 +461,19 @@
   "upbeat-alex.mp3"
  ],
  "ultimo_post_meio": "2026-12-31",
- "contagem_meio": 55
+ "contagem_meio": 55,
+ "log": [
+  {
+   "data": "2027-01-01",
+   "slot": "extra-teste",
+   "modo": "venda",
+   "angulo": "novidade",
+   "formato": "vitrine",
+   "musica": "phonk-mountain2.mp3",
+   "duracao": "curto",
+   "narrado": false,
+   "segundos": 11.5,
+   "media_id": "17919974070590264"
+  }
+ ]
 }
