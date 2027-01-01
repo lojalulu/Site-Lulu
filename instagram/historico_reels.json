@@ -1,13 +1,5 @@
 {
  "ids": [
-  "3378707",
-  "384571",
-  "3311193",
-  "449557",
-  "4431155",
-  "2967282",
-  "384568",
-  "4210537",
   "318110",
   "1366446",
   "3745068",
@@ -299,10 +291,17 @@
   "318126",
   "3221669",
   "3378707",
-  "384571"
+  "384571",
+  "3311193",
+  "449557",
+  "4431155",
+  "2967282",
+  "384568",
+  "4210537",
+  "318110",
+  "1366446"
  ],
  "ganchos": [
-  "Sua foto de *conjunto fitness* pode vender mais",
   "Quanto custa 1 kit com 5 peças?",
   "Sua cliente treina melhor quando a roupa fitness veste bem?",
   "O tecido do kit fitness segura mesmo no agachamento?",
@@ -361,11 +360,11 @@
   "Pagando no *Pix*, seu kit sai 10% mais barato",
   "Na sua loja, quem *define o preço* é você",
   "Quer começar a revender moda fitness com só 4 kits?",
-  "Chegaram modelos *novos* no catálogo"
+  "Chegaram modelos *novos* no catálogo",
+  "Sua legging está desbotando? Veja 3 cuidados simples"
  ],
  "ultimo_post": "2026-12-31",
  "angulos": [
-  "bastidores",
   "comecar",
   "mito",
   "pix",
@@ -394,10 +393,10 @@
   "tendencia",
   "pix",
   "fq_margem",
-  "comecar"
+  "comecar",
+  "dica_tecido"
  ],
  "formatos": [
-  "vitrine",
   "rapido",
   "classico",
   "pergunta",
@@ -426,10 +425,10 @@
   "classico",
   "pergunta",
   "rapido",
-  "classico"
+  "classico",
+  "vitrine"
  ],
  "musicas": [
-  "phonk-mountain.mp3",
   "upbeat-rock.mp3",
   "upbeat-corporate.mp3",
   "upbeat-alex.mp3",
@@ -458,10 +457,11 @@
   "upbeat-atlas.mp3",
   "upbeat-rock.mp3",
   "phonk-brasileiro.mp3",
-  "upbeat-alex.mp3"
+  "upbeat-alex.mp3",
+  "phonk-mountain2.mp3"
  ],
- "ultimo_post_meio": "2026-12-31",
- "contagem_meio": 55,
+ "ultimo_post_meio": "2027-01-01",
+ "contagem_meio": 56,
  "log": [
   {
    "data": "2027-01-01",
@@ -474,6 +474,18 @@
    "narrado": false,
    "segundos": 11.5,
    "media_id": "17919974070590264"
+  },
+  {
+   "data": "2027-01-01",
+   "slot": "meio",
+   "modo": "conteudo",
+   "angulo": "dica_tecido",
+   "formato": "vitrine",
+   "musica": "phonk-mountain2.mp3",
+   "duracao": "curto",
+   "narrado": true,
+   "segundos": 16.8,
+   "media_id": "18005281581101604"
   }
  ]
 }
