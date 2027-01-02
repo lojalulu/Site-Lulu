@@ -74,7 +74,8 @@
       "2049296",
       "4430512",
       "3555118",
-      "2049286"
+      "2049286",
+      "3378707"
     ],
     "avulso": [
       "328359",
@@ -143,11 +144,11 @@
     ]
   },
   "ultimos_pilares": [
-    "renda_extra",
     "cliente_ama",
     "qualidade",
     "lucratividade",
-    "estilo"
+    "estilo",
+    "conforto"
   ],
   "conhecidos": {
     "kits": [
@@ -446,22 +447,22 @@
       "Você está entre as primeiras a ver essa peça."
     ],
     "frete_kits": [
-      "E o frete? Sai grátis pra Salvador e o Brasil inteiro fechando 6 kits ou mais 🚛",
       "Fechando 6 kits, o frete sai grátis pra todo o Brasil 🚚",
-      "Frete grátis pra Salvador e qualquer canto do Brasil, a partir de 6 kits no pedido 📦"
+      "Frete grátis pra Salvador e qualquer canto do Brasil, a partir de 6 kits no pedido 📦",
+      "A partir de 6 kits você não paga frete, pra Salvador e pro Brasil todo 📦"
     ],
     "tag_kits": [
-      "Vem em kit fechado de 5, tecido suplex vip.",
       "Kit com cores variadas.",
       "Vendido em kit fechado, cores sortidas.",
-      "Kit fechado — ótimo pra começar a revender."
+      "Kit fechado — ótimo pra começar a revender.",
+      "É kit fechado com 5 peças, em suplex vip."
     ],
     "cta_bio": [
-      "Catálogo inteiro tá no link da bio 👆",
       "Link da bio te leva direto pro catálogo 📲",
       "Pedido pelo site, link na bio 🛍️",
       "Os outros modelos estão no link da bio 👆",
-      "Vê as cores e monta seu pedido pelo link da bio 🔗"
+      "Vê as cores e monta seu pedido pelo link da bio 🔗",
+      "Link na bio 🔗"
     ],
     "preco": [
       "Tudo isso por {preco}.",
@@ -490,24 +491,24 @@
       "Dá pra aproveitar o frete grátis (Vip) nesse pedido 🚛"
     ],
     "preco_kits": [
-      "Hoje, {quantidade} saem por {preco}.",
       "Kit com {quantidade} por {preco}.",
       "São {quantidade} por {preco}. Faz a conta de quanto sai cada peça.",
-      "{quantidade} - só {preco}."
+      "{quantidade} - só {preco}.",
+      "{preco} no kit com {quantidade}."
     ],
     "cta_alt": [
       "Chama no direct que a gente te ajuda 💬",
       "Manda mensagem que a gente te ajuda a montar o pedido 💬"
     ],
     "conforto": [
-      "Conforto é o que faz a cliente usar toda semana — e indicar.",
       "Feita pra treinar, trabalhar ou só ficar em casa — confortável do mesmo jeito.",
       "Peça leve, que não pesa nem nos dias mais quentes.",
       "Modelagem que dá liberdade pra se mexer.",
       "Firme sem ser apertada. É isso que a cliente procura.",
       "Tecido macio, que não pinica nem esquenta demais.",
       "Dá pra agachar, correr e alongar sem ficar ajeitando a roupa.",
-      "Elástico que não marca, tecido que respira. Conforto de verdade."
+      "Elástico que não marca, tecido que respira. Conforto de verdade.",
+      "Malha que acompanha o corpo sem apertar — conforto o dia inteiro."
     ],
     "renda_extra": [
       "Quer começar a revender? Esse é o tipo de peça que facilita.",
@@ -563,9 +564,9 @@
     ]
   },
   "contagem_dia": {
-    "data": "2027-01-01",
-    "n": 6,
-    "feed": 2
+    "data": "2027-01-02",
+    "n": 1,
+    "feed": 1
   },
   "novidades_feed": [
     "3378707",
@@ -577,7 +578,6 @@
     "2632822"
   ],
   "formatos_feed": [
-    "produto",
     "carrossel_produto",
     "produto",
     "carrossel_produto",
@@ -596,7 +596,8 @@
     "info",
     "carrossel_produto",
     "info",
-    "carrossel_produto"
+    "carrossel_produto",
+    "produto"
   ],
   "temas_info": [
     "tamanhos",
